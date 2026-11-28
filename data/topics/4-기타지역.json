@@ -1,36 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/15 21:26",
-    "headline": "[속보 11/15 21:26] Jordan sentences 3 men to death over deadly church attack",
-    "link": "https://www.scmp.com/news/world/middle-east/article/3374499/jordan-sentences-3-men-death-over-deadly-church-attack",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/15 22:00",
-    "headline": "SpaceX catches upper stage of Starship rocket in historic first",
-    "link": "https://www.cnbc.com/2026/11/14/spacex-plans-to-try-first-ever-catch-of-starship-rocket-from-orbit.html",
-    "source": "CNBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/15 22:00",
-    "headline": "Jordan sentences three men to death by hanging after deadly church attack",
-    "link": "https://www.aljazeera.com/news/2026/11/15/jordan-sentences-three-men-to-death-by-hanging-after-deadly-church-attack?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/15 23:11",
-    "headline": "[속보 11/15 23:11] Explosive attack targets investigative journalist’s home in Panama",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/15/explosive-attack-targets-investigative-journalists-home-in-panama?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/16 05:30",
     "headline": "SpaceX catches upper stage of Starship rocket in historic first",
     "link": "https://www.cnbc.com/2026/11/14/spacex-plans-to-try-first-ever-catch-of-starship-rocket-from-orbit.html",
@@ -1476,5 +1446,37 @@
     "headline": "[속보 11/29 02:41] Dozens reported killed in series of Myanmar air attacks",
     "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "11/29 05:30",
+    "headline": "Dozens killed in Myanmar military strikes on wedding venue and school",
+    "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "11/29 05:30",
+    "headline": "Dozens reported killed in series of Myanmar air attacks",
+    "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "11/29 05:30",
+    "headline": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "11/29 05:30",
+    "headline": "Myanmar air strike on wedding venue kills 20, including children: witnesses",
+    "link": "https://www.scmp.com/news/asia/southeast-asia/article/3376152/myanmar-air-strike-wedding-venue-kills-20-including-children-witnesses",
+    "source": "SCMP",
+    "comment": ""
   }
 ]
