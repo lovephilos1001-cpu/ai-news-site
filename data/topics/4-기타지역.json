@@ -1,22 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/15 16:00",
-    "headline": "'Can you believe it?': SpaceX catches part of its Starship rocket on return to Earth",
-    "link": "https://www.bbc.co.uk/news/videos/cwlym2gy3y3eo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/15 16:00",
-    "headline": "Watch: Cruise ship overturns after collision with tanker in New Orleans",
-    "link": "https://www.bbc.co.uk/news/videos/ck4gn4y77m40o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/15 16:41",
     "headline": "[속보 11/15 16:41] Tatsuhiro Sakamoto strikes late as Japan stuns Brazil in friendly",
     "link": "https://www.japantimes.co.jp/sports/2026/11/15/soccer/japan-beats-brazil-singapore/",
@@ -1478,5 +1462,19 @@
     "link": "https://www.scmp.com/news/world/russia-central-asia/article/3376136/afghanistan-school-explosion-kills-7-pupils-over-90-injured",
     "source": "SCMP",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "11/29 01:11",
+    "headline": "[속보 11/29 01:11] Video shows aftermath of deadly air strike at Myanmar wedding venue",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "11/29 01:11",
+    "headline": "[속보 11/29 01:11] Myanmar air strike on wedding venue kills 20, including children: witnesses",
+    "link": "https://www.scmp.com/news/asia/southeast-asia/article/3376152/myanmar-air-strike-wedding-venue-kills-20-including-children-witnesses",
+    "source": "SCMP"
   }
 ]
