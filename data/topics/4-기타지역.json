@@ -2,30 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "11/15 16:00",
-    "headline": "SpaceX catches upper stage of Starship rocket in historic first",
-    "link": "https://www.cnbc.com/2026/11/14/spacex-plans-to-try-first-ever-catch-of-starship-rocket-from-orbit.html",
-    "source": "CNBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/15 16:00",
-    "headline": "Family of Watford woman set alight ‘desperate for answers’ after attack",
-    "link": "https://www.theguardian.com/uk-news/2026/nov/14/family-of-watford-woman-set-alight-desperate-for-answers-after-attack",
-    "source": "Guardian",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/15 16:00",
-    "headline": "Evacuation zone lifted after bomb found at Illinois ethanol plant",
-    "link": "https://www.theguardian.com/us-news/2026/nov/14/peoria-illinois-evacuation-bomb",
-    "source": "Guardian",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/15 16:00",
     "headline": "'Can you believe it?': SpaceX catches part of its Starship rocket on return to Earth",
     "link": "https://www.bbc.co.uk/news/videos/cwlym2gy3y3eo?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
@@ -1478,5 +1454,29 @@
     "headline": "[속보 11/28 20:41] Afghanistan school explosion kills 7 pupils, over 90 injured",
     "link": "https://www.scmp.com/news/world/russia-central-asia/article/3376136/afghanistan-school-explosion-kills-7-pupils-over-90-injured",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "11/28 22:00",
+    "headline": "Explosion at a school in eastern Afghanistan kills 7, wounds more than 90",
+    "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+    "source": "NPR",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "11/28 22:00",
+    "headline": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+    "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "11/28 22:00",
+    "headline": "Afghanistan school explosion kills 7 pupils, over 90 injured",
+    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3376136/afghanistan-school-explosion-kills-7-pupils-over-90-injured",
+    "source": "SCMP",
+    "comment": ""
   }
 ]
