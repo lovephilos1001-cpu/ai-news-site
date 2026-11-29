@@ -1,22 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/16 22:00",
-    "headline": "Ecuador’s president denies existence of US military base",
-    "link": "https://www.aljazeera.com/news/2026/11/16/ecuadors-president-denies-us-has-military-base-in-country?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/16 22:00",
-    "headline": "Delaware hit by rare November tornado",
-    "link": "https://www.theguardian.com/environment/2026/nov/16/delaware-hit-by-rare-november-tornado",
-    "source": "Guardian",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/17 00:41",
     "headline": "[속보 11/17 00:41] Oil tankers hit sea mines in the Strait of Hormuz",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/16/oil-tankers-hit-sea-mines-in-the-strait-of-hormuz?traffic_source=rss",
@@ -1477,6 +1461,20 @@
     "date_kst": "11/29 22:41",
     "headline": "[속보 11/29 22:41] Saudi-led coalition strikes Houthi targets in Yemen",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "11/29 23:26",
+    "headline": "[속보 11/29 23:26] Bondi Beach shooting hero awarded top bravery honour in Australia",
+    "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "11/29 23:26",
+    "headline": "[속보 11/29 23:26] Bondi Beach attack hero receives Australia’s highest bravery award",
+    "link": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
     "source": "AlJazeera"
   }
 ]
