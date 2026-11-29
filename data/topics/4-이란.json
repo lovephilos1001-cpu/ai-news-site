@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "이란",
-    "date_kst": "10/16 17:11",
-    "headline": "[속보 10/16 17:11] Iran war live: Trump says ground troops unlikely in Iran; Saudi downs drone",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/10/16/iran-war-live-saudi-blasts-houthi-war-crimes-us-warns-on-saudi-airports?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "이란",
-    "date_kst": "10/17 03:41",
-    "headline": "[속보 10/17 03:41] How Iran messaging highlights cost of war ahead of US midterm elections",
-    "link": "https://www.aljazeera.com/news/2026/10/16/how-iran-messaging-highlights-cost-of-war-ahead-of-us-midterm-elections?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "이란",
     "date_kst": "10/20 11:11",
     "headline": "[속보 10/20 11:11] Saudi Arabia postpones big investor conference to 2027 as Iran-backed Houthis escalate attacks on kingdom",
     "link": "https://www.cnbc.com/2026/10/19/saudi-arabia-postpones-fii-investor-conference-to-2027.html",
@@ -1459,5 +1445,21 @@
     "headline": "[속보 11/29 09:11] Iran used Musk’s Starlink in attacks on US forces, report says",
     "link": "https://www.scmp.com/news/world/middle-east/article/3376159/iran-used-musks-starlink-attacks-us-forces-report-says",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "11/29 16:00",
+    "headline": "Iran used Starlink in attacks on U.S. forces, report says",
+    "link": "https://www.japantimes.co.jp/news/2026/11/29/world/iran-starlink-us-attacks/",
+    "source": "JapanTimes",
+    "comment": ""
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "11/29 16:00",
+    "headline": "Iran used Musk’s Starlink in attacks on US forces, report says",
+    "link": "https://www.scmp.com/news/world/middle-east/article/3376159/iran-used-musks-starlink-attacks-us-forces-report-says",
+    "source": "SCMP",
+    "comment": ""
   }
 ]
