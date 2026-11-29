@@ -1,36 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/16 12:41",
-    "headline": "[속보 11/16 12:41] MP Helen Haines’ first words since leaving hospital after alleged attack led to double amputation",
-    "link": "https://www.theguardian.com/australia-news/2026/nov/16/mp-helen-haines-out-of-hospital-after-attack-leg-amputation-ntwnfb",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/16 14:26",
-    "headline": "[속보 11/16 14:26] MP Helen Haines’s first words since leaving hospital after alleged attack led to double amputation",
-    "link": "https://www.theguardian.com/australia-news/2026/nov/16/mp-helen-haines-out-of-hospital-after-attack-leg-amputation-ntwnfb",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/16 16:00",
-    "headline": "MP Helen Haines’s first words since leaving hospital after alleged attack led to double amputation",
-    "link": "https://www.theguardian.com/australia-news/2026/nov/16/mp-helen-haines-out-of-hospital-after-attack-leg-amputation-ntwnfb",
-    "source": "Guardian",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/16 16:00",
-    "headline": "Prince Harry tells Ukrainians they are ‘going to win war’ on surprise trip to Lviv",
-    "link": "https://www.theguardian.com/uk-news/2026/nov/15/prince-harry-ukraine-war-surprise-trip-invictus-games",
-    "source": "Guardian",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/16 16:00",
     "headline": "Australian MP 'full of gratitude' upon leaving hospital after alleged car attack",
     "link": "https://www.bbc.co.uk/news/articles/cmpqr9j81888o?at_medium=RSS&at_campaign=rss",
@@ -1480,5 +1450,33 @@
     "link": "https://www.scmp.com/news/asia/southeast-asia/article/3376152/myanmar-air-strike-wedding-venue-kills-20-including-children-witnesses",
     "source": "SCMP",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "11/29 20:41",
+    "headline": "[속보 11/29 20:41] Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+    "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+    "source": "NPR"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "11/29 20:41",
+    "headline": "[속보 11/29 20:41] Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+    "link": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "11/29 20:41",
+    "headline": "[속보 11/29 20:41] 50 dead following Myanmar weekend air strikes on wedding venue, market",
+    "link": "https://www.scmp.com/news/asia/southeast-asia/article/3376190/50-dead-following-myanmar-weekend-air-strikes-wedding-venue-market",
+    "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "11/29 20:41",
+    "headline": "[속보 11/29 20:41] Pakistan will send troops, support Saudi Arabia after Houthi attacks",
+    "link": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks",
+    "source": "SCMP"
   }
 ]

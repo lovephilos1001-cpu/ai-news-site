@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "이란",
-    "date_kst": "10/20 11:11",
-    "headline": "[속보 10/20 11:11] Saudi Arabia postpones big investor conference to 2027 as Iran-backed Houthis escalate attacks on kingdom",
-    "link": "https://www.cnbc.com/2026/10/19/saudi-arabia-postpones-fii-investor-conference-to-2027.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "이란",
     "date_kst": "10/22 13:41",
     "headline": "[속보 10/22 13:41] U.S. pulls diplomats from Saudi Arabia as it reportedly readies Iran strikes after midterms",
     "link": "https://www.cnbc.com/2026/10/22/us-iran-trump-hormuz-.html",
@@ -1461,5 +1454,12 @@
     "link": "https://www.scmp.com/news/world/middle-east/article/3376159/iran-used-musks-starlink-attacks-us-forces-report-says",
     "source": "SCMP",
     "comment": ""
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "11/29 20:41",
+    "headline": "[속보 11/29 20:41] Iran reports explosions on tankers in the Strait of Hormuz",
+    "link": "https://www.koreaherald.com/article/10953046",
+    "source": "KoreaHerald"
   }
 ]

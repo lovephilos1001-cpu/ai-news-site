@@ -2,13 +2,6 @@
   {
     "topic_name": "유가·자원전쟁",
     "date_kst": "10/06 23:41",
-    "headline": "[속보 10/06 23:41] Rebounding oil exports through Strait of Hormuz are vulnerable to stepped-up Iranian tanker attacks",
-    "link": "https://www.cnbc.com/2026/10/06/crude-oil-tanker-strait-hormuz-iran-attack.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
-    "date_kst": "10/06 23:41",
     "headline": "[속보 10/06 23:41] Hormuz ship attacks surge: Are increased oil exports sustainable?",
     "link": "https://www.aljazeera.com/news/2026/10/6/hormuz-ship-attacks-surge-are-increased-oil-exports-sustainable?traffic_source=rss",
     "source": "AlJazeera"
@@ -1433,5 +1426,12 @@
     "headline": "[속보 11/27 21:41] The Next Hormuz?",
     "link": "https://oilprice.com/Energy/Energy-General/The-Next-Hormuz.html",
     "source": "OilPrice"
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "11/29 20:41",
+    "headline": "[속보 11/29 20:41] Iran reports explosions on tankers in the Strait of Hormuz",
+    "link": "https://www.koreaherald.com/article/10953046",
+    "source": "KoreaHerald"
   }
 ]
