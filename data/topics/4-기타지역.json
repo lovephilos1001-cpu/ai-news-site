@@ -2,14 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "11/16 22:00",
-    "headline": "Australian MP 'full of gratitude' upon leaving hospital after alleged car attack",
-    "link": "https://www.bbc.co.uk/news/articles/cmpqr9j81888o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/16 22:00",
     "headline": "Ecuador’s president denies existence of US military base",
     "link": "https://www.aljazeera.com/news/2026/11/16/ecuadors-president-denies-us-has-military-base-in-country?traffic_source=rss",
     "source": "AlJazeera",
@@ -1479,5 +1471,12 @@
     "link": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
     "source": "AlJazeera",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "11/29 22:41",
+    "headline": "[속보 11/29 22:41] Saudi-led coalition strikes Houthi targets in Yemen",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]

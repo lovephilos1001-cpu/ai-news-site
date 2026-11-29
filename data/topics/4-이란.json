@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "이란",
-    "date_kst": "10/25 21:56",
-    "headline": "[속보 10/25 21:56] Saudi Arabia says it intercepted missiles and drones from Iran-backed Houthis",
-    "link": "https://www.cnbc.com/2026/10/25/saudi-arabia-houthi-missile-drone-interceptions.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "이란",
     "date_kst": "10/26 13:26",
     "headline": "[속보 10/26 13:26] Iran war live: Saudi forces attack Sanaa after Houthis target Riyadh",
     "link": "https://www.aljazeera.com/news/liveblog/2026/10/26/iran-war-live-trump-rules-out-strikes-today-israeli-forces-raid-hebron?traffic_source=rss",
@@ -1463,5 +1456,12 @@
     "link": "https://www.japantimes.co.jp/news/2026/11/29/world/iran-starlink-us-attacks/",
     "source": "JapanTimes",
     "comment": ""
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "11/29 22:41",
+    "headline": "[속보 11/29 22:41] Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
+    "link": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+    "source": "CNBC"
   }
 ]
