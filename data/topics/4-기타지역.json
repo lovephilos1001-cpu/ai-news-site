@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/17 11:41",
-    "headline": "[속보 11/17 11:41] Third US aircraft carrier brings thousands more troops to Middle East",
-    "link": "https://www.theguardian.com/us-news/2026/nov/16/aircraft-middle-east-trump-military",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/17 14:41",
     "headline": "[속보 11/17 14:41] California sues OpenAI over Hugging Face attack",
     "link": "https://www.bbc.co.uk/news/articles/c6wy4xv2mxglo?at_medium=RSS&at_campaign=rss",
@@ -1478,5 +1471,12 @@
     "link": "https://www.france24.com/en/asia-pacific/20261129-more-than-50-people-dead-after-military-air-strikes-in-myanmar-including-market-and-wedding",
     "source": "France24",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "11/30 06:41",
+    "headline": "[속보 11/30 06:41] Houthis say they struck Jeddah port, Saudi gas and military targets",
+    "link": "https://www.scmp.com/news/world/middle-east/article/3376214/houthis-say-they-struck-jeddah-port-saudi-gas-and-military-targets",
+    "source": "SCMP"
   }
 ]
