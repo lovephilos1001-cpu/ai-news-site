@@ -17,6 +17,7 @@ https://marketbriefwire.com/paid/premium.json — $0.01/요청, x402 프로토�
 x402 사양: https://www.x402.org/
 
 ## 최근 브리핑
+- [[11/29 22:00] 삼성 반도체 전열 정비에 SK하이닉스도 AI 메모리 조직 강화하나 - 연합뉴스](https://marketbriefwire.com/20261129-1302.html) — 11/29 22:00
 - [[11/29 16:00] 삼성 반도체 전열 정비에 SK하이닉스도 AI 메모리 조직 강화하나 - 연합뉴스](https://marketbriefwire.com/20261129-0702.html) — 11/29 16:00
 - [[11/29 05:30] “중국 냄새만 풍겨도 거래중단” 엔비디아 결단…中 AI독립 빨라질까 - 매일경제](https://marketbriefwire.com/20261128-2032.html) — 11/29 05:30
 - [[11/28 22:00] Beyond Lithography: The Battle for Semiconductor Manufacturing Yield](https://marketbriefwire.com/20261128-1302.html) — 11/28 22:00
@@ -36,4 +37,3 @@ x402 사양: https://www.x402.org/
 - [[11/23 22:00] The Enigma of SoftBank’s $1 Trillion SK Hynix Buyout Attempt](https://marketbriefwire.com/20261123-1302.html) — 11/23 22:00
 - [[11/23 16:00] [AI픽] 정부, AI반도체 글로벌 협력 확대·공급망 안정화 논의 - 매일경제 마켓](https://marketbriefwire.com/20261123-0702.html) — 11/23 16:00
 - [[11/23 05:30] 中기업, 엔비디아 칩 수급난… AI 반도체 공급망 구축 박차[AI 생태계 덮친 젠슨 황 리스크] - 파이낸셜뉴스](https://marketbriefwire.com/20261122-2032.html) — 11/23 05:30
-- [[11/22 22:00] 中기업, 엔비디아 칩 수급난… AI 반도체 공급망 구축 박차[AI 생태계 덮친 젠슨 황 리스크] - 파이낸셜뉴스](https://marketbriefwire.com/20261122-1302.html) — 11/22 22:00

@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "이란",
-    "date_kst": "10/23 03:11",
-    "headline": "[속보 10/23 03:11] Iran says seven ships hit in Hormuz Strait, warns US of wider response",
-    "link": "https://www.aljazeera.com/news/2026/10/22/iran-says-seven-ships-hit-in-hormuz-strait-warns-us-of-wider-response?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "이란",
-    "date_kst": "10/25 15:41",
-    "headline": "[속보 10/25 15:41] American embassies tighten security as Iran threat warnings intensify ahead of U.S. midterm elections",
-    "link": "https://www.cnbc.com/2026/10/24/iran-threats-us-embassies-middle-east.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "이란",
     "date_kst": "10/25 21:56",
     "headline": "[속보 10/25 21:56] Saudi Arabia says it intercepted missiles and drones from Iran-backed Houthis",
     "link": "https://www.cnbc.com/2026/10/25/saudi-arabia-houthi-missile-drone-interceptions.html",
@@ -1461,5 +1447,21 @@
     "headline": "[속보 11/29 21:11] Did Iran use Musk’s Starlink in attacks against US forces?",
     "link": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "11/29 22:00",
+    "headline": "Did Iran use Musk’s Starlink in attacks against US forces?",
+    "link": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "11/29 22:00",
+    "headline": "Iran used Starlink in attacks on U.S. forces, report says",
+    "link": "https://www.japantimes.co.jp/news/2026/11/29/world/iran-starlink-us-attacks/",
+    "source": "JapanTimes",
+    "comment": ""
   }
 ]

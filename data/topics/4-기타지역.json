@@ -1,29 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/16 16:00",
-    "headline": "Australian MP 'full of gratitude' upon leaving hospital after alleged car attack",
-    "link": "https://www.bbc.co.uk/news/articles/cmpqr9j81888o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/16 17:41",
-    "headline": "[속보 11/16 17:41] Ecuador’s president denies existence of US military base",
-    "link": "https://www.aljazeera.com/news/2026/11/16/ecuadors-president-denies-us-has-military-base-in-country?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/16 22:00",
-    "headline": "MP Helen Haines’s first words since leaving hospital after alleged attack led to double amputation",
-    "link": "https://www.theguardian.com/australia-news/2026/nov/16/mp-helen-haines-out-of-hospital-after-attack-leg-amputation-ntwnfb",
-    "source": "Guardian",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/16 22:00",
     "headline": "Australian MP 'full of gratitude' upon leaving hospital after alleged car attack",
     "link": "https://www.bbc.co.uk/news/articles/cmpqr9j81888o?at_medium=RSS&at_campaign=rss",
@@ -1478,5 +1455,29 @@
     "headline": "[속보 11/29 20:41] Pakistan will send troops, support Saudi Arabia after Houthi attacks",
     "link": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "11/29 22:00",
+    "headline": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+    "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+    "source": "NPR",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "11/29 22:00",
+    "headline": "Dozens killed in Myanmar military strikes on wedding venue and school",
+    "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "11/29 22:00",
+    "headline": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+    "link": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
   }
 ]
