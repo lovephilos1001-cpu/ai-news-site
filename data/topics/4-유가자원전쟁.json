@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "유가·자원전쟁",
-    "date_kst": "10/07 12:41",
-    "headline": "[속보 10/07 12:41] Oman evacuates injured crew from attacked tanker in Strait of Hormuz",
-    "link": "https://www.aljazeera.com/news/2026/10/7/oman-evacuates-injured-crew-from-attacked-tanker-in-strait-of-hormuz?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
     "date_kst": "10/07 16:00",
     "headline": "Oman evacuates injured crew from attacked tanker in Strait of Hormuz",
     "link": "https://www.aljazeera.com/news/2026/10/7/oman-evacuates-injured-crew-from-attacked-tanker-in-strait-of-hormuz?traffic_source=rss",
@@ -1430,6 +1423,14 @@
   {
     "topic_name": "유가·자원전쟁",
     "date_kst": "11/30 16:00",
+    "headline": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+    "link": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+    "source": "CNBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "11/30 22:00",
     "headline": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
     "link": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
     "source": "CNBC",

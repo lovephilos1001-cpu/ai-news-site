@@ -17,6 +17,7 @@ https://marketbriefwire.com/paid/premium.json — $0.01/요청, x402 프로토�
 x402 사양: https://www.x402.org/
 
 ## 최근 브리핑
+- [[11/30 22:00] 반도체 ETF 20%대 하락…소부장도 21% 빠져 - 전자신문](https://marketbriefwire.com/20261130-1302.html) — 11/30 22:00
 - [[11/30 16:00] 반도체 ETF 20%대 하락…소부장도 21% 빠져 - 전자신문](https://marketbriefwire.com/20261130-0702.html) — 11/30 16:00
 - [[11/30 05:30] 충남 온양에 ‘최첨단 HBM 거점’ 확대… 2028년 가동 목표 - 조선일보](https://marketbriefwire.com/20261129-2032.html) — 11/30 05:30
 - [[11/29 22:00] 삼성 반도체 전열 정비에 SK하이닉스도 AI 메모리 조직 강화하나 - 연합뉴스](https://marketbriefwire.com/20261129-1302.html) — 11/29 22:00
@@ -36,4 +37,3 @@ x402 사양: https://www.x402.org/
 - [[11/24 22:33] U.S. adds Megaspeed to trade blacklist over export control concerns amid Nvidia controversy](https://marketbriefwire.com/20261124-1335.html) — 11/24 22:33
 - [[11/24 16:00] U.S. adds Megaspeed to trade blacklist over export control concerns amid Nvidia controversy](https://marketbriefwire.com/20261124-0702.html) — 11/24 16:00
 - [[11/24 05:30] [AI픽] 정부, AI반도체 글로벌 협력 확대·공급망 안정화 논의 - 연합뉴스](https://marketbriefwire.com/20261123-2031.html) — 11/24 05:30
-- [[11/23 22:00] The Enigma of SoftBank’s $1 Trillion SK Hynix Buyout Attempt](https://marketbriefwire.com/20261123-1302.html) — 11/23 22:00
