@@ -2,13 +2,6 @@
   {
     "topic_name": "이란",
     "date_kst": "10/29 17:26",
-    "headline": "[속보 10/29 17:26] Hegseth reportedly fires U.S. top military planner as Trump downplays Iran peace talks",
-    "link": "https://www.cnbc.com/2026/10/29/us-iran-war-trump-hormuz.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "이란",
-    "date_kst": "10/29 17:26",
     "headline": "[속보 10/29 17:26] Hegseth fires Pentagon’s top military planner as Trump weighs new Iran strikes",
     "link": "https://www.scmp.com/news/world/united-states-canada/article/3372530/hegseth-fires-pentagons-top-military-planner-trump-weighs-new-iran-strikes",
     "source": "SCMP"
@@ -1462,6 +1455,13 @@
     "topic_name": "이란",
     "date_kst": "11/30 09:26",
     "headline": "[속보 11/30 09:26] SpaceX rejects claim Iran used Musk’s Starlink in attacks on US forces",
+    "link": "https://www.scmp.com/news/world/united-states-canada/article/3376209/spacex-rejects-washington-post-report-iran-used-elon-musks-starlink-attack-us",
+    "source": "SCMP"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "11/30 09:41",
+    "headline": "[속보 11/30 09:41] SpaceX rejects report Iran used Musk’s Starlink in attacks on US forces",
     "link": "https://www.scmp.com/news/world/united-states-canada/article/3376209/spacex-rejects-washington-post-report-iran-used-elon-musks-starlink-attack-us",
     "source": "SCMP"
   }
