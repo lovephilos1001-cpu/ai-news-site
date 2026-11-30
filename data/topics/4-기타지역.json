@@ -1,21 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/18 13:28",
-    "headline": "[속보 11/18 13:28] Axe-wielding Irish man charged with destroying US$60 million US military plane",
-    "link": "https://www.scmp.com/news/world/united-states-canada/article/3374809/axe-wielding-irish-man-charged-destroying-us60-million-us-military-plane",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/18 16:00",
-    "headline": "How the attack on Crimean Bridge unfolded",
-    "link": "https://www.bbc.co.uk/news/articles/crz9dgz28zwdo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/18 16:00",
     "headline": "American soldier arrested by UK police on suspicion of spying taken into US military custody",
     "link": "https://www.bbc.co.uk/news/articles/c6x284ez38vdo?at_medium=RSS&at_campaign=rss",
@@ -1480,5 +1465,19 @@
     "link": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/01 04:41",
+    "headline": "[속보 12/01 04:41] Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+    "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/01 04:41",
+    "headline": "[속보 12/01 04:41] Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
