@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/17 14:41",
-    "headline": "[속보 11/17 14:41] California sues OpenAI over Hugging Face attack",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy4xv2mxglo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/17 15:26",
     "headline": "[속보 11/17 15:26] UN climate chief warns of AI &apos;double-edged sword&apos; at COP31",
     "link": "https://www.koreaherald.com/article/10939914",
@@ -1478,5 +1471,12 @@
     "headline": "[속보 11/30 06:41] Houthis say they struck Jeddah port, Saudi gas and military targets",
     "link": "https://www.scmp.com/news/world/middle-east/article/3376214/houthis-say-they-struck-jeddah-port-saudi-gas-and-military-targets",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "11/30 09:26",
+    "headline": "[속보 11/30 09:26] Innospace successfully conducts test flight of suborbital rocket from Brazil",
+    "link": "https://www.koreaherald.com/article/10953351",
+    "source": "KoreaHerald"
   }
 ]
