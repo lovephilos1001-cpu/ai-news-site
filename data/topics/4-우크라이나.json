@@ -2,13 +2,6 @@
   {
     "topic_name": "우크라이나",
     "date_kst": "10/12 15:56",
-    "headline": "[속보 10/12 15:56] Trump declares 'energy ceasefire' between Russia and Ukraine; Zelenskyy is waiting for details",
-    "link": "https://www.cnbc.com/2026/10/11/trump-energy-ceasefire-russia-ukraine-zelenskyy.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "10/12 15:56",
     "headline": "[속보 10/12 15:56] Trump says Russia and Ukraine agree to an 'energy ceasefire'",
     "link": "https://www.npr.org/2026/10/12/nx-s1-5998614/trump-russia-ukraine-energy-ceasefire",
     "source": "NPR"
@@ -1439,5 +1432,12 @@
     "headline": "[속보 11/27 09:56] Ukraine says North Korea temporarily halted missile shipments to ally Russia",
     "link": "https://www.japantimes.co.jp/news/2026/11/27/asia-pacific/ukraine-north-korea-missiles/",
     "source": "JapanTimes"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/01 02:56",
+    "headline": "[속보 12/01 02:56] Estonia prepares to shut Russia border amid Ukraine war tensions",
+    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3376346/estonia-prepares-shut-russia-border-amid-ukraine-war-tensions",
+    "source": "SCMP"
   }
 ]
