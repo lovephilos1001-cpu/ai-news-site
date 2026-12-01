@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/19 05:41",
-    "headline": "[속보 11/19 05:41] Irishman charged with destroying US military aircraft with axe",
-    "link": "https://www.bbc.co.uk/news/articles/cwd01jjl5zzzo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/19 05:41",
-    "headline": "[속보 11/19 05:41] US and Venezuela sign deal to re-establish military ties during Hegseth visit",
-    "link": "https://www.scmp.com/news/world/americas/article/3374965/us-and-venezuela-sign-deal-re-establish-military-ties-during-hegseth-visit",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/19 05:56",
     "headline": "[속보 11/19 05:56] Hegseth boasts of Maduro’s capture while vowing to deepen US military cooperation with Venezuela",
     "link": "https://www.theguardian.com/world/2026/nov/18/pete-hegseth-venezuela-nicolas-maduro-military",
@@ -1477,5 +1463,19 @@
     "headline": "[속보 12/01 11:31] UK’s Burnham warns AI could outpace human control, calls for global action",
     "link": "https://www.scmp.com/news/world/europe/article/3376342/uks-burnham-warns-ai-could-outpace-human-control-calls-global-action",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/01 12:11",
+    "headline": "[속보 12/01 12:11] Seventeen’s Hoshi medically discharged from military following knee injury",
+    "link": "https://www.koreaherald.com/article/10955199",
+    "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/01 12:11",
+    "headline": "[속보 12/01 12:11] Seventeen's Hoshi discharged from military due to injury",
+    "link": "https://en.yna.co.kr/view/AEN20261201006200315",
+    "source": "YonhapEN"
   }
 ]
