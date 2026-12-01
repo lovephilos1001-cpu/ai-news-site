@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/19 08:11",
-    "headline": "[속보 11/19 08:11] Equinor Hack Adds to Wave of Cyberattacks on Energy Companies",
-    "link": "https://oilprice.com/Energy/Energy-General/Equinor-Hack-Adds-to-Wave-of-Cyberattacks-on-Energy-Companies.html",
-    "source": "OilPrice"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/19 10:56",
     "headline": "[속보 11/19 10:56] Hegseth unveils new US-Venezuela military deal",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/19/hegseth-unveils-new-us-venezuela-military-deal?traffic_source=rss",
@@ -1477,5 +1470,12 @@
     "headline": "[속보 12/01 14:26] Former Syrian general arrested for ties to 2013 chemical attack",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/01 15:26",
+    "headline": "[속보 12/01 15:26] Canadian government detects suspected AI-assisted cyberattack",
+    "link": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+    "source": "NPR"
   }
 ]
