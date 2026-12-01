@@ -1,28 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/19 22:11",
-    "headline": "[속보 11/19 22:11] AI demand will push up interest rates around the world, IMF head warns",
-    "link": "https://www.theguardian.com/world/2026/nov/19/imf-head-warns-ai-demand-push-up-interest-rates-apec",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/19 22:26",
-    "headline": "[속보 11/19 22:26] What is a ‘nuclear briefcase’, spotted at the APEC summit?",
-    "link": "https://www.aljazeera.com/news/2026/11/19/what-is-a-nuclear-briefcase-spotted-at-the-apec-summit?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/20 05:30",
-    "headline": "Riyadh’s tallest building damaged as Saudi reports new Houthi attacks",
-    "link": "https://www.japantimes.co.jp/news/2026/11/19/world/riyadh-saudi-houthi-attacks/",
-    "source": "JapanTimes",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/20 05:30",
     "headline": "Riyadh&apos;s tallest building damaged as Saudi reports new Houthi attacks",
     "link": "https://www.koreaherald.com/article/10943233",
@@ -1482,5 +1460,29 @@
     "headline": "[속보 12/02 01:11] ‘Intolerable’: Settler attacks on West Bank churches prompt condemnations",
     "link": "https://www.aljazeera.com/news/2026/12/1/intolerable-settler-attacks-on-west-bank-churches-prompt-condemnations?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/02 05:30",
+    "headline": "Court rejects arrest warrant for pastor accused of illegal political donations",
+    "link": "https://www.koreaherald.com/article/10955874",
+    "source": "KoreaHerald",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/02 05:30",
+    "headline": "(LEAD) Court rejects arrest warrant for pastor accused of illegal political donations",
+    "link": "https://en.yna.co.kr/view/AEN20261201013051315",
+    "source": "YonhapEN",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/02 05:30",
+    "headline": "Court rejects arrest warrant for pastor accused of illegal political donations",
+    "link": "https://en.yna.co.kr/view/AEN20261201013000315",
+    "source": "YonhapEN",
+    "comment": ""
   }
 ]
