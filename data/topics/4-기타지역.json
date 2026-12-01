@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/19 05:56",
-    "headline": "[속보 11/19 05:56] Hegseth boasts of Maduro’s capture while vowing to deepen US military cooperation with Venezuela",
-    "link": "https://www.theguardian.com/world/2026/nov/18/pete-hegseth-venezuela-nicolas-maduro-military",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/19 06:11",
     "headline": "[속보 11/19 06:11] Hegseth uses Venezuela visit to boast of Maduro’s capture by US military",
     "link": "https://www.theguardian.com/world/2026/nov/18/pete-hegseth-venezuela-nicolas-maduro-military",
@@ -1477,5 +1470,12 @@
     "headline": "[속보 12/01 12:11] Seventeen's Hoshi discharged from military due to injury",
     "link": "https://en.yna.co.kr/view/AEN20261201006200315",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/01 13:56",
+    "headline": "[속보 12/01 13:56] Burnham warns AI could outpace human control, calling for global action",
+    "link": "https://www.japantimes.co.jp/news/2026/12/01/world/politics/uk-burnham-ai-human-control/",
+    "source": "JapanTimes"
   }
 ]
