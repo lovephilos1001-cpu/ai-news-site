@@ -1,27 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/19 21:53",
-    "headline": "[속보 11/19 21:53] IAEA gives positive assessment of S. Korea&apos;s nuclear-powered submarine project in first report: ministry",
-    "link": "https://www.koreaherald.com/article/10943149",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/19 21:53",
-    "headline": "[속보 11/19 21:53] IAEA issues first report on S. Korea&apos;s nuclear-powered sub project",
-    "link": "https://www.koreaherald.com/article/10943120",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/19 21:53",
-    "headline": "[속보 11/19 21:53] IAEA issues first report on S. Korea's nuclear-powered sub project",
-    "link": "https://en.yna.co.kr/view/AEN20261119007000315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/19 22:00",
     "headline": "AI demand will push up interest rates around the world, IMF head warns",
     "link": "https://www.theguardian.com/world/2026/nov/19/imf-head-warns-ai-demand-push-up-interest-rates-apec",
@@ -1480,5 +1459,29 @@
     "headline": "[속보 12/01 23:08] (LEAD) Court rejects arrest warrant for pastor accused of illegal political donations",
     "link": "https://en.yna.co.kr/view/AEN20261201013051315",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/01 23:08",
+    "headline": "Canadian government detects suspected AI-assisted cyberattack",
+    "link": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+    "source": "NPR",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/01 23:08",
+    "headline": "Canadian government detects suspected AI-assisted cyberattack",
+    "link": "https://www.scmp.com/news/world/united-states-canada/article/3376374/canadian-government-detects-suspected-ai-assisted-cyberattack",
+    "source": "SCMP",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/01 23:08",
+    "headline": "Court rejects arrest warrant for pastor accused of illegal political donations",
+    "link": "https://www.koreaherald.com/article/10955874",
+    "source": "KoreaHerald",
+    "comment": ""
   }
 ]

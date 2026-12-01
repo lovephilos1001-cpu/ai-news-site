@@ -17,6 +17,7 @@ https://marketbriefwire.com/paid/premium.json — $0.01/요청, x402 프로토�
 x402 사양: https://www.x402.org/
 
 ## 최근 브리핑
+- [[12/01 23:08] Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography](https://marketbriefwire.com/20261201-1410.html) — 12/01 23:08
 - [[12/01 16:00] Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography](https://marketbriefwire.com/20261201-0702.html) — 12/01 16:00
 - [[12/01 05:30] Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress](https://marketbriefwire.com/20261130-2032.html) — 12/01 05:30
 - [[11/30 22:00] 반도체 ETF 20%대 하락…소부장도 21% 빠져 - 전자신문](https://marketbriefwire.com/20261130-1302.html) — 11/30 22:00
@@ -36,4 +37,3 @@ x402 사양: https://www.x402.org/
 - [[11/26 05:30] U.S. jury convicts Huawei in a criminal trial over fraud and trade secrets](https://marketbriefwire.com/20261125-2032.html) — 11/26 05:30
 - [[11/25 22:00] U.S. jury convicts Huawei in a criminal trial over fraud and trade secrets](https://marketbriefwire.com/20261125-1302.html) — 11/25 22:00
 - [[11/25 05:30] U.S. adds Megaspeed to trade blacklist over export control concerns amid Nvidia controversy](https://marketbriefwire.com/20261124-2032.html) — 11/25 05:30
-- [[11/24 22:33] U.S. adds Megaspeed to trade blacklist over export control concerns amid Nvidia controversy](https://marketbriefwire.com/20261124-1335.html) — 11/24 22:33
