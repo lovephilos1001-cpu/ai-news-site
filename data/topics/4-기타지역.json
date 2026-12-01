@@ -2,20 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "11/19 21:53",
-    "headline": "[속보 11/19 21:53] Riyadh’s tallest building damaged as Saudi reports new Houthi attacks",
-    "link": "https://www.japantimes.co.jp/news/2026/11/19/world/riyadh-saudi-houthi-attacks/",
-    "source": "JapanTimes"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/19 21:53",
-    "headline": "[속보 11/19 21:53] Riyadh&apos;s tallest building damaged as Saudi reports new Houthi attacks",
-    "link": "https://www.koreaherald.com/article/10943233",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/19 21:53",
     "headline": "[속보 11/19 21:53] IAEA gives positive assessment of S. Korea&apos;s nuclear-powered submarine project in first report: ministry",
     "link": "https://www.koreaherald.com/article/10943149",
     "source": "KoreaHerald"
@@ -1480,5 +1466,19 @@
     "headline": "[속보 12/01 17:26] NH Investment & Securities hit by cyberattack; data of some 5,100 employees, clients leaked",
     "link": "https://www.koreaherald.com/article/10955735",
     "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/01 23:08",
+    "headline": "[속보 12/01 23:08] Court rejects arrest warrant for pastor accused of illegal political donations",
+    "link": "https://www.koreaherald.com/article/10955874",
+    "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/01 23:08",
+    "headline": "[속보 12/01 23:08] (LEAD) Court rejects arrest warrant for pastor accused of illegal political donations",
+    "link": "https://en.yna.co.kr/view/AEN20261201013051315",
+    "source": "YonhapEN"
   }
 ]
