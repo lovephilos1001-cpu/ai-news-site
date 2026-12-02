@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/22 01:11",
-    "headline": "[속보 11/22 01:11] UK Races to Rewrite Nuclear Rules by 2027",
-    "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/UK-Races-to-Rewrite-Nuclear-Rules-by-2027.html",
-    "source": "OilPrice"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/22 02:56",
     "headline": "[속보 11/22 02:56] Mexico captures FBI-wanted cartel boss in military raid",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/21/mexico-captures-fbi-wanted-cartel-boss-in-military-raid?traffic_source=rss",
@@ -1475,5 +1468,12 @@
     "link": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/03 07:56",
+    "headline": "[속보 12/03 07:56] Why Governments Are Walking Back Nuclear Power Phaseouts",
+    "link": "https://oilprice.com/Energy/Energy-General/Why-Governments-Are-Walking-Back-Nuclear-Power-Phaseouts.html",
+    "source": "OilPrice"
   }
 ]
