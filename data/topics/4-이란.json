@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "이란",
-    "date_kst": "10/31 01:56",
-    "headline": "[속보 10/31 01:56] BP profits hit ‘obscene’ 18-year high as Iran war drives up oil refining margins",
-    "link": "https://www.theguardian.com/business/2026/oct/30/bp-profits-jump-as-middle-east-conflict-drives-up-oil-refining-margins",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "이란",
     "date_kst": "10/31 13:26",
     "headline": "[속보 10/31 13:26] Iran claims four tankers struck mines in Hormuz as strike fears grow after U.S. midterms",
     "link": "https://www.cnbc.com/2026/10/30/iran-trump-hormuz-oil-middle-east-.html",
@@ -1467,5 +1460,12 @@
     "link": "https://www.koreaherald.com/article/10953742",
     "source": "KoreaHerald",
     "comment": ""
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/02 14:11",
+    "headline": "[속보 12/02 14:11] Iran Threatens Oil Pipelines and Export Terminals Across the Gulf",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Threatens-Oil-Pipelines-and-Export-Terminals-Across-the-Gulf.html",
+    "source": "OilPrice"
   }
 ]

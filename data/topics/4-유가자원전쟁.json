@@ -2,13 +2,6 @@
   {
     "topic_name": "유가·자원전쟁",
     "date_kst": "10/07 22:00",
-    "headline": "Oil edges higher as concerns over Houthi attacks on Saudi Arabia eclipse supply recovery",
-    "link": "https://www.cnbc.com/2026/10/07/oil-prices-today-brent-wti-hormuz.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
-    "date_kst": "10/07 22:00",
     "headline": "Chevron CEO warns against 'unwise' diesel export ban, saying it could make things worse",
     "link": "https://www.cnbc.com/2026/10/07/chevron-ceo-diesel-export-ban-trump-supply.html",
     "source": "CNBC"
@@ -1435,5 +1428,12 @@
     "headline": "[속보 12/01 14:11] Samsung Heavy wins 535.4 bln won in orders for LNG carrier, tanker",
     "link": "https://en.yna.co.kr/view/AEN20261201003600320",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/02 14:11",
+    "headline": "[속보 12/02 14:11] Iran Threatens Oil Pipelines and Export Terminals Across the Gulf",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Threatens-Oil-Pipelines-and-Export-Terminals-Across-the-Gulf.html",
+    "source": "OilPrice"
   }
 ]
