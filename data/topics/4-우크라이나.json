@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "10/12 21:56",
-    "headline": "[속보 10/12 21:56] Ukraine’s Zelenskyy accuses Russia of violating Trump’s ‘energy ceasefire’",
-    "link": "https://www.aljazeera.com/news/2026/10/12/ukraines-zelenskyy-accuses-russia-of-violating-trumps-energy-ceasefire?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "10/12 22:00",
     "headline": "Ukraine’s Zelenskyy accuses Russia of violating Trump’s ‘energy ceasefire’",
     "link": "https://www.aljazeera.com/news/2026/10/12/ukraines-zelenskyy-accuses-russia-of-violating-trumps-energy-ceasefire?traffic_source=rss",
@@ -1440,5 +1433,12 @@
     "headline": "[속보 12/03 00:56] Rubio warns Ukraine war risks spreading into other countries",
     "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
     "source": "BBC"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/03 01:56",
+    "headline": "[속보 12/03 01:56] Several people killed in Russian strike on Ukraine bus station",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/several-people-killed-in-russian-strike-on-ukraine-bus-station?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]

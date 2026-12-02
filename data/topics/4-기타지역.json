@@ -2,14 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "11/21 22:00",
-    "headline": "Haitians excited but uneasy as El Salvador troops fight gangs",
-    "link": "https://www.theguardian.com/world/2026/nov/21/excitement-unease-haiti-el-salvador-troops-gangs-war-bukele",
-    "source": "Guardian",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/21 22:00",
     "headline": "Teenager allegedly organised arsons and kidnapping on Signal during Melbourne hospitality wars",
     "link": "https://www.theguardian.com/australia-news/2026/nov/21/teenager-allegedly-organised-arsons-and-kidnapping-on-signal-during-melbourne-hospitality-wars-ntwnfb",
     "source": "Guardian",
@@ -1476,5 +1468,12 @@
     "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/03 01:26",
+    "headline": "[속보 12/03 01:26] 6 killed in Indonesia’s Papua after arson attacks, clashes in Jayapura",
+    "link": "https://www.scmp.com/news/asia/southeast-asia/article/3376566/six-killed-indonesias-papua-after-arson-attacks-clashes-jayapura",
+    "source": "SCMP"
   }
 ]
