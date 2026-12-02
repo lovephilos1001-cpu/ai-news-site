@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "유가·자원전쟁",
-    "date_kst": "10/08 05:30",
-    "headline": "Supertanker chartered from Gulf Coast to China for $76 million, 10 times higher than pre-war level",
-    "link": "https://www.cnbc.com/2026/10/07/supertanker-from-us-to-china-chartered-for-76-million-source.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
     "date_kst": "10/08 21:56",
     "headline": "[속보 10/08 21:56] The Hormuz bonus: Sailor salaries soar for transits amid Iran war",
     "link": "https://www.aljazeera.com/news/2026/10/8/the-hormuz-bonus-sailor-salaries-soar-for-transits-amid-iran-war?traffic_source=rss",
@@ -1435,5 +1428,12 @@
     "headline": "[속보 12/02 21:26] Rubio warns of growing risk of Ukraine war spilling over into Nato soil",
     "link": "https://www.scmp.com/news/world/united-states-canada/article/3376598/rubio-warns-growing-risk-ukraine-war-spilling-over-nato-soil",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/03 00:41",
+    "headline": "[속보 12/03 00:41] Iran War Spurs Gulf Exporters to Expand Overseas Oil Storage",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Spurs-Gulf-Exporters-to-Expand-Overseas-Oil-Storage.html",
+    "source": "OilPrice"
   }
 ]

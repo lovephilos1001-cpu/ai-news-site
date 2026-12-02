@@ -2,13 +2,6 @@
   {
     "topic_name": "이란",
     "date_kst": "10/31 13:26",
-    "headline": "[속보 10/31 13:26] Iran claims four tankers struck mines in Hormuz as strike fears grow after U.S. midterms",
-    "link": "https://www.cnbc.com/2026/10/30/iran-trump-hormuz-oil-middle-east-.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "이란",
-    "date_kst": "10/31 13:26",
     "headline": "[속보 10/31 13:26] Iran says four tankers on fire after striking mines in Hormuz",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/10/31/iran-says-four-tankers-on-fire-after-striking-mines-in-hormuz?traffic_source=rss",
     "source": "AlJazeera"
@@ -1466,6 +1459,13 @@
     "date_kst": "12/02 14:11",
     "headline": "[속보 12/02 14:11] Iran Threatens Oil Pipelines and Export Terminals Across the Gulf",
     "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Threatens-Oil-Pipelines-and-Export-Terminals-Across-the-Gulf.html",
+    "source": "OilPrice"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/03 00:41",
+    "headline": "[속보 12/03 00:41] Iran War Spurs Gulf Exporters to Expand Overseas Oil Storage",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Spurs-Gulf-Exporters-to-Expand-Overseas-Oil-Storage.html",
     "source": "OilPrice"
   }
 ]
