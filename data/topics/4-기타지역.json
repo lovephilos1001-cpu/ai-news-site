@@ -3,14 +3,6 @@
     "topic_name": "기타 지역",
     "date_kst": "11/21 22:00",
     "headline": "Lee reiterates 100 mln-won reward for reporting cheating on CSAT",
-    "link": "https://www.koreaherald.com/article/10944726",
-    "source": "KoreaHerald",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/21 22:00",
-    "headline": "Lee reiterates 100 mln-won reward for reporting cheating on CSAT",
     "link": "https://en.yna.co.kr/view/AEN20261121001300320",
     "source": "YonhapEN",
     "comment": ""
@@ -1477,5 +1469,12 @@
     "headline": "[속보 12/02 19:18] Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
     "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
     "source": "BBC"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/02 19:26",
+    "headline": "[속보 12/02 19:26] Seoul court issues arrest warrant for test-taker over AI-aided cheating",
+    "link": "https://www.koreaherald.com/article/10957241",
+    "source": "KoreaHerald"
   }
 ]
