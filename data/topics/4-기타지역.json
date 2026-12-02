@@ -1,35 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/20 05:30",
-    "headline": "Riyadh&apos;s tallest building damaged as Saudi reports new Houthi attacks",
-    "link": "https://www.koreaherald.com/article/10943233",
-    "source": "KoreaHerald",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/20 10:26",
-    "headline": "[속보 11/20 10:26] KBO to hand out MVP, top rookie awards Nov. 26",
-    "link": "https://www.koreaherald.com/article/10943715",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/20 14:56",
-    "headline": "[속보 11/20 14:56] Oil Prices Rebound as Houthi Attacks Reignite Middle East Supply Fears",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rebound-as-Houthi-Attacks-Reignite-Middle-East-Supply-Fears.html",
-    "source": "OilPrice"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/20 15:56",
-    "headline": "[속보 11/20 15:56] Korea Herald managing editor wins Korea University journalism award",
-    "link": "https://www.koreaherald.com/article/10944244",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/20 16:00",
     "headline": "Korea Herald managing editor wins Korea University journalism award",
     "link": "https://www.koreaherald.com/article/10944244",
@@ -1484,5 +1455,33 @@
     "link": "https://en.yna.co.kr/view/AEN20261201013000315",
     "source": "YonhapEN",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/02 10:00",
+    "headline": "[속보 12/02 10:00] Warren Buffett, the billionaire sage of investing, dies at age 96",
+    "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+    "source": "CNBC"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/02 10:00",
+    "headline": "[속보 12/02 10:00] Warren Buffett, US investor who built Berkshire Hathaway, dies at 96",
+    "link": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/02 10:00",
+    "headline": "[속보 12/02 10:00] Warren Buffett, investing titan who appealed to the masses, dies at 96",
+    "link": "https://www.japantimes.co.jp/business/2026/12/02/warren-buffett-obituary/",
+    "source": "JapanTimes"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/02 10:00",
+    "headline": "[속보 12/02 10:00] Warren Buffett, legendary investor and billionaire philanthropist, dies at 96",
+    "link": "https://www.scmp.com/news/world/united-states-canada/article/3376496/warren-buffett-legendary-investor-and-billionaire-philanthropist-dies-96",
+    "source": "SCMP"
   }
 ]
