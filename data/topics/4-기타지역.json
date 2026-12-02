@@ -1,14 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/21 22:00",
-    "headline": "Teenager allegedly organised arsons and kidnapping on Signal during Melbourne hospitality wars",
-    "link": "https://www.theguardian.com/australia-news/2026/nov/21/teenager-allegedly-organised-arsons-and-kidnapping-on-signal-during-melbourne-hospitality-wars-ntwnfb",
-    "source": "Guardian",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/22 01:11",
     "headline": "[속보 11/22 01:11] UK Races to Rewrite Nuclear Rules by 2027",
     "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/UK-Races-to-Rewrite-Nuclear-Rules-by-2027.html",
@@ -1475,5 +1467,13 @@
     "headline": "[속보 12/03 01:26] 6 killed in Indonesia’s Papua after arson attacks, clashes in Jayapura",
     "link": "https://www.scmp.com/news/asia/southeast-asia/article/3376566/six-killed-indonesias-papua-after-arson-attacks-clashes-jayapura",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/03 05:30",
+    "headline": "Watch: How Warren Buffett became a billionaire through investing",
+    "link": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
   }
 ]
