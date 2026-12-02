@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "10/12 15:56",
-    "headline": "[속보 10/12 15:56] Trump says Russia and Ukraine agree to an 'energy ceasefire'",
-    "link": "https://www.npr.org/2026/10/12/nx-s1-5998614/trump-russia-ukraine-energy-ceasefire",
-    "source": "NPR"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "10/12 16:00",
-    "headline": "Oil falls after Trump declares 'energy ceasefire' between Russia and Ukraine",
-    "link": "https://www.cnbc.com/2026/10/12/oil-prics-today-iran-us-saudi-arabia-crude-.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "10/12 16:00",
     "headline": "Trump declares 'energy ceasefire' between Russia and Ukraine; Zelenskyy is waiting for details",
     "link": "https://www.cnbc.com/2026/10/11/trump-energy-ceasefire-russia-ukraine-zelenskyy.html",
@@ -1438,6 +1424,20 @@
     "date_kst": "12/01 02:56",
     "headline": "[속보 12/01 02:56] Estonia prepares to shut Russia border amid Ukraine war tensions",
     "link": "https://www.scmp.com/news/world/russia-central-asia/article/3376346/estonia-prepares-shut-russia-border-amid-ukraine-war-tensions",
+    "source": "SCMP"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/02 21:26",
+    "headline": "[속보 12/02 21:26] Rubio warns of growing Russia-Ukraine war spillover threats",
+    "link": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/02 21:26",
+    "headline": "[속보 12/02 21:26] Rubio warns of growing risk of Ukraine war spilling over into Nato soil",
+    "link": "https://www.scmp.com/news/world/united-states-canada/article/3376598/rubio-warns-growing-risk-ukraine-war-spilling-over-nato-soil",
     "source": "SCMP"
   }
 ]
