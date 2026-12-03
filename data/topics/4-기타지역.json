@@ -1,22 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/22 05:30",
-    "headline": "Lee reiterates 100 mln-won reward for reporting cheating on CSAT",
-    "link": "https://www.koreaherald.com/article/10944726",
-    "source": "KoreaHerald",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/22 05:30",
-    "headline": "UK Races to Rewrite Nuclear Rules by 2027",
-    "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/UK-Races-to-Rewrite-Nuclear-Rules-by-2027.html",
-    "source": "OilPrice",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/22 14:26",
     "headline": "[속보 11/22 14:26] Poland is a warning for vengeful U.S. Democrats",
     "link": "https://www.japantimes.co.jp/commentary/2026/11/22/world/poland-vengeful-us-democrats/",
@@ -1474,5 +1458,19 @@
     "headline": "[속보 12/03 09:56] Cambodia seized 3 vessels carrying N. Korean cargo in violation of U.N. sanctions: U.S. document",
     "link": "https://en.yna.co.kr/view/AEN20261203000500315",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/03 11:26",
+    "headline": "[속보 12/03 11:26] Riyadh office tower damaged, 4 injured in latest Houthi missile attack",
+    "link": "https://www.scmp.com/news/world/middle-east/article/3376649/riyadh-office-tower-damaged-4-injured-latest-houthi-missile-attack",
+    "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/03 11:26",
+    "headline": "[속보 12/03 11:26] Arrest warrant hearing held for top scorer in tax accountant exam over cheating",
+    "link": "https://www.koreaherald.com/article/10957923",
+    "source": "KoreaHerald"
   }
 ]

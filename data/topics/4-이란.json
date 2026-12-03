@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "이란",
-    "date_kst": "11/02 11:41",
-    "headline": "[속보 11/02 11:41] Rubio says Trump wants to end Iran war 'peacefully' even as both sides prepare for strikes",
-    "link": "https://www.cnbc.com/2026/11/02/us-iran-war-trump-hormuz-rubio.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "이란",
     "date_kst": "11/02 16:00",
     "headline": "Rubio says Trump wants to end Iran war 'peacefully' even as both sides prepare for strikes",
     "link": "https://www.cnbc.com/2026/11/02/us-iran-war-trump-hormuz-rubio.html",
@@ -1467,5 +1460,12 @@
     "headline": "[속보 12/03 09:26] Iran War Energy Shock Threatens to Force Another UK Rate Hike",
     "link": "https://oilprice.com/Energy/Energy-General/Iran-War-Energy-Shock-Threatens-to-Force-Another-UK-Rate-Hike.html",
     "source": "OilPrice"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/03 11:26",
+    "headline": "[속보 12/03 11:26] Iran war live: Houthi missile debris hits Riyadh office tower; four injured",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
