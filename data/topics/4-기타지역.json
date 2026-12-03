@@ -1,14 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/22 22:00",
-    "headline": "Poland is a warning for vengeful U.S. Democrats",
-    "link": "https://www.japantimes.co.jp/commentary/2026/11/22/world/poland-vengeful-us-democrats/",
-    "source": "JapanTimes",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/23 00:41",
     "headline": "[속보 11/23 00:41] Netanyahu rival condemns settler arson attacks on Palestinian villages in West Bank",
     "link": "https://www.theguardian.com/world/2026/nov/22/netanyahu-rival-condemns-settler-arson-attacks-palestinian-villages-west-bank",
@@ -1470,5 +1462,13 @@
     "headline": "[속보 12/03 21:11] (LEAD) Court rejects arrest warrant for top scorer in tax accountant exam cheating scandal",
     "link": "https://en.yna.co.kr/view/AEN20261203003551315",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/03 22:00",
+    "headline": "Why Governments Are Walking Back Nuclear Power Phaseouts",
+    "link": "https://oilprice.com/Energy/Energy-General/Why-Governments-Are-Walking-Back-Nuclear-Power-Phaseouts.html",
+    "source": "OilPrice",
+    "comment": ""
   }
 ]
