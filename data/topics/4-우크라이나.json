@@ -1,34 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "10/13 12:56",
-    "headline": "[속보 10/13 12:56] Trump insists energy ceasefire holds as Ukraine reports new Russian strikes",
-    "link": "https://www.aljazeera.com/economy/2026/10/13/trump-insists-energy-ceasefire-holds-as-ukraine-reports-new-russian-strikes?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "10/13 22:26",
-    "headline": "[속보 10/13 22:26] Trump’s diesel deal opens a new rift with Europe over Ukraine",
-    "link": "https://www.aljazeera.com/news/2026/10/13/trumps-diesel-deal-opens-a-new-rift-with-europe-over-ukraine?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "10/14 03:41",
-    "headline": "[속보 10/14 03:41] Trump says Putin and Zelenskyy both want to end Russia’s war on Ukraine",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/10/13/trump-says-putin-and-zelenskyy-both-want-to-end-russias-war-on-ukraine?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "10/14 03:56",
-    "headline": "[속보 10/14 03:56] Zelenskyy tells NPR Ukraine wants peace but will hit Russia until it follows ceasefire",
-    "link": "https://www.npr.org/2026/10/13/nx-s1-6000051/ukraine-zelenskyy-npr-interview-russia-war",
-    "source": "NPR"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "10/14 15:26",
     "headline": "[속보 10/14 15:26] Russian strikes hit key power plant in Kyiv, Zelensky says",
     "link": "https://www.bbc.co.uk/news/articles/ck20r9qpw505o?at_medium=RSS&at_campaign=rss",
@@ -1441,5 +1413,33 @@
     "headline": "[속보 12/03 09:41] Rubio warns of Russia-Ukraine war spillover with ‘unimaginable’ dangers",
     "link": "https://www.japantimes.co.jp/news/2026/12/03/world/rubio-russia-ukraine-war-dangers/",
     "source": "JapanTimes"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/03 10:11",
+    "headline": "[속보 12/03 10:11] Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
+    "link": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
+    "source": "CNBC"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/03 10:11",
+    "headline": "[속보 12/03 10:11] As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+    "link": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/03 10:41",
+    "headline": "[속보 12/03 10:41] German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+    "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/03 10:41",
+    "headline": "[속보 12/03 10:41] Russian strikes kill at least 24 across Ukraine, damage German embassy",
+    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3376630/russian-strikes-ukraine-leave-17-dead-germany-embassy-hit",
+    "source": "SCMP"
   }
 ]
