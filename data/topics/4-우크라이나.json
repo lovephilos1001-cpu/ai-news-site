@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "10/13 05:30",
-    "headline": "Russia hits Ukraine gas facilities after Trump claims 'energy ceasefire'",
-    "link": "https://www.npr.org/2026/10/12/nx-s1-5998614/trump-russia-ukraine-energy-ceasefire",
-    "source": "NPR"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "10/13 12:56",
     "headline": "[속보 10/13 12:56] Trump insists energy ceasefire holds as Ukraine reports new Russian strikes",
     "link": "https://www.aljazeera.com/economy/2026/10/13/trump-insists-energy-ceasefire-holds-as-ukraine-reports-new-russian-strikes?traffic_source=rss",
@@ -1441,5 +1434,12 @@
     "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
     "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/03 09:41",
+    "headline": "[속보 12/03 09:41] Rubio warns of Russia-Ukraine war spillover with ‘unimaginable’ dangers",
+    "link": "https://www.japantimes.co.jp/news/2026/12/03/world/rubio-russia-ukraine-war-dangers/",
+    "source": "JapanTimes"
   }
 ]
