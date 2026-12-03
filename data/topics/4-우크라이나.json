@@ -1,34 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "10/14 17:26",
-    "headline": "[속보 10/14 17:26] Russian strikes leave 600,000 without power in Ukraine, Zelensky says",
-    "link": "https://www.bbc.co.uk/news/articles/cm2d6e62p49do?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "10/14 17:56",
-    "headline": "[속보 10/14 17:56] Russian attacks on Ukraine leave 600,000 without power as Zelenskyy says Moscow ‘disrespecting’ US – Europe live",
-    "link": "https://www.theguardian.com/world/live/2026/oct/14/russia-ukraine-war-latest-updates-zelenskyy-europe",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "10/15 11:26",
-    "headline": "[속보 10/15 11:26] Musk points to US military, Trump over Starshield disruptions in Ukraine",
-    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3370923/musk-suggests-us-government-behind-any-slowdown-ukraines-starshield?utm_source=rss_feed",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "10/15 19:08",
-    "headline": "[속보 10/15 19:08] Ukraine to resume strikes on Russian refineries, shattering hopes of an 'energy ceasefire'",
-    "link": "https://www.cnbc.com/2026/10/15/ukraine-russia-energy-ceasefire-zelenskyy.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "10/15 19:08",
     "headline": "[속보 10/15 19:08] Ukraine to Resume Russian Oil Refinery Strikes After Failed Energy Ceasefire",
     "link": "https://oilprice.com/Latest-Energy-News/World-News/Ukraine-to-Resume-Russian-Oil-Refinery-Strikes-After-Failed-Energy-Ceasefire.html",
@@ -1441,5 +1413,37 @@
     "headline": "[속보 12/03 15:41] Moment missile hits central Kyiv",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/03 16:00",
+    "headline": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
+    "link": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
+    "source": "CNBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/03 16:00",
+    "headline": "Rubio warns Ukraine war risks spreading into other countries",
+    "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/03 16:00",
+    "headline": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+    "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/03 16:00",
+    "headline": "Moment missile hits central Kyiv",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
   }
 ]
