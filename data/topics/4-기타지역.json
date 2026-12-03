@@ -1,14 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/22 16:00",
-    "headline": "Lee reiterates 100 mln-won reward for reporting cheating on CSAT",
-    "link": "https://en.yna.co.kr/view/AEN20261121001300320",
-    "source": "YonhapEN",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/22 22:00",
     "headline": "Poland is a warning for vengeful U.S. Democrats",
     "link": "https://www.japantimes.co.jp/commentary/2026/11/22/world/poland-vengeful-us-democrats/",
@@ -1471,5 +1463,12 @@
     "link": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower?traffic_source=rss",
     "source": "AlJazeera",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/03 21:11",
+    "headline": "[속보 12/03 21:11] (LEAD) Court rejects arrest warrant for top scorer in tax accountant exam cheating scandal",
+    "link": "https://en.yna.co.kr/view/AEN20261203003551315",
+    "source": "YonhapEN"
   }
 ]
