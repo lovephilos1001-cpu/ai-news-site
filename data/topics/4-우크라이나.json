@@ -1,34 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "10/16 15:26",
-    "headline": "[속보 10/16 15:26] Trump calls Ukraine’s resumption of strikes on Russian oil refineries a ‘disgrace’",
-    "link": "https://www.theguardian.com/world/2026/oct/16/trump-calls-ukraines-resumption-of-strikes-on-russian-oil-refineries-a-disgrace",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "10/16 15:26",
-    "headline": "[속보 10/16 15:26] Trump rebukes Zelensky, calls Ukraine’s strikes on Russian refineries a ‘disgrace’",
-    "link": "https://www.scmp.com/news/world/europe/article/3371106/trump-rebukes-zelensky-calls-ukraines-strikes-russian-refineries-disgrace?utm_source=rss_feed",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "10/16 17:26",
-    "headline": "[속보 10/16 17:26] Trump Condemns Ukraine’s Russian Refinery Strikes as a “Disgrace”",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Trump-Condemns-Ukraines-Russian-Refinery-Strikes-as-a-Disgrace.html",
-    "source": "OilPrice"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "10/16 20:19",
-    "headline": "[속보 10/16 20:19] Trump calls Ukraine’s renewed strikes on Russian oil refineries ‘a disgrace’",
-    "link": "https://www.theguardian.com/world/2026/oct/16/trump-calls-ukraines-resumption-of-strikes-on-russian-oil-refineries-a-disgrace",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "10/16 23:11",
     "headline": "[속보 10/16 23:11] Ukraine Defies Trump With Renewed Attacks on Russian Oil Infrastructure",
     "link": "https://oilprice.com/Geopolitics/Europe/Ukraine-Defies-Trump-With-Renewed-Attacks-on-Russian-Oil-Infrastructure.html",
@@ -1449,5 +1421,37 @@
     "headline": "[속보 12/03 22:26] Four killed in Russian attack on Kyiv shopping centre",
     "link": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/04 05:30",
+    "headline": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+    "link": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
+    "source": "NPR",
+    "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/04 05:30",
+    "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+    "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/04 05:30",
+    "headline": "Rubio warns Ukraine war risks spreading into other countries",
+    "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/04 05:30",
+    "headline": "Fresh Russian strikes kill 4 in Kyiv shopping centre",
+    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3376744/fresh-russian-strikes-kill-4-kyiv-shopping-centre",
+    "source": "SCMP",
+    "comment": ""
   }
 ]
