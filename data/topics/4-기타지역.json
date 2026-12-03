@@ -2,14 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "11/22 16:00",
-    "headline": "Poland is a warning for vengeful U.S. Democrats",
-    "link": "https://www.japantimes.co.jp/commentary/2026/11/22/world/poland-vengeful-us-democrats/",
-    "source": "JapanTimes",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/22 16:00",
     "headline": "Lee reiterates 100 mln-won reward for reporting cheating on CSAT",
     "link": "https://www.koreaherald.com/article/10944726",
     "source": "KoreaHerald",
@@ -1472,5 +1464,12 @@
     "headline": "[속보 12/03 14:11] Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
     "link": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/03 15:11",
+    "headline": "[속보 12/03 15:11] Military vows to uphold Constitution, protect people on 2nd martial law anniv.",
+    "link": "https://en.yna.co.kr/view/AEN20261203007100315",
+    "source": "YonhapEN"
   }
 ]
