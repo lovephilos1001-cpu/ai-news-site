@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "유가·자원전쟁",
-    "date_kst": "10/08 21:56",
-    "headline": "[속보 10/08 21:56] The Hormuz bonus: Sailor salaries soar for transits amid Iran war",
-    "link": "https://www.aljazeera.com/news/2026/10/8/the-hormuz-bonus-sailor-salaries-soar-for-transits-amid-iran-war?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
-    "date_kst": "10/08 22:00",
-    "headline": "The Hormuz bonus: Sailor salaries soar for transits amid Iran war",
-    "link": "https://www.aljazeera.com/news/2026/10/8/the-hormuz-bonus-sailor-salaries-soar-for-transits-amid-iran-war?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
     "date_kst": "10/09 05:30",
     "headline": "Treasury sanctions 17 tankers linked to Iran's 'shadow fleet' in economic pressure campaign",
     "link": "https://www.cnbc.com/2026/10/08/iran-treasury-sanctions-shadow-fleet.html",
@@ -1434,6 +1420,20 @@
     "date_kst": "12/03 00:41",
     "headline": "[속보 12/03 00:41] Iran War Spurs Gulf Exporters to Expand Overseas Oil Storage",
     "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Spurs-Gulf-Exporters-to-Expand-Overseas-Oil-Storage.html",
+    "source": "OilPrice"
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/03 09:26",
+    "headline": "[속보 12/03 09:26] Iran war live: Tehran threatens to hit regional energy hubs if attacked",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/03 09:26",
+    "headline": "[속보 12/03 09:26] Iran War Energy Shock Threatens to Force Another UK Rate Hike",
+    "link": "https://oilprice.com/Energy/Energy-General/Iran-War-Energy-Shock-Threatens-to-Force-Another-UK-Rate-Hike.html",
     "source": "OilPrice"
   }
 ]

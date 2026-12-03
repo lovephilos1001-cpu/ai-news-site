@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "이란",
-    "date_kst": "10/31 13:26",
-    "headline": "[속보 10/31 13:26] Iran says four tankers on fire after striking mines in Hormuz",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/10/31/iran-says-four-tankers-on-fire-after-striking-mines-in-hormuz?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "이란",
-    "date_kst": "11/02 09:11",
-    "headline": "[속보 11/02 09:11] How will the Iran war shape the outcome of the US midterm vote?",
-    "link": "https://www.aljazeera.com/video/inside-story/2026/11/1/how-will-the-iran-war-shape-the-outcome-of-the-u-s-midterm-vote?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "이란",
     "date_kst": "11/02 11:41",
     "headline": "[속보 11/02 11:41] Rubio says Trump wants to end Iran war 'peacefully' even as both sides prepare for strikes",
     "link": "https://www.cnbc.com/2026/11/02/us-iran-war-trump-hormuz-rubio.html",
@@ -1466,6 +1452,20 @@
     "date_kst": "12/03 00:41",
     "headline": "[속보 12/03 00:41] Iran War Spurs Gulf Exporters to Expand Overseas Oil Storage",
     "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Spurs-Gulf-Exporters-to-Expand-Overseas-Oil-Storage.html",
+    "source": "OilPrice"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/03 09:26",
+    "headline": "[속보 12/03 09:26] Iran war live: Tehran threatens to hit regional energy hubs if attacked",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/03 09:26",
+    "headline": "[속보 12/03 09:26] Iran War Energy Shock Threatens to Force Another UK Rate Hike",
+    "link": "https://oilprice.com/Energy/Energy-General/Iran-War-Energy-Shock-Threatens-to-Force-Another-UK-Rate-Hike.html",
     "source": "OilPrice"
   }
 ]
