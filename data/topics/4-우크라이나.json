@@ -2,13 +2,6 @@
   {
     "topic_name": "우크라이나",
     "date_kst": "10/14 15:26",
-    "headline": "[속보 10/14 15:26] Russian strikes hit key power plant in Kyiv, Zelensky says",
-    "link": "https://www.bbc.co.uk/news/articles/ck20r9qpw505o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "10/14 15:26",
     "headline": "[속보 10/14 15:26] Russian strikes kill 6 in Ukraine, knocking out power across Kyiv",
     "link": "https://www.scmp.com/news/world/europe/article/3370833/russian-strikes-kill-6-ukraine-knocking-out-power-across-kyiv?utm_source=rss_feed",
     "source": "SCMP"
@@ -1441,5 +1434,12 @@
     "headline": "[속보 12/03 10:41] Russian strikes kill at least 24 across Ukraine, damage German embassy",
     "link": "https://www.scmp.com/news/world/russia-central-asia/article/3376630/russian-strikes-ukraine-leave-17-dead-germany-embassy-hit",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/03 13:11",
+    "headline": "[속보 12/03 13:11] Russian attacks in Kyiv and Kharkiv kill 14 people, Ukrainian officials say",
+    "link": "https://www.koreaherald.com/article/10958108",
+    "source": "KoreaHerald"
   }
 ]
