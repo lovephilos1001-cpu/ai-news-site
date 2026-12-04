@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/24 06:11",
-    "headline": "[속보 11/24 06:11] Jensen Huang reinstated as Nvidia CEO. Stock skyrockets 31%",
-    "link": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/24 11:56",
     "headline": "[속보 11/24 11:56] UK sanctions top Myanmar military leaders after Rohingya genocide ruling",
     "link": "https://www.bbc.co.uk/news/articles/c6wy4ng1rznxo?at_medium=RSS&at_campaign=rss",
@@ -1472,5 +1465,12 @@
     "link": "https://en.yna.co.kr/view/AEN20261204005500320",
     "source": "YonhapEN",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/04 16:11",
+    "headline": "[속보 12/04 16:11] UN chief condemns drone strike on humanitarian site in Sudan",
+    "link": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
