@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/24 11:56",
-    "headline": "[속보 11/24 11:56] UK sanctions top Myanmar military leaders after Rohingya genocide ruling",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy4ng1rznxo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/24 12:11",
     "headline": "[속보 11/24 12:11] Drone attack on police base in Colombia injures three, including infant",
     "link": "https://www.aljazeera.com/news/2026/11/23/drone-attack-on-colombia-police-base-injures-civilians-including-infant?traffic_source=rss",
@@ -1472,5 +1465,12 @@
     "headline": "[속보 12/04 16:11] UN chief condemns drone strike on humanitarian site in Sudan",
     "link": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/04 21:26",
+    "headline": "[속보 12/04 21:26] Huawei warning missing from Jensen Huang’s Senate remarks, as chip scrutiny grows",
+    "link": "https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows",
+    "source": "SCMP"
   }
 ]
