@@ -2,13 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "11/24 13:11",
-    "headline": "[속보 11/24 13:11] U.N. food agency chief warns wars jeopardize food aid for 7.3 million more people",
-    "link": "https://www.japantimes.co.jp/news/2026/11/24/world/politics/un-wars-food-aid-7-million-people/",
-    "source": "JapanTimes"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/24 13:11",
     "headline": "[속보 11/24 13:11] UN food agency chief warns wars jeopardize food aid for 7.3 million more people",
     "link": "https://www.koreaherald.com/article/10947447",
     "source": "KoreaHerald"
@@ -1473,5 +1466,12 @@
     "link": "https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows",
     "source": "SCMP",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/05 05:56",
+    "headline": "[속보 12/05 05:56] US Supreme Court will not stop Fort Hood attacker's execution",
+    "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
   }
 ]
