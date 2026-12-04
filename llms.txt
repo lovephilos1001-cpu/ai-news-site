@@ -17,6 +17,7 @@ https://marketbriefwire.com/paid/premium.json — $0.01/요청, x402 프로토�
 x402 사양: https://www.x402.org/
 
 ## 최근 브리핑
+- [[12/04 16:00] 젠슨 황 엔비디아 CEO 미 상원 청문회 출석…미 AI 반도체 수출통제 강화, 한국 반도체·AI 업계 파장은? - VOA 한국어 홈페이지](https://marketbriefwire.com/20261204-0701.html) — 12/04 16:00
 - [[12/04 05:30] 젠슨 황 "AI 반도체 수출통제 준수 강화하겠다" - 지디넷코리아](https://marketbriefwire.com/20261203-2032.html) — 12/04 05:30
 - [[12/03 22:00] 젠슨 황 "AI 반도체 수출통제 준수 강화하겠다" - 지디넷코리아](https://marketbriefwire.com/20261203-1302.html) — 12/03 22:00
 - [[12/03 16:00] 미국 산업안보국의 첨단 AI 반도체 원격 이용 관련 수출통제 강화와 우리 기업의 대응 전략 - 법률신문](https://marketbriefwire.com/20261203-0702.html) — 12/03 16:00
@@ -36,4 +37,3 @@ x402 사양: https://www.x402.org/
 - [[11/28 22:00] Beyond Lithography: The Battle for Semiconductor Manufacturing Yield](https://marketbriefwire.com/20261128-1302.html) — 11/28 22:00
 - [[11/28 16:00] Huawei’s Next Big AI Move: HBM Workaround](https://marketbriefwire.com/20261128-0702.html) — 11/28 16:00
 - [[11/28 05:30] [국제동향] 日 공작기계 수주 42.5% 증가…美 AI 반도체 수출통제·EU 공급망 공조 확대 - 산업종합저널](https://marketbriefwire.com/20261127-2032.html) — 11/28 05:30
-- [[11/27 22:00] [국제동향] 日 공작기계 수주 42.5% 증가…美 AI 반도체 수출통제·EU 공급망 공조 확대 - 산업종합저널](https://marketbriefwire.com/20261127-1302.html) — 11/27 22:00
