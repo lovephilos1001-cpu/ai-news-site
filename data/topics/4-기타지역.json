@@ -1,41 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/25 06:11",
-    "headline": "[속보 11/25 06:11] (LEAD) Seoul Metro labor, management reach last-minute deal to avoid strike",
-    "link": "https://en.yna.co.kr/view/AEN20261125000451315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/25 11:11",
-    "headline": "[속보 11/25 11:11] Gunmen hold dozens hostage in Colombia supermarket",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/25/gunmen-hold-dozens-hostage-in-colombia-supermarket?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/25 11:11",
-    "headline": "[속보 11/25 11:11] Gunmen hold hostages in Colombia supermarket after failed armoured car raid",
-    "link": "https://www.scmp.com/news/world/americas/article/3375682/gunmen-hold-hostages-colombia-supermarket-after-failed-armoured-car-raid",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/25 11:56",
-    "headline": "[속보 11/25 11:56] Pakistani astronaut launches into space aboard Chinese rocket",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/25/pakistani-astronaut-launches-into-space-aboard-chinese-rocket?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/25 11:56",
-    "headline": "[속보 11/25 11:56] 2 warlords and a peace-seeker in Shenzhen",
-    "link": "https://www.scmp.com/opinion/china-opinion/article/3375418/two-warlords-and-peace-seeker-shenzhen",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/25 12:26",
     "headline": "[속보 11/25 12:26] Ten hostages released in standoff with gunmen at Colombia supermarket",
     "link": "https://www.aljazeera.com/news/2026/11/24/hostage-situation-reported-in-colombia-as-armed-men-flee-into-supermarket?traffic_source=rss",
@@ -1472,5 +1437,45 @@
     "headline": "[속보 12/05 21:11] Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
     "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
     "source": "BBC"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/05 22:00",
+    "headline": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+    "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+    "source": "NPR",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/05 22:00",
+    "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/05 22:00",
+    "headline": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/05 22:00",
+    "headline": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+    "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/05 22:00",
+    "headline": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
   }
 ]

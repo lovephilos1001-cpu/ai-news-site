@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "유가·자원전쟁",
-    "date_kst": "10/11 00:56",
-    "headline": "[속보 10/11 00:56] Russian attacks kill 20 in Ukraine after Trump strikes diesel deal with Putin",
-    "link": "https://www.scmp.com/news/world/europe/article/3370451/russian-attacks-kill-15-ukraine-after-trump-strikes-diesel-deal-putin?utm_source=rss_feed",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
     "date_kst": "10/11 05:30",
     "headline": "Russian attacks kill 20 in Ukraine after Trump strikes diesel deal with Putin",
     "link": "https://www.scmp.com/news/world/europe/article/3370451/russian-attacks-kill-15-ukraine-after-trump-strikes-diesel-deal-putin?utm_source=rss_feed",
@@ -1437,5 +1430,13 @@
     "headline": "[속보 12/05 20:11] US fighter jet crashes over Strait of Hormuz, drone boat helps pilot",
     "link": "https://www.scmp.com/news/world/united-states-canada/article/3376944/us-f-16-goes-down-over-strait-hormuz-drone-boat-helps-rescue-pilot",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/05 22:00",
+    "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
   }
 ]
