@@ -1,41 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/26 11:56",
-    "headline": "[속보 11/26 11:56] (2nd LD) N. Korea's Kim inspects nuclear material sites, calls for broader use of tactical nukes",
-    "link": "https://en.yna.co.kr/view/AEN20261126000552315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/26 11:56",
-    "headline": "[속보 11/26 11:56] (LEAD) N.K. leader inspects nuclear material sites, calls for broader use of tactical nukes",
-    "link": "https://en.yna.co.kr/view/AEN20261126000551315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/26 11:56",
-    "headline": "[속보 11/26 11:56] N.K. leader stresses use of tactical nukes in diverse areas",
-    "link": "https://en.yna.co.kr/view/AEN20261126000500315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/26 11:56",
-    "headline": "[속보 11/26 11:56] (URGENT) N. Korean leader inspects nuclear facility, calls attention to use of tactical nukes in diverse areas: KCNA",
-    "link": "https://en.yna.co.kr/view/AEN20261126000400315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/26 13:56",
-    "headline": "[속보 11/26 13:56] Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
-    "link": "https://www.bbc.co.uk/news/articles/cqy7rn30v314o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/26 13:56",
     "headline": "[속보 11/26 13:56] Fuel tanker crash ignites a massive fire on a highway surrounding Cairo, killing at least 31 people",
     "link": "https://www.koreaherald.com/article/10950356",
@@ -1475,5 +1440,45 @@
     "headline": "[속보 12/06 05:26] Eight killed, including three foreigners, in separatist attack on Pakistan's Reko Diq mine",
     "link": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
     "source": "France24"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/06 05:30",
+    "headline": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+    "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+    "source": "NPR",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/06 05:30",
+    "headline": "US military executes Fort Hood attacker by firing squad",
+    "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/06 05:30",
+    "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
+    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/06 05:30",
+    "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/06 05:30",
+    "headline": "Nine killed in Baloch separatist attack on Pakistan mine",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
   }
 ]
