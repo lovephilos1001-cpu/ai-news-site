@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "유가·자원전쟁",
-    "date_kst": "10/10 09:41",
-    "headline": "[속보 10/10 09:41] Trump's diesel agreement with Putin accused of contradicting Russia sanctions law",
-    "link": "https://www.cnbc.com/2026/10/09/trump-putin-diesel-russia-sanctions-ukraine.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
     "date_kst": "10/10 16:00",
     "headline": "Trump's diesel agreement with Putin accused of contradicting Russia sanctions law",
     "link": "https://www.cnbc.com/2026/10/09/trump-putin-diesel-russia-sanctions-ukraine.html",
@@ -1434,6 +1427,13 @@
     "date_kst": "12/05 12:11",
     "headline": "[속보 12/05 12:11] Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
     "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/05 13:26",
+    "headline": "[속보 12/05 13:26] Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
     "source": "AlJazeera"
   }
 ]
