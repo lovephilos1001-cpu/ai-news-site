@@ -2,13 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "11/24 22:33",
-    "headline": "[속보 11/24 22:33] (LEAD) Final talks between Seoul Metro labor, management in deadlock ahead of planned strike",
-    "link": "https://en.yna.co.kr/view/AEN20261124006151315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/24 22:33",
     "headline": "[속보 11/24 22:33] Seoul Metro labor, management hold final talks ahead of planned strike",
     "link": "https://en.yna.co.kr/view/AEN20261124006100315",
     "source": "YonhapEN"
@@ -1474,5 +1467,12 @@
     "link": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
     "source": "AlJazeera",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/05 17:56",
+    "headline": "[속보 12/05 17:56] Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
