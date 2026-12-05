@@ -1,29 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/24 15:11",
-    "headline": "[속보 11/24 15:11] Seoul subway strike looms as staffing talks stall",
-    "link": "https://www.koreaherald.com/article/10947511",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/24 16:00",
-    "headline": "Jensen Huang reinstated as Nvidia CEO. Stock skyrockets 31%",
-    "link": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
-    "source": "CNBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/24 16:00",
-    "headline": "UK sanctions top Myanmar military leaders after Rohingya genocide ruling",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy4ng1rznxo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/24 17:11",
     "headline": "[속보 11/24 17:11] Middle schooler identified as suspect behind fake bomb threat at department store",
     "link": "https://www.koreaherald.com/article/10947917",
@@ -1473,5 +1450,26 @@
     "headline": "[속보 12/05 14:26] Pilot rescued after US fighter jet downed in Strait of Hormuz",
     "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
     "source": "BBC"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/05 15:26",
+    "headline": "[속보 12/05 15:26] Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
+    "link": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/05 15:26",
+    "headline": "[속보 12/05 15:26] Militants take hostages in Pakistan mining camp raid, including at least two Australians",
+    "link": "https://www.scmp.com/news/asia/south-asia/article/3376945/militants-take-hostages-pakistan-mining-camp-raid-including-foreigners",
+    "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/05 15:26",
+    "headline": "[속보 12/05 15:26] At least 30 hostages taken at Canadian-run Reko Diq copper-gold mine in Pakistan",
+    "link": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
+    "source": "France24"
   }
 ]
