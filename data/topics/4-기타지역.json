@@ -2,13 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "11/26 11:56",
-    "headline": "[속보 11/26 11:56] (3rd LD) N. Korea's Kim inspects nuclear material sites, calls for broader use of tactical nukes",
-    "link": "https://en.yna.co.kr/view/AEN20261126000553315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/26 11:56",
     "headline": "[속보 11/26 11:56] (2nd LD) N. Korea's Kim inspects nuclear material sites, calls for broader use of tactical nukes",
     "link": "https://en.yna.co.kr/view/AEN20261126000552315",
     "source": "YonhapEN"
@@ -1475,5 +1468,12 @@
     "headline": "[속보 12/06 04:41] Nine killed in Baloch separatist attack on Pakistan mine",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/06 05:26",
+    "headline": "[속보 12/06 05:26] Eight killed, including three foreigners, in separatist attack on Pakistan's Reko Diq mine",
+    "link": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
+    "source": "France24"
   }
 ]
