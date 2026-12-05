@@ -1,21 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/25 04:11",
-    "headline": "[속보 11/25 04:11] Myanmar, Syria top list as global landmine casualties hit 5-year high of 7,000",
-    "link": "https://www.scmp.com/news/world/middle-east/article/3375629/myanmar-syria-top-list-global-landmine-casualties-hit-5-year-high-7000",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/25 05:30",
-    "headline": "Global landmine casualties hit a five-year high, driven by Myanmar, Syria",
-    "link": "https://www.aljazeera.com/news/2026/11/24/global-landmine-casualties-hit-a-five-year-high-driven-by-myanmar-syria?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/25 05:41",
     "headline": "[속보 11/25 05:41] Seoul Metro labor, management reach last-minute deal to avoid strike",
     "link": "https://en.yna.co.kr/view/AEN20261125000400315",
@@ -1473,5 +1458,19 @@
     "headline": "[속보 12/05 19:56] Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
     "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
     "source": "NPR"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/05 20:11",
+    "headline": "[속보 12/05 20:11] US fighter jet crashes over Strait of Hormuz, drone boat helps pilot",
+    "link": "https://www.scmp.com/news/world/united-states-canada/article/3376944/us-f-16-goes-down-over-strait-hormuz-drone-boat-helps-rescue-pilot",
+    "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/05 20:56",
+    "headline": "[속보 12/05 20:56] Dozens taken hostage in Pakistan after gunmen attack Canadian gold mine",
+    "link": "https://www.france24.com/en/dozens-taken-hostage-in-pakistan-after-gunmen-attack-canadian-gold-mine",
+    "source": "France24"
   }
 ]
