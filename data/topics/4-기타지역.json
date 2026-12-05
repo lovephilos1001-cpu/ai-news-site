@@ -1,29 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/25 20:11",
-    "headline": "[속보 11/25 20:11] President Lee reaffirms Cheonghae unit will widen role, but stay out of war",
-    "link": "https://www.koreaherald.com/article/10949453",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/25 22:00",
-    "headline": "President Lee reaffirms Cheonghae unit will widen role, but stay out of war",
-    "link": "https://www.koreaherald.com/article/10949453",
-    "source": "KoreaHerald",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/26 05:30",
-    "headline": "President Lee reaffirms Cheonghae unit will widen role, but stay out of war",
-    "link": "https://www.koreaherald.com/article/10949453",
-    "source": "KoreaHerald",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/26 06:41",
     "headline": "[속보 11/26 06:41] At least 30 killed in massive fire as fuel tanker crashes on Cairo highway",
     "link": "https://www.bbc.co.uk/news/articles/cqy7rn30v314o?at_medium=RSS&at_campaign=rss",
@@ -1477,5 +1454,26 @@
     "headline": "[속보 12/06 01:26] At least five killed in Pakistan mine attack, dozens still held hostage",
     "link": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage",
     "source": "France24"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/06 02:11",
+    "headline": "[속보 12/06 02:11] Armed men kill at least 30 in village attacks in central Nigeria",
+    "link": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/06 02:26",
+    "headline": "[속보 12/06 02:26] Three foreigners among eight killed in militant attack on Pakistan mine",
+    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/06 02:56",
+    "headline": "[속보 12/06 02:56] Pakistan says all terrorists killed after 8 hostages die in mining camp attack",
+    "link": "https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack",
+    "source": "SCMP"
   }
 ]
