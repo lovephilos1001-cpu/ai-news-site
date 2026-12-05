@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/24 13:41",
-    "headline": "[속보 11/24 13:41] 17th statue honoring Japan&apos;s wartime sex slavery victims to be unveiled in South Africa",
-    "link": "https://www.koreaherald.com/article/10947488",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/24 15:11",
     "headline": "[속보 11/24 15:11] Seoul subway strike looms as staffing talks stall",
     "link": "https://www.koreaherald.com/article/10947511",
@@ -1473,5 +1466,12 @@
     "headline": "[속보 12/05 11:41] US F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
     "link": "https://www.scmp.com/news/world/united-states-canada/article/3376944/us-f-16-goes-down-over-strait-hormuz-drone-boat-helps-rescue-pilot",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/05 14:26",
+    "headline": "[속보 12/05 14:26] Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
   }
 ]
