@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "10/17 19:12",
-    "headline": "[속보 10/17 19:12] Trump waives new Russia sanctions as Ukraine ties slump",
-    "link": "https://www.japantimes.co.jp/news/2026/10/17/world/politics/trump-waives-russia-sanctions/",
-    "source": "JapanTimes"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "10/19 19:56",
     "headline": "[속보 10/19 19:56] Ukraine and Russia exchange strikes, as relations between Trump and Zelenskyy sour",
     "link": "https://www.npr.org/2026/10/19/nx-s1-6007371/ukraine-and-russia-exchange-strikes-as-relations-between-trump-and-zelenskyy-sour",
@@ -1453,5 +1446,12 @@
     "headline": "[속보 12/04 11:41] Deadly strikes rock Kyiv as Russia summons envoys over Macron-Burnham ‘transcript’",
     "link": "https://www.scmp.com/news/world/russia-central-asia/article/3376744/fresh-russian-strikes-kill-4-kyiv-shopping-centre",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/05 18:41",
+    "headline": "[속보 12/05 18:41] Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+    "link": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]

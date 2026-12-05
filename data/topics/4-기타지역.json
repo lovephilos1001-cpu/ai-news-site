@@ -1,28 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/24 22:33",
-    "headline": "[속보 11/24 22:33] Seoul Metro labor, management hold final talks ahead of planned strike",
-    "link": "https://en.yna.co.kr/view/AEN20261124006100315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/24 22:33",
-    "headline": "Wars choke global food routes, threatening aid for 7.3 million, WFP warns",
-    "link": "https://www.aljazeera.com/news/2026/11/24/wars-choke-global-food-routes-threatening-aid-for-7-3-million-wfp-warns?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/25 00:41",
-    "headline": "[속보 11/25 00:41] Saudi-led coalition condemns ‘terrorist attack’ on tower in Riyadh",
-    "link": "https://www.aljazeera.com/news/2026/11/24/saudi-led-coalition-condemns-terrorist-attack-on-tower-in-riyadh?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/25 04:11",
     "headline": "[속보 11/25 04:11] Global landmine casualties hit a five-year high, driven by Myanmar, Syria",
     "link": "https://www.aljazeera.com/news/2026/11/24/global-landmine-casualties-hit-a-five-year-high-driven-by-myanmar-syria?traffic_source=rss",
@@ -1474,5 +1452,26 @@
     "headline": "[속보 12/05 17:56] Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/05 18:11",
+    "headline": "[속보 12/05 18:11] At least 5 killed as fighters take hostages at Pakistani copper-gold mine",
+    "link": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/05 18:26",
+    "headline": "[속보 12/05 18:26] At least 30 hostages taken at Canadian-run mine in Pakistan",
+    "link": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
+    "source": "France24"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/05 18:41",
+    "headline": "[속보 12/05 18:41] Five killed and foreign hostages seized in militant attack on Pakistan mine",
+    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
   }
 ]
