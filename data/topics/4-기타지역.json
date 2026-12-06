@@ -2,20 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "11/27 01:26",
-    "headline": "[속보 11/27 01:26] Diesel tanker carrying up to 7,000 tonnes capsizes near Ibiza, killing one",
-    "link": "https://www.bbc.co.uk/news/articles/c9gklryvj24do?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/27 01:26",
-    "headline": "[속보 11/27 01:26] Nine injured, three critically, after Bangkok oil refinery explosion",
-    "link": "https://www.bbc.co.uk/news/articles/crx209kwk4kzo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/27 01:26",
     "headline": "[속보 11/27 01:26] Diesel tanker capsizes near Ibiza, killing crew member",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/26/aje-onl-nf_loaded-diesel-tanker-capsizes-off-ibiza-killing-one-261126?traffic_source=rss",
     "source": "AlJazeera"
@@ -1483,5 +1469,19 @@
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss",
     "source": "AlJazeera",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/07 01:56",
+    "headline": "[속보 12/07 01:56] Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+    "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/07 01:56",
+    "headline": "[속보 12/07 01:56] WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola",
+    "link": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
