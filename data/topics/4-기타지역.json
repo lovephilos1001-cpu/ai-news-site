@@ -2,14 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "11/26 22:00",
-    "headline": "Seven injured, four critically, after Bangkok oil refinery explosion",
-    "link": "https://www.bbc.co.uk/news/articles/crx209kwk4kzo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/26 22:00",
     "headline": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
     "link": "https://www.bbc.co.uk/news/articles/cqy7rn30v314o?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
@@ -1482,5 +1474,12 @@
     "headline": "[속보 12/06 19:26] Crowds gather at Sydney's Bondi Beach to mark anniversary of deadly anti-Semitic attack",
     "link": "https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary",
     "source": "France24"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/06 21:26",
+    "headline": "[속보 12/06 21:26] New Yorkers demand justice after Chinese chef dies from subway attack",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
