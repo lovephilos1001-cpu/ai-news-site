@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/26 21:11",
-    "headline": "[속보 11/26 21:11] Police seek arrest warrant for top scorer of tax accountant exam accused of AI-assisted cheating",
-    "link": "https://en.yna.co.kr/view/AEN20261126011900315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/26 21:26",
-    "headline": "[속보 11/26 21:26] Nine hurt in huge explosion at Bangkok oil facility",
-    "link": "https://www.japantimes.co.jp/news/2026/11/26/asia-pacific/bangkok-oil-facility-explosion/",
-    "source": "JapanTimes"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/26 22:00",
     "headline": "Seven injured, four critically, after Bangkok oil refinery explosion",
     "link": "https://www.bbc.co.uk/news/articles/crx209kwk4kzo?at_medium=RSS&at_campaign=rss",
@@ -1481,6 +1467,20 @@
     "date_kst": "12/06 18:56",
     "headline": "[속보 12/06 18:56] Pakistan says all attackers are dead following a mining camp attack",
     "link": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack",
+    "source": "France24"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/06 19:26",
+    "headline": "[속보 12/06 19:26] Man arrested at Bondi beach as community gathers to remember attack",
+    "link": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/crime-legal/man-arrested-bondi-beach-attack/",
+    "source": "JapanTimes"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/06 19:26",
+    "headline": "[속보 12/06 19:26] Crowds gather at Sydney's Bondi Beach to mark anniversary of deadly anti-Semitic attack",
+    "link": "https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary",
     "source": "France24"
   }
 ]
