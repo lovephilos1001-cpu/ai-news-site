@@ -2,13 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "11/26 21:11",
-    "headline": "[속보 11/26 21:11] South Korean police seek arrest warrant for tax accountant exam&apos;s top scorer",
-    "link": "https://www.koreaherald.com/article/10950986",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/26 21:11",
     "headline": "[속보 11/26 21:11] Police seek arrest warrant for top scorer of tax accountant exam accused of AI-assisted cheating",
     "link": "https://en.yna.co.kr/view/AEN20261126011900315",
     "source": "YonhapEN"
@@ -1482,5 +1475,12 @@
     "link": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
     "source": "AlJazeera",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/06 18:56",
+    "headline": "[속보 12/06 18:56] Pakistan says all attackers are dead following a mining camp attack",
+    "link": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack",
+    "source": "France24"
   }
 ]
