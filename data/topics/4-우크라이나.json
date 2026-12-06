@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "10/20 06:56",
-    "headline": "[속보 10/20 06:56] Trump slams Zelenskyy amid Russia sanctions rift and says ‘somebody else’ should negotiate for Ukraine - live",
-    "link": "https://www.theguardian.com/us-news/live/2026/oct/19/donald-trump-kansas-roger-marshall-golf-ukraine-midterms-latest-news-updates",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "10/20 06:56",
-    "headline": "[속보 10/20 06:56] Zelensky should get ‘somebody else’ to negotiate to end Ukraine war, Trump says",
-    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3371432/zelensky-should-get-somebody-else-negotiate-end-ukraine-war-trump-says?utm_source=rss_feed",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "10/20 10:11",
     "headline": "[속보 10/20 10:11] Putin reportedly proposes three-way summit with Trump and Xi on Ukraine war — without Zelenskyy",
     "link": "https://www.cnbc.com/2026/10/19/putin-trump-xi-ukraine-war-energy.html",
@@ -1453,5 +1439,19 @@
     "headline": "[속보 12/05 21:11] At least four people killed in Russian missile attacks on Ukraine",
     "link": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/06 13:11",
+    "headline": "[속보 12/06 13:11] Over 600,000 Russian troops killed in Ukraine: UK spy agency boss",
+    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3376982/over-600000-russian-troops-killed-ukraine-uk-spy-agency-boss",
+    "source": "SCMP"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/06 13:11",
+    "headline": "[속보 12/06 13:11] Over 600,000 Russian troops killed in Ukraine",
+    "link": "https://www.koreaherald.com/article/10960374",
+    "source": "KoreaHerald"
   }
 ]
