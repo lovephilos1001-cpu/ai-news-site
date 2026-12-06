@@ -17,6 +17,7 @@ https://marketbriefwire.com/paid/premium.json — $0.01/요청, x402 프로토�
 x402 사양: https://www.x402.org/
 
 ## 최근 브리핑
+- [[12/06 22:00] 마이크론, 연간 매출 256% 폭증…HBM4E 양산으로 2027년 AI 반도체 시장 공략 - 제민일보](https://marketbriefwire.com/20261206-1301.html) — 12/06 22:00
 - [[12/06 16:00] 반도체지수 6% 급락한 날, TSMC 착공식선 "웨이퍼 더 달라" 아우성...왜? - 조선일보](https://marketbriefwire.com/20261206-0702.html) — 12/06 16:00
 - [[12/06 05:30] Federal Reserve Board announces approval of application by First Bancorp](https://marketbriefwire.com/20261205-2032.html) — 12/06 05:30
 - [[12/05 22:00] Federal Reserve Board announces approval of application by First Bancorp](https://marketbriefwire.com/20261205-1302.html) — 12/05 22:00
@@ -36,4 +37,3 @@ x402 사양: https://www.x402.org/
 - [[12/01 05:30] Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress](https://marketbriefwire.com/20261130-2032.html) — 12/01 05:30
 - [[11/30 22:00] 반도체 ETF 20%대 하락…소부장도 21% 빠져 - 전자신문](https://marketbriefwire.com/20261130-1302.html) — 11/30 22:00
 - [[11/30 16:00] 반도체 ETF 20%대 하락…소부장도 21% 빠져 - 전자신문](https://marketbriefwire.com/20261130-0702.html) — 11/30 16:00
-- [[11/30 05:30] 충남 온양에 ‘최첨단 HBM 거점’ 확대… 2028년 가동 목표 - 조선일보](https://marketbriefwire.com/20261129-2032.html) — 11/30 05:30

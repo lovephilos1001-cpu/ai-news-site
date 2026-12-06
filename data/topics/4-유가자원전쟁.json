@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "유가·자원전쟁",
-    "date_kst": "10/12 00:26",
-    "headline": "[속보 10/12 00:26] Trump says Russia, Ukraine agree to ‘energy ceasefire’",
-    "link": "https://www.scmp.com/news/world/europe/article/3370510/trump-says-russia-ukraine-agree-energy-ceasefire?utm_source=rss_feed",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
     "date_kst": "10/12 00:41",
     "headline": "[속보 10/12 00:41] Trump says Ukraine and Russia agree to ‘energy ceasefire’",
     "link": "https://www.aljazeera.com/news/2026/10/11/trump-says-ukraine-russia-agree-to-energy-ceasefire-2?traffic_source=rss",
@@ -1435,6 +1428,14 @@
   {
     "topic_name": "유가·자원전쟁",
     "date_kst": "12/06 05:30",
+    "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/06 22:00",
     "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
     "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
