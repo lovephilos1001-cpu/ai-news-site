@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/27 01:26",
-    "headline": "[속보 11/27 01:26] Diesel tanker capsizes near Ibiza, killing crew member",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/26/aje-onl-nf_loaded-diesel-tanker-capsizes-off-ibiza-killing-one-261126?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/27 01:56",
     "headline": "[속보 11/27 01:56] Two Italians killed by ‘drone strike debris’ in Kuwait",
     "link": "https://www.aljazeera.com/news/2026/11/26/two-italians-killed-after-iranian-drones-strike-facility-says-kuwait?traffic_source=rss",
@@ -1483,5 +1476,12 @@
     "headline": "[속보 12/07 01:56] WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola",
     "link": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/07 02:11",
+    "headline": "[속보 12/07 02:11] New Yorkers march to honour immigrant chef killed in subway attack",
+    "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
   }
 ]
