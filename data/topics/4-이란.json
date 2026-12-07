@@ -2,20 +2,6 @@
   {
     "topic_name": "이란",
     "date_kst": "11/03 12:56",
-    "headline": "[속보 11/03 12:56] US strikes Iran ahead of midterm elections",
-    "link": "https://www.bbc.co.uk/news/articles/cx240mrm3g8vo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "이란",
-    "date_kst": "11/03 12:56",
-    "headline": "[속보 11/03 12:56] Iran war live: US carries out ‘defensive’ strikes in Strait of Hormuz",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/11/3/iran-war-live-vance-sees-progress-in-talks-tehran-says-ball-in-us-court?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "이란",
-    "date_kst": "11/03 12:56",
     "headline": "[속보 11/03 12:56] US strikes Iranian targets in Strait of Hormuz",
     "link": "https://www.koreaherald.com/article/10924064",
     "source": "KoreaHerald"
@@ -1468,5 +1454,19 @@
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
     "source": "AlJazeera",
     "comment": ""
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/07 22:41",
+    "headline": "[속보 12/07 22:41] U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+    "link": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+    "source": "CNBC"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/07 22:41",
+    "headline": "[속보 12/07 22:41] U.S. Strikes Tanker Trying to Breach Blockade Against Iran",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Strikes-Tanker-Trying-to-Breach-Blockade-Against-Iran.html",
+    "source": "OilPrice"
   }
 ]

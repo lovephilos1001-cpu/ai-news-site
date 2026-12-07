@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "유가·자원전쟁",
-    "date_kst": "10/13 12:56",
-    "headline": "[속보 10/13 12:56] Trump insists energy ceasefire holds as Ukraine reports new Russian strikes",
-    "link": "https://www.aljazeera.com/economy/2026/10/13/trump-insists-energy-ceasefire-holds-as-ukraine-reports-new-russian-strikes?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
-    "date_kst": "10/13 17:56",
-    "headline": "[속보 10/13 17:56] Trump's diesel deal with Putin angers Europe",
-    "link": "https://www.npr.org/2026/10/13/nx-s1-5998764/trumps-diesel-deal-with-putin-angers-europe",
-    "source": "NPR"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
     "date_kst": "10/13 17:56",
     "headline": "[속보 10/13 17:56] Trump’s diesel deal with Putin causes GOP heartburn before vote",
     "link": "https://www.japantimes.co.jp/news/2026/10/13/world/politics/trump-putin-deal-midterms/",
@@ -1443,5 +1429,19 @@
     "link": "https://www.japantimes.co.jp/business/2026/12/07/companies/lg-energy-resumes-battery-output/",
     "source": "JapanTimes",
     "comment": ""
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/07 22:41",
+    "headline": "[속보 12/07 22:41] U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+    "link": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+    "source": "CNBC"
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/07 22:41",
+    "headline": "[속보 12/07 22:41] U.S. Strikes Tanker Trying to Breach Blockade Against Iran",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Strikes-Tanker-Trying-to-Breach-Blockade-Against-Iran.html",
+    "source": "OilPrice"
   }
 ]
