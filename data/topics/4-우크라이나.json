@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "10/20 10:11",
-    "headline": "[속보 10/20 10:11] Putin reportedly proposes three-way summit with Trump and Xi on Ukraine war — without Zelenskyy",
-    "link": "https://www.cnbc.com/2026/10/19/putin-trump-xi-ukraine-war-energy.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "10/20 13:11",
     "headline": "[속보 10/20 13:11] Zelensky accuses US of delaying missiles as Trump calls for new Ukraine negotiator",
     "link": "https://www.scmp.com/news/world/russia-central-asia/article/3371432/zelensky-should-get-somebody-else-negotiate-end-ukraine-war-trump-says?utm_source=rss_feed",
@@ -1453,5 +1446,12 @@
     "headline": "[속보 12/06 13:11] Over 600,000 Russian troops killed in Ukraine",
     "link": "https://www.koreaherald.com/article/10960374",
     "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/08 00:11",
+    "headline": "[속보 12/08 00:11] CIA Warns Ukraine War Will Drag On Through Winter",
+    "link": "https://oilprice.com/Geopolitics/Europe/CIA-Warns-Ukraine-War-Will-Drag-On-Through-Winter.html",
+    "source": "OilPrice"
   }
 ]
