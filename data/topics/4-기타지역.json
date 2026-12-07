@@ -1,29 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/27 16:00",
-    "headline": "Egyptian authorities arrest motorist over tanker crash that killed 31",
-    "link": "https://www.bbc.co.uk/news/articles/c3gre90l0g45o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/27 16:00",
-    "headline": "Egypt detains driver over Cairo fuel tanker fire that killed 31",
-    "link": "https://www.aljazeera.com/news/2026/11/26/egypt-detains-driver-over-cairo-fuel-tanker-fire-that-killed-31?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/27 16:26",
-    "headline": "[속보 11/27 16:26] Herald Business editor-in-chief to receive Sungkyunkwan University alumni journalism award",
-    "link": "https://www.koreaherald.com/article/10952097",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/27 16:41",
     "headline": "[속보 11/27 16:41] Herald Business managing editor to receive Sungkyunkwan University alumni journalism award",
     "link": "https://www.koreaherald.com/article/10952097",
@@ -1483,5 +1460,26 @@
     "headline": "[속보 12/07 10:41] US military kills 2 in strike on alleged drug boat in Caribbean",
     "link": "https://www.scmp.com/news/world/americas/article/3377047/us-military-kills-2-narco-terrorists-caribbean-boat-strike",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/07 11:11",
+    "headline": "[속보 12/07 11:11] LG Energy Solution shuts down global IT systems after cyberattack",
+    "link": "https://www.koreaherald.com/article/10960562",
+    "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/07 11:11",
+    "headline": "[속보 12/07 11:11] LG Energy Solution suspends production at global plants after cyberattack",
+    "link": "https://en.yna.co.kr/view/AEN20261207004000320",
+    "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/07 11:26",
+    "headline": "[속보 12/07 11:26] LG Energy Solution suspends global production following cyberattack",
+    "link": "https://www.koreaherald.com/article/10961127",
+    "source": "KoreaHerald"
   }
 ]
