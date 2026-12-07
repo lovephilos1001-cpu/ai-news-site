@@ -2,13 +2,6 @@
   {
     "topic_name": "유가·자원전쟁",
     "date_kst": "10/12 16:00",
-    "headline": "Zelensky backs Trump's 'energy ceasefire' but says Russia continues to hit power plants",
-    "link": "https://www.bbc.co.uk/news/articles/c6pvg4jyz1m0o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
-    "date_kst": "10/12 16:00",
     "headline": "Oil falls after Trump declares 'energy ceasefire' between Russia and Ukraine",
     "link": "https://www.cnbc.com/2026/10/12/oil-prics-today-iran-us-saudi-arabia-crude-.html",
     "source": "CNBC"
@@ -1440,5 +1433,12 @@
     "headline": "[속보 12/07 11:26] LG Energy Solution suspends global production following cyberattack",
     "link": "https://www.koreaherald.com/article/10961127",
     "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/07 12:41",
+    "headline": "[속보 12/07 12:41] (LEAD) LG Energy Solution suspends production at global plants after cyberattack",
+    "link": "https://en.yna.co.kr/view/AEN20261207004051320",
+    "source": "YonhapEN"
   }
 ]
