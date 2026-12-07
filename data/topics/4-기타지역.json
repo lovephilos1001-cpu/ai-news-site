@@ -2,22 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "11/29 05:30",
-    "headline": "Dozens killed in Myanmar military strikes on wedding venue and school",
-    "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/29 05:30",
-    "headline": "Dozens reported killed in series of Myanmar air attacks",
-    "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/29 05:30",
     "headline": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
     "source": "AlJazeera",
@@ -1477,5 +1461,21 @@
     "headline": "[속보 12/07 23:11] (5th LD) LG Energy Solution resumes production at 10 global plants after cyberattack",
     "link": "https://en.yna.co.kr/view/AEN20261207004055320",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/08 05:30",
+    "headline": "LG Energy resumes some battery output after cyberattack",
+    "link": "https://www.japantimes.co.jp/business/2026/12/07/companies/lg-energy-resumes-battery-output/",
+    "source": "JapanTimes",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/08 05:30",
+    "headline": "Cyberattack disrupts LG Energy Solution&apos;s global production, puts LG Group on alert",
+    "link": "https://www.koreaherald.com/article/10961452",
+    "source": "KoreaHerald",
+    "comment": ""
   }
 ]
