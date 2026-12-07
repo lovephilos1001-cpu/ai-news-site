@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "유가·자원전쟁",
-    "date_kst": "10/12 21:56",
-    "headline": "[속보 10/12 21:56] Ukraine’s Zelenskyy accuses Russia of violating Trump’s ‘energy ceasefire’",
-    "link": "https://www.aljazeera.com/news/2026/10/12/ukraines-zelenskyy-accuses-russia-of-violating-trumps-energy-ceasefire?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
-    "date_kst": "10/12 22:00",
-    "headline": "Zelenskyy accuses Russia of violating Trump’s energy ceasefire as drone attacks continue",
-    "link": "https://www.cnbc.com/2026/10/12/russia-ukraine-energy-ceasefire-trump.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
     "date_kst": "10/12 22:00",
     "headline": "Ukraine’s Zelenskyy accuses Russia of violating Trump’s ‘energy ceasefire’",
     "link": "https://www.aljazeera.com/news/2026/10/12/ukraines-zelenskyy-accuses-russia-of-violating-trumps-energy-ceasefire?traffic_source=rss",
@@ -1442,5 +1428,19 @@
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
     "source": "AlJazeera",
     "comment": ""
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/07 16:11",
+    "headline": "[속보 12/07 16:11] (3rd LD) LG Energy Solution suspends global production after cyberattack",
+    "link": "https://en.yna.co.kr/view/AEN20261207004053320",
+    "source": "YonhapEN"
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/07 16:56",
+    "headline": "[속보 12/07 16:56] (4th LD) LG Energy Solution resumes production at 7 global plants after cyberattack",
+    "link": "https://en.yna.co.kr/view/AEN20261207004054320",
+    "source": "YonhapEN"
   }
 ]

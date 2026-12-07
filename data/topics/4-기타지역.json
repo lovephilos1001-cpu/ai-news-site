@@ -1,22 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/28 16:00",
-    "headline": "Herald Business managing editor to receive Sungkyunkwan University alumni journalism award",
-    "link": "https://www.koreaherald.com/article/10952097",
-    "source": "KoreaHerald",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/28 16:00",
-    "headline": "Hackers breach US Air Force Cloud One platform, putting military data at risk",
-    "link": "https://www.scmp.com/news/world/united-states-canada/article/3376087/hackers-breach-us-air-force-cloud-one-platform-putting-military-data-risk",
-    "source": "SCMP",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/28 20:41",
     "headline": "[속보 11/28 20:41] Explosion at a school in eastern Afghanistan kills 7, wounds more than 90",
     "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
@@ -1479,5 +1463,19 @@
     "link": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
     "source": "AlJazeera",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/07 16:11",
+    "headline": "[속보 12/07 16:11] (3rd LD) LG Energy Solution suspends global production after cyberattack",
+    "link": "https://en.yna.co.kr/view/AEN20261207004053320",
+    "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/07 16:56",
+    "headline": "[속보 12/07 16:56] (4th LD) LG Energy Solution resumes production at 7 global plants after cyberattack",
+    "link": "https://en.yna.co.kr/view/AEN20261207004054320",
+    "source": "YonhapEN"
   }
 ]
