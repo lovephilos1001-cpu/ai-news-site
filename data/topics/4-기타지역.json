@@ -1,27 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/29 01:11",
-    "headline": "[속보 11/29 01:11] Video shows aftermath of deadly air strike at Myanmar wedding venue",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/29 01:11",
-    "headline": "[속보 11/29 01:11] Myanmar air strike on wedding venue kills 20, including children: witnesses",
-    "link": "https://www.scmp.com/news/asia/southeast-asia/article/3376152/myanmar-air-strike-wedding-venue-kills-20-including-children-witnesses",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/29 02:26",
-    "headline": "[속보 11/29 02:26] Dozens killed in Myanmar military strikes on wedding venue and school",
-    "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/29 02:41",
     "headline": "[속보 11/29 02:41] Dozens reported killed in series of Myanmar air attacks",
     "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
@@ -1474,5 +1453,29 @@
     "headline": "[속보 12/07 20:56] LG Energy resumes some battery output after cyberattack",
     "link": "https://www.japantimes.co.jp/business/2026/12/07/companies/lg-energy-resumes-battery-output/",
     "source": "JapanTimes"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/07 22:00",
+    "headline": "Japan’s biggest IPO of 2026 suspended after cyberattack",
+    "link": "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/07 22:00",
+    "headline": "Malaysia sends migrants back to war-torn Myanmar",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/07 22:00",
+    "headline": "LG Energy resumes some battery output after cyberattack",
+    "link": "https://www.japantimes.co.jp/business/2026/12/07/companies/lg-energy-resumes-battery-output/",
+    "source": "JapanTimes",
+    "comment": ""
   }
 ]

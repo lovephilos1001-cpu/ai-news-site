@@ -1176,5 +1176,21 @@
     "headline": "[속보 12/07 20:56] Israeli air strike in Gaza kills at least two Palestinians",
     "link": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/07 22:00",
+    "headline": "Israeli strike kills Hamas military chief in Gaza",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+    "source": "NPR",
+    "comment": ""
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/07 22:00",
+    "headline": "Israeli air strike in Gaza kills at least two Palestinians",
+    "link": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
   }
 ]
