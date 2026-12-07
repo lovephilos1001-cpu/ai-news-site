@@ -2,14 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "11/29 05:30",
-    "headline": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/29 05:30",
     "headline": "Myanmar air strike on wedding venue kills 20, including children: witnesses",
     "link": "https://www.scmp.com/news/asia/southeast-asia/article/3376152/myanmar-air-strike-wedding-venue-kills-20-including-children-witnesses",
     "source": "SCMP",
@@ -1477,5 +1469,12 @@
     "link": "https://www.koreaherald.com/article/10961452",
     "source": "KoreaHerald",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/08 06:11",
+    "headline": "[속보 12/08 06:11] Cyberattack Shuts Down LG Energy’s Entire Global Battery Production Network",
+    "link": "https://oilprice.com/Energy/Energy-General/Cyberattack-Shuts-Down-LG-Energys-Entire-Global-Battery-Production-Network.html",
+    "source": "OilPrice"
   }
 ]

@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "유가·자원전쟁",
-    "date_kst": "10/14 12:26",
-    "headline": "[속보 10/14 12:26] Germany puts Ukrainian on trial accused of blowing up Nord Stream pipelines",
-    "link": "https://www.bbc.co.uk/news/articles/cw99zpmnxzmjo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
     "date_kst": "10/14 12:41",
     "headline": "[속보 10/14 12:41] Trump's diesel deal with Russia equals less than two weeks of U.S. demand",
     "link": "https://www.cnbc.com/2026/10/13/trump-putin-zelenskyy-russia-ukraine-diesel-oil-price.html",
@@ -1447,5 +1440,12 @@
     "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Strikes-Tanker-Trying-to-Breach-Blockade-Against-Iran.html",
     "source": "OilPrice",
     "comment": ""
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/08 06:11",
+    "headline": "[속보 12/08 06:11] Cyberattack Shuts Down LG Energy’s Entire Global Battery Production Network",
+    "link": "https://oilprice.com/Energy/Energy-General/Cyberattack-Shuts-Down-LG-Energys-Entire-Global-Battery-Production-Network.html",
+    "source": "OilPrice"
   }
 ]
