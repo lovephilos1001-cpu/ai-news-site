@@ -1,22 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/28 22:00",
-    "headline": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-    "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/28 22:00",
-    "headline": "Afghanistan school explosion kills 7 pupils, over 90 injured",
-    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3376136/afghanistan-school-explosion-kills-7-pupils-over-90-injured",
-    "source": "SCMP",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/29 01:11",
     "headline": "[속보 11/29 01:11] Video shows aftermath of deadly air strike at Myanmar wedding venue",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
@@ -1476,5 +1460,19 @@
     "headline": "[속보 12/07 17:56] Cyberattack disrupts LG Energy Solution&apos;s global production, puts LG Group on alert",
     "link": "https://www.koreaherald.com/article/10961452",
     "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/07 20:56",
+    "headline": "[속보 12/07 20:56] Japan’s biggest IPO of 2026 suspended after cyberattack",
+    "link": "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/07 20:56",
+    "headline": "[속보 12/07 20:56] LG Energy resumes some battery output after cyberattack",
+    "link": "https://www.japantimes.co.jp/business/2026/12/07/companies/lg-energy-resumes-battery-output/",
+    "source": "JapanTimes"
   }
 ]
