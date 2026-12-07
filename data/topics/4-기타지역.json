@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/27 11:11",
-    "headline": "[속보 11/27 11:11] N. Korean troops cross inter-Korean border about 40 times over past 2 months: lawmaker",
-    "link": "https://www.koreaherald.com/article/10951490",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/27 11:26",
     "headline": "[속보 11/27 11:26] (LEAD) N. Korean troops cross inter-Korean border about 40 times over past 2 months: lawmaker",
     "link": "https://en.yna.co.kr/view/AEN20261127002051315",
@@ -1483,5 +1476,12 @@
     "headline": "[속보 12/07 09:56] Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
     "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
     "source": "BBC"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/07 10:11",
+    "headline": "[속보 12/07 10:11] US military launches another boat strike in Caribbean Sea, killing two",
+    "link": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
