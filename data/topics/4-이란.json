@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "이란",
-    "date_kst": "11/03 10:11",
-    "headline": "[속보 11/03 10:11] Trump signals progress on Iran deal as Tehran pushes faster ceasefire",
-    "link": "https://www.aljazeera.com/news/2026/11/2/iran-pushing-accelerated-plan-for-ceasefire-talks-with-us?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "이란",
-    "date_kst": "11/03 12:26",
-    "headline": "[속보 11/03 12:26] US reportedly strikes Iran’s Qeshm Island as Vance voices optimism about a deal",
-    "link": "https://www.theguardian.com/world/2026/nov/03/us-strikes-irans-qeshm-island",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "이란",
     "date_kst": "11/03 12:26",
     "headline": "[속보 11/03 12:26] U.S. reportedly strikes Iran's Qeshm Island as Vance hopes for ‘negotiated settlement’ with Tehran",
     "link": "https://www.cnbc.com/2026/11/03/iran-us-vance-trump-strikes.html",
@@ -1467,5 +1453,19 @@
     "headline": "[속보 12/03 16:56] Iran war live: Strikes hit near Sanaa airport; 4 injured in Riyadh attack",
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/07 09:26",
+    "headline": "[속보 12/07 09:26] Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/07 09:26",
+    "headline": "[속보 12/07 09:26] US Democrats see leverage to restrict Iran war",
+    "link": "https://www.koreaherald.com/article/10960377",
+    "source": "KoreaHerald"
   }
 ]

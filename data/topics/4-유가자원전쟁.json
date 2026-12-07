@@ -1,27 +1,6 @@
 [
   {
     "topic_name": "유가·자원전쟁",
-    "date_kst": "10/12 00:41",
-    "headline": "[속보 10/12 00:41] Trump says Ukraine and Russia agree to ‘energy ceasefire’",
-    "link": "https://www.aljazeera.com/news/2026/10/11/trump-says-ukraine-russia-agree-to-energy-ceasefire-2?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
-    "date_kst": "10/12 05:41",
-    "headline": "[속보 10/12 05:41] Zelenskyy welcomes US-announced energy ceasefire",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/10/11/zelenskyy-welcomes-us-announced-energy-ceasefire?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
-    "date_kst": "10/12 15:56",
-    "headline": "[속보 10/12 15:56] Zelensky backs Trump's 'energy ceasefire' but says Russia continues to hit power plants",
-    "link": "https://www.bbc.co.uk/news/articles/c6pvg4jyz1m0o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
     "date_kst": "10/12 15:56",
     "headline": "[속보 10/12 15:56] Oil falls after Trump declares 'energy ceasefire' between Russia and Ukraine",
     "link": "https://www.cnbc.com/2026/10/12/oil-prics-today-iran-us-saudi-arabia-crude-.html",
@@ -1440,5 +1419,26 @@
     "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
     "comment": ""
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/07 09:26",
+    "headline": "[속보 12/07 09:26] Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/07 09:26",
+    "headline": "[속보 12/07 09:26] Another American aircraft brought down U.S. F-16 jet near Strait of Hormuz, U.S. military says",
+    "link": "https://www.japantimes.co.jp/news/2026/12/07/world/us-f16-jet-strait-of-hormuz/",
+    "source": "JapanTimes"
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/07 09:56",
+    "headline": "[속보 12/07 09:56] Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+    "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
   }
 ]
