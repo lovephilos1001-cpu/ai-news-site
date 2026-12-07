@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "유가·자원전쟁",
-    "date_kst": "10/13 17:56",
-    "headline": "[속보 10/13 17:56] Trump’s diesel deal with Putin causes GOP heartburn before vote",
-    "link": "https://www.japantimes.co.jp/news/2026/10/13/world/politics/trump-putin-deal-midterms/",
-    "source": "JapanTimes"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
     "date_kst": "10/13 20:11",
     "headline": "[속보 10/13 20:11] India to gain? Trump’s Russian diesel deal offers New Delhi leverage",
     "link": "https://www.scmp.com/week-asia/economics/article/3370749/india-gain-trumps-russian-diesel-deal-offers-delhi-leverage?utm_source=rss_feed",
@@ -1443,5 +1436,12 @@
     "headline": "[속보 12/07 22:41] U.S. Strikes Tanker Trying to Breach Blockade Against Iran",
     "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Strikes-Tanker-Trying-to-Breach-Blockade-Against-Iran.html",
     "source": "OilPrice"
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/07 23:11",
+    "headline": "[속보 12/07 23:11] (5th LD) LG Energy Solution resumes production at 10 global plants after cyberattack",
+    "link": "https://en.yna.co.kr/view/AEN20261207004055320",
+    "source": "YonhapEN"
   }
 ]
