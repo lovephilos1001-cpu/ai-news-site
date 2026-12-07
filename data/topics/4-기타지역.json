@@ -1,29 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/28 05:30",
-    "headline": "N. Korean troops breach military demarcation line some 40 times since October",
-    "link": "https://www.koreaherald.com/article/10952040",
-    "source": "KoreaHerald",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/28 05:30",
-    "headline": "N. Korean troops cross inter-Korean border about 40 times over past 2 months: lawmaker",
-    "link": "https://www.koreaherald.com/article/10951684",
-    "source": "KoreaHerald",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/28 11:26",
-    "headline": "[속보 11/28 11:26] Hackers breach US Air Force Cloud One platform, putting military data at risk",
-    "link": "https://www.scmp.com/news/world/united-states-canada/article/3376087/hackers-breach-us-air-force-cloud-one-platform-putting-military-data-risk",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/28 16:00",
     "headline": "Herald Business managing editor to receive Sungkyunkwan University alumni journalism award",
     "link": "https://www.koreaherald.com/article/10952097",
@@ -1478,5 +1455,29 @@
     "headline": "[속보 12/07 15:41] Malaysia sends migrants back to war-torn Myanmar",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/07 16:00",
+    "headline": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+    "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/07 16:00",
+    "headline": "Malaysia sends migrants back to war-torn Myanmar",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/07 16:00",
+    "headline": "US military launches another boat strike in Caribbean Sea, killing two",
+    "link": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
   }
 ]

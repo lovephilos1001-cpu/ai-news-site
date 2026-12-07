@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "이란",
-    "date_kst": "11/03 12:26",
-    "headline": "[속보 11/03 12:26] Explosions hit Iran’s Qeshm Island as US media report US strikes in Hormuz",
-    "link": "https://www.aljazeera.com/news/2026/11/3/explosions-hit-irans-qeshm-island-as-us-media-report-us-strikes-in-hormuz?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "이란",
     "date_kst": "11/03 12:56",
     "headline": "[속보 11/03 12:56] US strikes Iran ahead of midterm elections",
     "link": "https://www.bbc.co.uk/news/articles/cx240mrm3g8vo?at_medium=RSS&at_campaign=rss",
@@ -1467,5 +1460,13 @@
     "headline": "[속보 12/07 11:26] US military says downed F-16 ‘incorrectly targeted’ by own side near Iran",
     "link": "https://www.scmp.com/news/world/middle-east/article/3377046/us-says-downed-f-16-fighter-jet-incorrectly-targeted-own-side",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/07 16:00",
+    "headline": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
   }
 ]
