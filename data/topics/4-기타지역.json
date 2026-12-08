@@ -2,14 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "11/30 05:30",
-    "headline": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-    "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-    "source": "NPR",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/30 05:30",
     "headline": "50 dead following Myanmar weekend air strikes on wedding venue, market",
     "link": "https://www.scmp.com/news/asia/southeast-asia/article/3376190/50-dead-following-myanmar-weekend-air-strikes-wedding-venue-market",
     "source": "SCMP",
@@ -1473,5 +1465,12 @@
     "headline": "[속보 12/08 18:26] Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz",
     "link": "https://oilprice.com/Latest-Energy-News/World-News/Qatari-LNG-Tanker-Ablaze-After-Strike-in-Strait-of-Hormuz.html",
     "source": "OilPrice"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/08 19:11",
+    "headline": "[속보 12/08 19:11] Pakistan confirms air strike in Afghanistan, says ‘more than three dozen’ killed",
+    "link": "https://www.scmp.com/news/asia/south-asia/article/3377270/pakistani-air-strike-afghanistan-kills-3-security-personnel-officials-say",
+    "source": "SCMP"
   }
 ]
