@@ -1,43 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/29 22:00",
-    "headline": "Dozens killed in Myanmar military strikes on wedding venue and school",
-    "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/29 22:00",
-    "headline": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
-    "link": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/29 22:41",
-    "headline": "[속보 11/29 22:41] Saudi-led coalition strikes Houthi targets in Yemen",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/29 23:26",
-    "headline": "[속보 11/29 23:26] Bondi Beach shooting hero awarded top bravery honour in Australia",
-    "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/29 23:26",
-    "headline": "[속보 11/29 23:26] Bondi Beach attack hero receives Australia’s highest bravery award",
-    "link": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/30 02:11",
     "headline": "[속보 11/30 02:11] More than 50 dead after military air strikes in Myanmar, including on market and wedding",
     "link": "https://www.france24.com/en/asia-pacific/20261129-more-than-50-people-dead-after-military-air-strikes-in-myanmar-including-market-and-wedding",
@@ -1475,5 +1438,40 @@
     "link": "https://en.yna.co.kr/view/AEN20261208005352320",
     "source": "YonhapEN",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/08 17:41",
+    "headline": "[속보 12/08 17:41] Afghanistan says at least three soldiers killed in Pakistani strike",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/08 17:41",
+    "headline": "[속보 12/08 17:41] Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
+    "link": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/08 17:41",
+    "headline": "[속보 12/08 17:41] Pakistani air strike in Afghanistan kills 3 security personnel, officials say",
+    "link": "https://www.scmp.com/news/asia/south-asia/article/3377270/pakistani-air-strike-afghanistan-kills-3-security-personnel-officials-say",
+    "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/08 17:41",
+    "headline": "[속보 12/08 17:41] Hanwha Aerospace partners with French firms on long-range precision strike systems",
+    "link": "https://www.koreaherald.com/article/10963017",
+    "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/08 17:56",
+    "headline": "[속보 12/08 17:56] Indonesia evacuates more than 3,600 from riot-hit Papua city, military says",
+    "link": "https://www.scmp.com/news/asia/southeast-asia/article/3377276/indonesia-evacuates-more-3600-riot-hit-papua-city-military-says",
+    "source": "SCMP"
   }
 ]
