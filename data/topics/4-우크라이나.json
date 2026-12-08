@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "10/21 04:56",
-    "headline": "[속보 10/21 04:56] Ukraine getting early warnings about Russian missiles again, ‘grateful’ Zelensky says",
-    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3371510/ukraine-us-hold-norway-peace-talks-amid-rising-zelensky-trump-tension",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "10/21 05:26",
-    "headline": "[속보 10/21 05:26] US has resumed sharing intelligence with Ukraine about Russian strikes, says Zelenskyy",
-    "link": "https://www.theguardian.com/world/2026/oct/20/us-has-resumed-sharing-intelligence-with-ukraine-about-russian-strikes-says-zelenskyy",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "10/21 15:11",
     "headline": "[속보 10/21 15:11] Musk ordered slowdown of Starlink service Ukraine military relies on, report says",
     "link": "https://www.scmp.com/news/world/russia-central-asia/article/3371563/musk-ordered-slowdown-starlink-service-ukraine-military-relies-report-says",
@@ -1454,5 +1440,19 @@
     "link": "https://oilprice.com/Geopolitics/Europe/CIA-Warns-Ukraine-War-Will-Drag-On-Through-Winter.html",
     "source": "OilPrice",
     "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/08 12:56",
+    "headline": "[속보 12/08 12:56] UK to supply Ukraine with more long-range missiles, Burnham says during Zelensky visit",
+    "link": "https://www.scmp.com/news/world/europe/article/3377190/uk-supply-ukraine-more-long-range-missiles-burnham-says-during-zelensky-visit",
+    "source": "SCMP"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/08 12:56",
+    "headline": "[속보 12/08 12:56] Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
+    "link": "https://www.koreaherald.com/article/10962548",
+    "source": "KoreaHerald"
   }
 ]
