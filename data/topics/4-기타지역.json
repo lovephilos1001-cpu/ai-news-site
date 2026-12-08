@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/30 11:11",
-    "headline": "[속보 11/30 11:11] (URGENT) 3 injured in stabbing attack at middle school in Sejong: police",
-    "link": "https://en.yna.co.kr/view/AEN20261130004800315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/30 14:56",
     "headline": "[속보 11/30 14:56] Lee calls for ‘all-out war’ on drug crime",
     "link": "https://www.koreaherald.com/article/10954123",
@@ -1469,5 +1462,13 @@
     "headline": "[속보 12/08 21:11] Germany elects first far-right state premier since World War II in AfD coup",
     "link": "https://www.scmp.com/news/world/europe/article/3377311/far-right-afd-loses-first-round-vote-premier-east-german-state",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/08 22:00",
+    "headline": "Far right takes power in German state for first time since World War Two",
+    "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
   }
 ]
