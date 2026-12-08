@@ -1,28 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/29 12:11",
-    "headline": "[속보 11/29 12:11] An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-    "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
-    "source": "NPR"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/29 12:11",
-    "headline": "[속보 11/29 12:11] Explosion at a school in eastern Afghanistan kills 10, wounds 110",
-    "link": "https://www.koreaherald.com/article/10952812",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/29 16:00",
-    "headline": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-    "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
-    "source": "NPR",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/29 16:00",
     "headline": "Dozens killed in Myanmar military strikes on wedding venue and school",
     "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
@@ -1475,5 +1453,26 @@
     "headline": "[속보 12/08 09:26] LG Energy resumes operations at 13 plants after cyberattack",
     "link": "https://www.koreaherald.com/article/10962001",
     "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/08 10:11",
+    "headline": "[속보 12/08 10:11] (LEAD) LG Energy resumes operations at 13 plants after cyberattack",
+    "link": "https://en.yna.co.kr/view/AEN20261208001651320",
+    "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/08 10:26",
+    "headline": "[속보 12/08 10:26] More than 100 states pledge to uphold rules of war at Jordan conference",
+    "link": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/08 10:26",
+    "headline": "[속보 12/08 10:26] More than 100 states sign declaration to uphold rules of war",
+    "link": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/100-states-rules-war-global-violations/",
+    "source": "JapanTimes"
   }
 ]
