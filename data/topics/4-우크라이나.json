@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "10/22 22:11",
-    "headline": "[속보 10/22 22:11] Russia and Ukraine trade attacks despite pledging to resume peace talks",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/10/22/russia-and-ukraine-trade-attacks-despite-pledging-to-resume-peace-talks?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "10/22 22:11",
-    "headline": "[속보 10/22 22:11] Russia and Ukraine trade major attacks as Trump touts progress",
-    "link": "https://www.scmp.com/news/world/europe/article/3371739/russia-and-ukraine-trade-major-attacks-trump-touts-progress",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "10/23 03:56",
     "headline": "[속보 10/23 03:56] Ukraine hit by strikes after Russia agrees to new peace talks",
     "link": "https://www.bbc.co.uk/news/videos/c9146p1vx888o?at_medium=RSS&at_campaign=rss",
@@ -1457,6 +1443,22 @@
     "headline": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
     "link": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid?traffic_source=rss",
     "source": "AlJazeera",
+    "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/09 05:30",
+    "headline": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+    "link": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+    "source": "CNBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/09 05:30",
+    "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
     "comment": ""
   }
 ]
