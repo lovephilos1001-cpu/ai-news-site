@@ -2,13 +2,6 @@
   {
     "topic_name": "유가·자원전쟁",
     "date_kst": "10/14 12:41",
-    "headline": "[속보 10/14 12:41] Trump's diesel deal with Russia equals less than two weeks of U.S. demand",
-    "link": "https://www.cnbc.com/2026/10/13/trump-putin-zelenskyy-russia-ukraine-diesel-oil-price.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
-    "date_kst": "10/14 12:41",
     "headline": "[속보 10/14 12:41] How will a diesel deal with Russia impact the U.S. market?",
     "link": "https://www.npr.org/2026/10/13/nx-s1-6000118/how-will-a-diesel-deal-with-russia-impact-the-u-s-market",
     "source": "NPR"
@@ -1447,5 +1440,12 @@
     "headline": "[속보 12/08 06:11] Cyberattack Shuts Down LG Energy’s Entire Global Battery Production Network",
     "link": "https://oilprice.com/Energy/Energy-General/Cyberattack-Shuts-Down-LG-Energys-Entire-Global-Battery-Production-Network.html",
     "source": "OilPrice"
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/08 09:26",
+    "headline": "[속보 12/08 09:26] LG Energy resumes operations at 13 plants after cyberattack",
+    "link": "https://www.koreaherald.com/article/10962001",
+    "source": "KoreaHerald"
   }
 ]
