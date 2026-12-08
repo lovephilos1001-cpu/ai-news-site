@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "10/21 15:11",
-    "headline": "[속보 10/21 15:11] Musk ordered slowdown of Starlink service Ukraine military relies on, report says",
-    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3371563/musk-ordered-slowdown-starlink-service-ukraine-military-relies-report-says",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "10/21 21:11",
     "headline": "[속보 10/21 21:11] Trump envoy Witkoff meets Russia’s Putin for Ukraine war talks",
     "link": "https://www.aljazeera.com/news/2026/10/21/witkoff-in-russia-for-putin-meeting-after-positive-talks-with-zelenskyy?traffic_source=rss",
@@ -1454,5 +1447,12 @@
     "headline": "[속보 12/08 12:56] Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
     "link": "https://www.koreaherald.com/article/10962548",
     "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/08 15:11",
+    "headline": "[속보 12/08 15:11] Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
   }
 ]
