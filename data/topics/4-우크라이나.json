@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "10/22 01:41",
-    "headline": "[속보 10/22 01:41] Russia says it is ready to resume talks with Ukraine and US to end war",
-    "link": "https://www.bbc.co.uk/news/articles/cq3djn5nxx12o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "10/22 06:41",
     "headline": "[속보 10/22 06:41] Missiles hit Kyiv after Russia agrees to US call to resume Ukraine peace talks",
     "link": "https://www.bbc.co.uk/news/articles/cq3djn5nxx12o?at_medium=RSS&at_campaign=rss",
@@ -1455,5 +1448,12 @@
     "headline": "[속보 12/08 19:11] Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
     "link": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
     "source": "CNBC"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/08 20:55",
+    "headline": "[속보 12/08 20:55] US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
+    "link": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
