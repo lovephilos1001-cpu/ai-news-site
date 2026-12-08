@@ -2,14 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "11/30 05:30",
-    "headline": "50 dead following Myanmar weekend air strikes on wedding venue, market",
-    "link": "https://www.scmp.com/news/asia/southeast-asia/article/3376190/50-dead-following-myanmar-weekend-air-strikes-wedding-venue-market",
-    "source": "SCMP",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/30 05:30",
     "headline": "Pakistan will send troops, support Saudi Arabia after Houthi attacks",
     "link": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks",
     "source": "SCMP",
@@ -1472,5 +1464,12 @@
     "headline": "[속보 12/08 19:11] Pakistan confirms air strike in Afghanistan, says ‘more than three dozen’ killed",
     "link": "https://www.scmp.com/news/asia/south-asia/article/3377270/pakistani-air-strike-afghanistan-kills-3-security-personnel-officials-say",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/08 20:11",
+    "headline": "[속보 12/08 20:11] Rail workers threaten to launch planned strike amid no breakthrough",
+    "link": "https://www.koreaherald.com/article/10963112",
+    "source": "KoreaHerald"
   }
 ]
