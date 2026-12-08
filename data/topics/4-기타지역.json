@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/30 06:41",
-    "headline": "[속보 11/30 06:41] Houthis say they struck Jeddah port, Saudi gas and military targets",
-    "link": "https://www.scmp.com/news/world/middle-east/article/3376214/houthis-say-they-struck-jeddah-port-saudi-gas-and-military-targets",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/30 09:26",
-    "headline": "[속보 11/30 09:26] Innospace successfully conducts test flight of suborbital rocket from Brazil",
-    "link": "https://www.koreaherald.com/article/10953351",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/30 11:11",
     "headline": "[속보 11/30 11:11] (URGENT) 3 injured in stabbing attack at middle school in Sejong: police",
     "link": "https://en.yna.co.kr/view/AEN20261130004800315",
@@ -1469,5 +1455,19 @@
     "headline": "[속보 12/08 20:55] Pakistan says air strikes kill dozens in Afghanistan",
     "link": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/08 21:11",
+    "headline": "[속보 12/08 21:11] Pakistan says air attacks kill dozens in Afghanistan",
+    "link": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/08 21:11",
+    "headline": "[속보 12/08 21:11] Germany elects first far-right state premier since World War II in AfD coup",
+    "link": "https://www.scmp.com/news/world/europe/article/3377311/far-right-afd-loses-first-round-vote-premier-east-german-state",
+    "source": "SCMP"
   }
 ]
