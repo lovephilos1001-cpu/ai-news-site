@@ -17,6 +17,7 @@ https://marketbriefwire.com/paid/premium.json — $0.01/요청, x402 프로토�
 x402 사양: https://www.x402.org/
 
 ## 최근 브리핑
+- [[12/08 16:00] Vance says Jensen Huang hearing shows Congress should strengthen export controls](https://marketbriefwire.com/20261208-0702.html) — 12/08 16:00
 - [[12/08 05:30] SK하이닉스·TSMC, 엔비디아 의존도 낮춘다…매출 20% 집중 부담 - AI타임스](https://marketbriefwire.com/20261207-2032.html) — 12/08 05:30
 - [[12/07 22:00] 中 텅스텐 매장량 두 배 되나…AI 반도체 광물 공급망 주목 - 머니투데이](https://marketbriefwire.com/20261207-1302.html) — 12/07 22:00
 - [[12/07 16:00] 中 텅스텐 매장량 두 배 되나…AI 반도체 광물 공급망 주목 - 머니투데이](https://marketbriefwire.com/20261207-0702.html) — 12/07 16:00
@@ -36,4 +37,3 @@ x402 사양: https://www.x402.org/
 - [[12/02 22:00] 한·대만 50차 경제협력위원회…AI·반도체 공급망 협력 논의 - 매일경제 마켓](https://marketbriefwire.com/20261202-1302.html) — 12/02 22:00
 - [[12/02 16:00] 한·대만 50차 경제협력위원회…AI·반도체 공급망 협력 논의 - 매일경제 마켓](https://marketbriefwire.com/20261202-0702.html) — 12/02 16:00
 - [[12/02 05:30] Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography](https://marketbriefwire.com/20261201-2031.html) — 12/02 05:30
-- [[12/01 23:08] Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography](https://marketbriefwire.com/20261201-1410.html) — 12/01 23:08

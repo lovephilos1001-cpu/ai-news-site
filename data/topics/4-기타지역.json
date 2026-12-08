@@ -1,35 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/29 20:41",
-    "headline": "[속보 11/29 20:41] Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
-    "link": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/29 20:41",
-    "headline": "[속보 11/29 20:41] 50 dead following Myanmar weekend air strikes on wedding venue, market",
-    "link": "https://www.scmp.com/news/asia/southeast-asia/article/3376190/50-dead-following-myanmar-weekend-air-strikes-wedding-venue-market",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/29 20:41",
-    "headline": "[속보 11/29 20:41] Pakistan will send troops, support Saudi Arabia after Houthi attacks",
-    "link": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "11/29 22:00",
-    "headline": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-    "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-    "source": "NPR",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/29 22:00",
     "headline": "Dozens killed in Myanmar military strikes on wedding venue and school",
     "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
@@ -1472,5 +1443,37 @@
     "headline": "[속보 12/08 15:11] Personal info of some 5.7 mln digital wallet service users breached in cyberattack",
     "link": "https://en.yna.co.kr/view/AEN20261208005351320",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/08 16:00",
+    "headline": "More than 100 states pledge to uphold rules of war at Jordan conference",
+    "link": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/08 16:00",
+    "headline": "More than 100 states sign declaration to uphold rules of war",
+    "link": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/100-states-rules-war-global-violations/",
+    "source": "JapanTimes",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/08 16:00",
+    "headline": "Personal info of some 5.7m digital wallet service users breached in cyberattack",
+    "link": "https://www.koreaherald.com/article/10962763",
+    "source": "KoreaHerald",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/08 16:00",
+    "headline": "(LEAD) Personal info of some 5.7 mln digital wallet service users breached in cyberattack",
+    "link": "https://en.yna.co.kr/view/AEN20261208005352320",
+    "source": "YonhapEN",
+    "comment": ""
   }
 ]
