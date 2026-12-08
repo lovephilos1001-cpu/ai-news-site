@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "11/30 02:11",
-    "headline": "[속보 11/30 02:11] More than 50 dead after military air strikes in Myanmar, including on market and wedding",
-    "link": "https://www.france24.com/en/asia-pacific/20261129-more-than-50-people-dead-after-military-air-strikes-in-myanmar-including-market-and-wedding",
-    "source": "France24"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "11/30 05:30",
     "headline": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
     "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
@@ -1473,5 +1466,12 @@
     "headline": "[속보 12/08 17:56] Indonesia evacuates more than 3,600 from riot-hit Papua city, military says",
     "link": "https://www.scmp.com/news/asia/southeast-asia/article/3377276/indonesia-evacuates-more-3600-riot-hit-papua-city-military-says",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/08 18:26",
+    "headline": "[속보 12/08 18:26] Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Qatari-LNG-Tanker-Ablaze-After-Strike-in-Strait-of-Hormuz.html",
+    "source": "OilPrice"
   }
 ]
