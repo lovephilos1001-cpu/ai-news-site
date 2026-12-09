@@ -2,13 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/01 12:11",
-    "headline": "[속보 12/01 12:11] Seventeen’s Hoshi medically discharged from military following knee injury",
-    "link": "https://www.koreaherald.com/article/10955199",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/01 12:11",
     "headline": "[속보 12/01 12:11] Seventeen's Hoshi discharged from military due to injury",
     "link": "https://en.yna.co.kr/view/AEN20261201006200315",
     "source": "YonhapEN"
@@ -1465,5 +1458,12 @@
     "headline": "[속보 12/09 19:10] (LEAD) N. Korea fires multiple short-range ballistic missiles toward East Sea: JCS",
     "link": "https://en.yna.co.kr/view/AEN20261209009251315",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/09 19:56",
+    "headline": "[속보 12/09 19:56] Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
