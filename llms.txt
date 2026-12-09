@@ -17,6 +17,7 @@ https://marketbriefwire.com/paid/premium.json — $0.01/요청, x402 프로토�
 x402 사양: https://www.x402.org/
 
 ## 최근 브리핑
+- [[12/09 16:00] 씨티 "내년 코스피 7,500…AI 반도체 성장세 지속" - 연합뉴스](https://marketbriefwire.com/20261209-0702.html) — 12/09 16:00
 - [[12/09 05:30] 美 기준금리 인상 수순…AI 반도체 실적에 주목 - 연합뉴스TV](https://marketbriefwire.com/20261208-2032.html) — 12/09 05:30
 - [[12/08 22:00] 美 기준금리 인상 수순…AI 반도체 실적에 주목 - 연합뉴스TV](https://marketbriefwire.com/20261208-1302.html) — 12/08 22:00
 - [[12/08 16:00] Vance says Jensen Huang hearing shows Congress should strengthen export controls](https://marketbriefwire.com/20261208-0702.html) — 12/08 16:00
@@ -36,4 +37,3 @@ x402 사양: https://www.x402.org/
 - [[12/03 22:00] 젠슨 황 "AI 반도체 수출통제 준수 강화하겠다" - 지디넷코리아](https://marketbriefwire.com/20261203-1302.html) — 12/03 22:00
 - [[12/03 16:00] 미국 산업안보국의 첨단 AI 반도체 원격 이용 관련 수출통제 강화와 우리 기업의 대응 전략 - 법률신문](https://marketbriefwire.com/20261203-0702.html) — 12/03 16:00
 - [[12/03 05:30] 엔비디아, HBM 안 쓰는 AI 반도체 기업과 손잡았다…삼성전자·SK하이닉스 긴장할 새 변수 - 데일리25](https://marketbriefwire.com/20261202-2032.html) — 12/03 05:30
-- [[12/02 22:00] 한·대만 50차 경제협력위원회…AI·반도체 공급망 협력 논의 - 매일경제 마켓](https://marketbriefwire.com/20261202-1302.html) — 12/02 22:00

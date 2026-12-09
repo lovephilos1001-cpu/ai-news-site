@@ -2,13 +2,6 @@
   {
     "topic_name": "유가·자원전쟁",
     "date_kst": "10/15 00:56",
-    "headline": "[속보 10/15 00:56] Container ship sinks near strait of Hormuz amid surge in Iranian attacks",
-    "link": "https://www.theguardian.com/world/2026/oct/14/container-ship-sinks-strait-of-hormuz-surge-iranian-attacks-iran-us-midterm-elections",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
-    "date_kst": "10/15 00:56",
     "headline": "[속보 10/15 00:56] Container ship sinks in Strait of Hormuz as Iran steps up attacks",
     "link": "https://www.cnbc.com/2026/10/14/container-ship-sinks-strait-hormuz-as-iran-war-attacks.html",
     "source": "CNBC"
@@ -1447,5 +1440,13 @@
     "headline": "[속보 12/09 15:41] Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
     "link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
     "source": "CNBC"
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/09 16:00",
+    "headline": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+    "link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+    "source": "CNBC",
+    "comment": ""
   }
 ]

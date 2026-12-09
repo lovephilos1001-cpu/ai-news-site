@@ -2,14 +2,6 @@
   {
     "topic_name": "이란",
     "date_kst": "11/03 16:00",
-    "headline": "U.S. reportedly strikes Iran's Qeshm Island as Vance hopes for ‘negotiated settlement’ with Tehran",
-    "link": "https://www.cnbc.com/2026/11/03/iran-us-vance-trump-strikes.html",
-    "source": "CNBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "이란",
-    "date_kst": "11/03 16:00",
     "headline": "US strikes Iran ahead of midterm elections",
     "link": "https://www.bbc.co.uk/news/articles/cx240mrm3g8vo?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
@@ -1469,5 +1461,13 @@
     "headline": "[속보 12/09 15:41] Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
     "link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
     "source": "CNBC"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/09 16:00",
+    "headline": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+    "link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+    "source": "CNBC",
+    "comment": ""
   }
 ]
