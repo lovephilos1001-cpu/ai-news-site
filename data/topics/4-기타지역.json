@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/01 04:41",
-    "headline": "[속보 12/01 04:41] Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-    "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/01 04:41",
-    "headline": "[속보 12/01 04:41] Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/01 05:30",
     "headline": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
     "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
@@ -1466,5 +1452,19 @@
     "headline": "[속보 12/09 11:41] Riyadh’s iconic Kingdom Tower damaged as Houthi attacks on Saudi capital escalate",
     "link": "https://www.scmp.com/news/world/middle-east/article/3377363/saudi-kingdom-tower-damaged-latest-houthi-strike-riyadh-landmarks",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/09 12:26",
+    "headline": "[속보 12/09 12:26] AI is ‘slipping beyond our control’, top Microsoft executive warns",
+    "link": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/09 12:56",
+    "headline": "[속보 12/09 12:56] Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+    "link": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
