@@ -526,5 +526,21 @@
     "headline": "[속보 12/09 19:10] North Korea fires ballistic missiles ahead of Trump-Xi talks",
     "link": "https://www.koreaherald.com/article/10964590",
     "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "북한",
+    "date_kst": "12/09 22:00",
+    "headline": "North Korea launches ‘multiple’ short-range ballistic missiles",
+    "link": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/north-korea-missile-japan-december/",
+    "source": "JapanTimes",
+    "comment": ""
+  },
+  {
+    "topic_name": "북한",
+    "date_kst": "12/09 22:00",
+    "headline": "North Korea fires multiple ballistic missiles towards East Sea, Seoul says",
+    "link": "https://www.scmp.com/news/asia/east-asia/article/3377444/north-korea-fires-multiple-ballistic-missiles-towards-east-sea-seoul-says",
+    "source": "SCMP",
+    "comment": ""
   }
 ]
