@@ -456,5 +456,54 @@
     "headline": "[속보 12/09 16:56] North Korea fires projectile toward East Sea: South Korean military",
     "link": "https://www.nknews.org/2026/12/north-korea-fires-projectile-toward-east-sea-south-korean-military/",
     "source": "NKNews"
+  },
+  {
+    "topic_name": "북한",
+    "date_kst": "12/09 17:26",
+    "headline": "[속보 12/09 17:26] North Korea launches unidentified projectile towards sea",
+    "link": "https://www.france24.com/en/asia-pacific/20261209-north-korea-launches-suspected-missile-towards-sea-seoul-military-says",
+    "source": "France24"
+  },
+  {
+    "topic_name": "북한",
+    "date_kst": "12/09 17:41",
+    "headline": "[속보 12/09 17:41] North Korea launches at least two apparent ballistic missiles",
+    "link": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/north-korea-missile-japan-december/",
+    "source": "JapanTimes"
+  },
+  {
+    "topic_name": "북한",
+    "date_kst": "12/09 17:41",
+    "headline": "[속보 12/09 17:41] North Korea launches ballistic missiles towards sea, Seoul's military says",
+    "link": "https://www.france24.com/en/asia-pacific/20261209-north-korea-launches-suspected-missile-towards-sea-seoul-military-says",
+    "source": "France24"
+  },
+  {
+    "topic_name": "북한",
+    "date_kst": "12/09 17:56",
+    "headline": "[속보 12/09 17:56] North Korea fires possible ballistic missile into the sea",
+    "link": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "북한",
+    "date_kst": "12/09 17:56",
+    "headline": "[속보 12/09 17:56] North Korea launches ‘multiple’ short-range ballistic missiles",
+    "link": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/north-korea-missile-japan-december/",
+    "source": "JapanTimes"
+  },
+  {
+    "topic_name": "북한",
+    "date_kst": "12/09 17:56",
+    "headline": "[속보 12/09 17:56] North Korea fires ‘several’ short-range ballistic missiles into sea: Seoul",
+    "link": "https://www.nknews.org/2026/12/north-korea-fires-projectile-toward-east-sea-south-korean-military/",
+    "source": "NKNews"
+  },
+  {
+    "topic_name": "북한",
+    "date_kst": "12/09 17:56",
+    "headline": "[속보 12/09 17:56] (URGENT) N. Korea fires multiple short-range ballistic missiles from Pyongyang area: JCS",
+    "link": "https://en.yna.co.kr/view/AEN20261209010200315",
+    "source": "YonhapEN"
   }
 ]
