@@ -2,20 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/01 11:31",
-    "headline": "[속보 12/01 11:31] U.K.’s Burnham warns AI could outpace human control, calls for global action",
-    "link": "https://www.japantimes.co.jp/news/2026/12/01/world/politics/uk-burnham-ai-human-control/",
-    "source": "JapanTimes"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/01 11:31",
-    "headline": "[속보 12/01 11:31] Judge delays firing squad execution of US military base mass shooter",
-    "link": "https://www.scmp.com/news/world/united-states-canada/article/3376357/us-judge-delays-firing-squad-execution-fort-hood-shooter-nidal-hasan",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/01 11:31",
     "headline": "[속보 12/01 11:31] UK’s Burnham warns AI could outpace human control, calls for global action",
     "link": "https://www.scmp.com/news/world/europe/article/3376342/uks-burnham-warns-ai-could-outpace-human-control-calls-global-action",
     "source": "SCMP"
@@ -1465,5 +1451,19 @@
     "link": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
     "source": "AlJazeera",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/09 16:56",
+    "headline": "[속보 12/09 16:56] N. Korea fires unidentified projectile toward East Sea: S. Korean military",
+    "link": "https://en.yna.co.kr/view/AEN20261209009200315",
+    "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/09 16:56",
+    "headline": "[속보 12/09 16:56] (URGENT) N. Korea fires unidentified projectile toward East Sea: S. Korean military",
+    "link": "https://en.yna.co.kr/view/AEN20261209008900315",
+    "source": "YonhapEN"
   }
 ]
