@@ -1,67 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/01 16:00",
-    "headline": "US judge pauses planned firing squad execution of Fort Hood attacker",
-    "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/01 16:00",
-    "headline": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-    "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/01 16:00",
-    "headline": "Former Syrian general arrested for ties to 2013 chemical attack",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/01 17:26",
-    "headline": "[속보 12/01 17:26] NH Investment & Securities hit by cyberattack; data of some 5,100 employees, clients leaked",
-    "link": "https://www.koreaherald.com/article/10955735",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/01 23:08",
-    "headline": "[속보 12/01 23:08] Court rejects arrest warrant for pastor accused of illegal political donations",
-    "link": "https://www.koreaherald.com/article/10955874",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/01 23:08",
-    "headline": "[속보 12/01 23:08] (LEAD) Court rejects arrest warrant for pastor accused of illegal political donations",
-    "link": "https://en.yna.co.kr/view/AEN20261201013051315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/01 23:08",
-    "headline": "Canadian government detects suspected AI-assisted cyberattack",
-    "link": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
-    "source": "NPR",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/01 23:08",
-    "headline": "Canadian government detects suspected AI-assisted cyberattack",
-    "link": "https://www.scmp.com/news/world/united-states-canada/article/3376374/canadian-government-detects-suspected-ai-assisted-cyberattack",
-    "source": "SCMP",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/01 23:08",
     "headline": "Court rejects arrest warrant for pastor accused of illegal political donations",
     "link": "https://www.koreaherald.com/article/10955874",
@@ -1466,5 +1405,61 @@
     "headline": "[속보 12/10 10:26] Rail workers put off planned strike after reaching tentative deal with management",
     "link": "https://www.koreaherald.com/article/10965136",
     "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/10 11:26",
+    "headline": "[속보 12/10 11:26] (LEAD) N. Korea silent on latest missile launches",
+    "link": "https://en.yna.co.kr/view/AEN20261210001551315",
+    "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/10 11:26",
+    "headline": "[속보 12/10 11:26] (LEAD) S. Korea, Czech Republic pledge to keep Dukovany nuclear project on track",
+    "link": "https://en.yna.co.kr/view/AEN20261210001251320",
+    "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/10 11:56",
+    "headline": "[속보 12/10 11:56] One killed in drone attack that Colombian president says targeted him",
+    "link": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/10 11:56",
+    "headline": "[속보 12/10 11:56] Colombia deploys troops after president says drone targeted his helicopter",
+    "link": "https://www.scmp.com/news/world/americas/article/3377507/colombia-deploys-troops-after-president-says-drone-targeted-his-helicopter",
+    "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/10 11:56",
+    "headline": "[속보 12/10 11:56] Lee warns of possibility of &apos;sharp fluctuation&apos; in housing prices",
+    "link": "https://www.koreaherald.com/article/10965440",
+    "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/10 11:56",
+    "headline": "[속보 12/10 11:56] Top military officers of S. Korea, US reaffirm &apos;robust&apos; combined defense posture",
+    "link": "https://www.koreaherald.com/article/10965439",
+    "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/10 11:56",
+    "headline": "[속보 12/10 11:56] Lee warns of possibility of 'sharp fluctuation' in housing prices",
+    "link": "https://en.yna.co.kr/view/AEN20261210005800315",
+    "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/10 11:56",
+    "headline": "[속보 12/10 11:56] Top military officers of S. Korea, U.S. reaffirm 'robust' combined defense posture",
+    "link": "https://en.yna.co.kr/view/AEN20261210003600315",
+    "source": "YonhapEN"
   }
 ]
