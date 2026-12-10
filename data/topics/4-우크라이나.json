@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "10/23 11:11",
-    "headline": "[속보 10/23 11:11] Trump says Musk restored Ukraine’s Starlink access amid Russia war",
-    "link": "https://www.aljazeera.com/news/2026/10/23/trump-says-musk-restored-ukraines-starlink-access-amid-russia-war?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "10/23 18:41",
     "headline": "[속보 10/23 18:41] Russia and Ukraine trade fresh strikes despite renewed push for U.S.-brokered peace talks",
     "link": "https://www.cnbc.com/2026/10/23/russia-ukraine-strikes-peace-talks.html",
@@ -1460,5 +1453,12 @@
     "headline": "[속보 12/09 07:11] Kushner says US and Europe to hold military talks on Ukraine in ‘coming days’",
     "link": "https://www.scmp.com/news/world/europe/article/3377354/kushner-says-us-and-europe-hold-military-talks-ukraine-coming-days",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/10 23:56",
+    "headline": "[속보 12/10 23:56] Putin doubles down on Ukraine war aims as Russians ask when it will end",
+    "link": "https://www.japantimes.co.jp/news/2026/12/10/world/russia-ukraine-war-aims/",
+    "source": "JapanTimes"
   }
 ]
