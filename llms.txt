@@ -17,6 +17,7 @@ https://marketbriefwire.com/paid/premium.json — $0.01/요청, x402 프로토�
 x402 사양: https://www.x402.org/
 
 ## 최근 브리핑
+- [[12/10 16:00] Federal Reserve issues FOMC statement](https://marketbriefwire.com/20261210-0702.html) — 12/10 16:00
 - [[12/10 05:30] Federal Reserve issues FOMC statement](https://marketbriefwire.com/20261209-2032.html) — 12/10 05:30
 - [[12/09 22:00] "자율주행부터 HBM까지"…연세대, AI 반도체 인재 양성 속도 ↑ - 머니투데이](https://marketbriefwire.com/20261209-1302.html) — 12/09 22:00
 - [[12/09 16:00] 씨티 "내년 코스피 7,500…AI 반도체 성장세 지속" - 연합뉴스](https://marketbriefwire.com/20261209-0702.html) — 12/09 16:00
@@ -36,4 +37,3 @@ x402 사양: https://www.x402.org/
 - [[12/04 22:00] 젠슨 황 엔비디아 CEO 미 상원 청문회 출석…미 AI 반도체 수출통제 강화, 한국 반도체·AI 업계 파장은? - VOA 한국어 홈페이지](https://marketbriefwire.com/20261204-1302.html) — 12/04 22:00
 - [[12/04 16:00] 젠슨 황 엔비디아 CEO 미 상원 청문회 출석…미 AI 반도체 수출통제 강화, 한국 반도체·AI 업계 파장은? - VOA 한국어 홈페이지](https://marketbriefwire.com/20261204-0701.html) — 12/04 16:00
 - [[12/04 05:30] 젠슨 황 "AI 반도체 수출통제 준수 강화하겠다" - 지디넷코리아](https://marketbriefwire.com/20261203-2032.html) — 12/04 05:30
-- [[12/03 22:00] 젠슨 황 "AI 반도체 수출통제 준수 강화하겠다" - 지디넷코리아](https://marketbriefwire.com/20261203-1302.html) — 12/03 22:00

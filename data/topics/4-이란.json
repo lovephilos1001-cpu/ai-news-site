@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "이란",
-    "date_kst": "11/03 17:41",
-    "headline": "[속보 11/03 17:41] U.S. strikes Iran’s Qeshm Island as Vance hopes for ‘negotiated settlement’ with Tehran",
-    "link": "https://www.cnbc.com/2026/11/03/iran-us-vance-trump-strikes.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "이란",
     "date_kst": "11/03 18:56",
     "headline": "[속보 11/03 18:56] US strikes Iranian island ahead of midterm elections",
     "link": "https://www.bbc.co.uk/news/articles/cx240mrm3g8vo?at_medium=RSS&at_campaign=rss",
@@ -1469,5 +1462,13 @@
     "headline": "[속보 12/10 12:26] Iran war live: Trump says US is ‘winning’, cannot ‘quit’ war with Iran",
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/10 16:00",
+    "headline": "Iran war live: Trump says US is ‘winning’, cannot ‘quit’ war with Iran",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
   }
 ]

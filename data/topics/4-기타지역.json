@@ -1,27 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/02 10:00",
-    "headline": "[속보 12/02 10:00] Warren Buffett, legendary investor and billionaire philanthropist, dies at 96",
-    "link": "https://www.scmp.com/news/world/united-states-canada/article/3376496/warren-buffett-legendary-investor-and-billionaire-philanthropist-dies-96",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/02 10:41",
-    "headline": "[속보 12/02 10:41] Warren Buffett, legendary investor, dies at 96",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/1-12-reported-warren-buffett-oracle-of-omaha-dies-96?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/02 10:41",
-    "headline": "[속보 12/02 10:41] Warren Buffett, ‘Oracle of Omaha’ and Berkshire Hathaway titan, dies at 96",
-    "link": "https://www.scmp.com/news/world/united-states-canada/article/3376496/warren-buffett-legendary-investor-and-billionaire-philanthropist-dies-96",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/02 11:11",
     "headline": "[속보 12/02 11:11] Nvidia’s Jensen Huang warns US chip curbs could strengthen Chinese firm Huawei",
     "link": "https://www.scmp.com/tech/tech-war/article/3376502/nvidias-jensen-huang-warns-us-chip-curbs-could-strengthen-chinese-firm-huawei",
@@ -1457,5 +1436,29 @@
     "headline": "[속보 12/10 15:41] S. Korea, Finland sign deal paving way for Seoul's use of NATO artillery software",
     "link": "https://en.yna.co.kr/view/AEN20261210007500315",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/10 16:00",
+    "headline": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
+    "link": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/10 16:00",
+    "headline": "Colombia’s president says drone attack targeting his helicopter killed one",
+    "link": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/10 16:00",
+    "headline": "Colombia deploys troops after president says drone targeted his helicopter",
+    "link": "https://www.scmp.com/news/world/americas/article/3377507/colombia-deploys-troops-after-president-says-drone-targeted-his-helicopter",
+    "source": "SCMP",
+    "comment": ""
   }
 ]
