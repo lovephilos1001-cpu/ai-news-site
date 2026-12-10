@@ -1,21 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/02 16:00",
-    "headline": "Warren Buffett, legendary investor, dies at 96",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/1-12-reported-warren-buffett-oracle-of-omaha-dies-96?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/02 19:18",
-    "headline": "[속보 12/02 19:18] Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-    "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/02 19:26",
     "headline": "[속보 12/02 19:26] Seoul court issues arrest warrant for test-taker over AI-aided cheating",
     "link": "https://www.koreaherald.com/article/10957241",
@@ -1459,5 +1444,19 @@
     "headline": "[속보 12/10 22:11] N. Korea says nuclear status 'will remain unchanged forever'",
     "link": "https://en.yna.co.kr/view/AEN20261210012100315",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/11 02:05",
+    "headline": "[속보 12/11 02:05] Nobel Peace Prize winner Pillay urges Europe support for ICC facing US sanctions",
+    "link": "https://www.scmp.com/news/world/europe/article/3377630/nobel-peace-prize-winner-pillay-urges-europe-support-icc-facing-us-sanctions",
+    "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/11 02:41",
+    "headline": "[속보 12/11 02:41] Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
+    "link": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
+    "source": "CNBC"
   }
 ]
