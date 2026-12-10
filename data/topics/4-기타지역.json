@@ -2,14 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/02 05:30",
-    "headline": "(LEAD) Court rejects arrest warrant for pastor accused of illegal political donations",
-    "link": "https://en.yna.co.kr/view/AEN20261201013051315",
-    "source": "YonhapEN",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/02 05:30",
     "headline": "Court rejects arrest warrant for pastor accused of illegal political donations",
     "link": "https://en.yna.co.kr/view/AEN20261201013000315",
     "source": "YonhapEN",
@@ -1459,5 +1451,12 @@
     "headline": "[속보 12/10 13:41] Bangkok donates stone to Seoul's Korean War monument",
     "link": "https://en.yna.co.kr/view/AEN20261210004600315",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/10 14:56",
+    "headline": "[속보 12/10 14:56] Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
+    "link": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
