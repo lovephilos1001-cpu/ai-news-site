@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "10/24 00:11",
-    "headline": "[속보 10/24 00:11] Russia and Ukraine agree to local ceasefire in Oleshky amid deepening humanitarian crisis",
-    "link": "https://www.theguardian.com/world/2026/oct/23/ukraine-troops-report-ongoing-problems-with-starlink-satellite-network",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "10/24 00:11",
-    "headline": "[속보 10/24 00:11] First Lady Melania Trump Secures Ceasefire Between Russia and Ukraine, Localized to Oleshky",
-    "link": "https://www.whitehouse.gov/briefings-statements/2026/10/first-lady-melania-trump-secures-ceasefire-between-russia-and-ukraine-localized-to-oleshky/",
-    "source": "WhiteHouse"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "10/24 01:41",
     "headline": "[속보 10/24 01:41] Melania Trump brokers ceasefire in Russian-occupied Ukraine city, White House says",
     "link": "https://www.scmp.com/news/world/russia-central-asia/article/3371983/melania-trump-brokers-ceasefire-russian-occupied-ukraine-city-white-house-says",
@@ -1460,5 +1446,21 @@
     "headline": "[속보 12/11 00:41] Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
     "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
     "source": "BBC"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/11 05:30",
+    "headline": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+    "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/11 05:30",
+    "headline": "Putin doubles down on Ukraine war aims as Russians ask when it will end",
+    "link": "https://www.japantimes.co.jp/news/2026/12/10/world/russia-ukraine-war-aims/",
+    "source": "JapanTimes",
+    "comment": ""
   }
 ]
