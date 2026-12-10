@@ -1,21 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/02 15:26",
-    "headline": "[속보 12/02 15:26] Watch: How Warren Buffett became a billionaire through investing",
-    "link": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/02 16:00",
-    "headline": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-    "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-    "source": "CNBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/02 16:00",
     "headline": "Watch: How Warren Buffett became a billionaire through investing",
     "link": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
@@ -1460,5 +1445,21 @@
     "headline": "[속보 12/10 20:02] Colombian president says his helicopter was targeted in drone attack that killed woman",
     "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
     "source": "BBC"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/10 22:00",
+    "headline": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+    "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/10 22:00",
+    "headline": "Cyberattacks against Australia’s retailers expand",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/cyberattacks-against-australias-retailers-expand?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
   }
 ]
