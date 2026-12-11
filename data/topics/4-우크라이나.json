@@ -1,34 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "10/29 22:41",
-    "headline": "[속보 10/29 22:41] ‘Horrific’ Russian drone strike kills 14 at Ukraine train station",
-    "link": "https://www.japantimes.co.jp/news/2026/10/29/world/ukraine-dnipro-train-strike/",
-    "source": "JapanTimes"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "10/30 03:26",
-    "headline": "[속보 10/30 03:26] At least 14 people killed in attack on Ukraine train station",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/10/29/aje-onl-nf_russian-drone-strike-at-dnipro-train-platform-291026?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "10/31 12:11",
-    "headline": "[속보 10/31 12:11] Hundreds evacuated from Russian-occupied Oleshky during rare Ukraine ceasefire",
-    "link": "https://www.bbc.co.uk/news/articles/c60me298k1yeo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "10/31 14:26",
-    "headline": "[속보 10/31 14:26] US approves sale of 500 Patriot missiles to Ukraine",
-    "link": "https://www.bbc.co.uk/news/articles/c3vgxznlx7jzo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "10/31 14:26",
     "headline": "[속보 10/31 14:26] US greenlights $2.1bn Patriot missile sale to Ukraine",
     "link": "https://www.aljazeera.com/news/2026/10/31/us-greenlights-2-1bn-patriot-missile-sale-to-ukraine?traffic_source=rss",
@@ -1466,5 +1438,33 @@
     "headline": "[속보 12/12 00:41] Al Jazeera reports from scene of suspected Kyiv car bomb",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/al-jazeera-reports-from-scene-of-suspected-kyiv-car-bomb?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/12 01:26",
+    "headline": "[속보 12/12 01:26] Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+    "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/12 01:26",
+    "headline": "[속보 12/12 01:26] Car bomb kills 4 in Kyiv as Russian strikes leave dozens dead in Ukraine",
+    "link": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/12 01:56",
+    "headline": "[속보 12/12 01:56] At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+    "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/12 01:56",
+    "headline": "[속보 12/12 01:56] Ukraine says Russia behind Kyiv car blast that killed military officials",
+    "link": "https://www.scmp.com/news/world/europe/article/3377767/car-explosion-kills-4-central-kyiv",
+    "source": "SCMP"
   }
 ]
