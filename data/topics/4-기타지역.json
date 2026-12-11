@@ -1,64 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/02 22:00",
-    "headline": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-    "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/03 01:26",
-    "headline": "[속보 12/03 01:26] 6 killed in Indonesia’s Papua after arson attacks, clashes in Jayapura",
-    "link": "https://www.scmp.com/news/asia/southeast-asia/article/3376566/six-killed-indonesias-papua-after-arson-attacks-clashes-jayapura",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/03 05:30",
-    "headline": "Watch: How Warren Buffett became a billionaire through investing",
-    "link": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/03 07:56",
-    "headline": "[속보 12/03 07:56] Why Governments Are Walking Back Nuclear Power Phaseouts",
-    "link": "https://oilprice.com/Energy/Energy-General/Why-Governments-Are-Walking-Back-Nuclear-Power-Phaseouts.html",
-    "source": "OilPrice"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/03 09:56",
-    "headline": "[속보 12/03 09:56] Highly touted KBO rookie looks forward to becoming 2-way force",
-    "link": "https://www.koreaherald.com/article/10957625",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/03 09:56",
-    "headline": "[속보 12/03 09:56] Cambodia seized 3 vessels carrying N. Korean cargo in violation of UN sanctions: US document",
-    "link": "https://www.koreaherald.com/article/10957620",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/03 09:56",
-    "headline": "[속보 12/03 09:56] Cambodia seized 3 vessels carrying N. Korean cargo in violation of U.N. sanctions: U.S. document",
-    "link": "https://en.yna.co.kr/view/AEN20261203000500315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/03 11:26",
-    "headline": "[속보 12/03 11:26] Riyadh office tower damaged, 4 injured in latest Houthi missile attack",
-    "link": "https://www.scmp.com/news/world/middle-east/article/3376649/riyadh-office-tower-damaged-4-injured-latest-houthi-missile-attack",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/03 11:26",
     "headline": "[속보 12/03 11:26] Arrest warrant hearing held for top scorer in tax accountant exam over cheating",
     "link": "https://www.koreaherald.com/article/10957923",
@@ -1459,5 +1401,61 @@
     "link": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
     "source": "CNBC",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/11 09:41",
+    "headline": "[속보 12/11 09:41] N. Korea silent on missile launches for 2nd day",
+    "link": "https://www.koreaherald.com/article/10966419",
+    "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/11 09:56",
+    "headline": "[속보 12/11 09:56] S. Korea, US agree to resume nuclear-powered submarine talks; no tangible progress on US-N. Korea dialogue: Seoul official",
+    "link": "https://www.koreaherald.com/article/10966433",
+    "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/11 09:56",
+    "headline": "[속보 12/11 09:56] N. Korea denounces S. Korea-U.S. NCG meeting, calls &apos;denuclearization&apos; its enemy",
+    "link": "https://www.koreaherald.com/article/10966428",
+    "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/11 09:56",
+    "headline": "[속보 12/11 09:56] N. Korea denounces S. Korea-U.S. NCG meeting, calls 'denuclearization' its enemy",
+    "link": "https://en.yna.co.kr/view/AEN20261211000600315",
+    "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/11 09:56",
+    "headline": "[속보 12/11 09:56] (URGENT) N. Korea's foreign ministry denounces S. Korea-U.S. NCG meeting, calls 'denuclearization' its enemy: state media",
+    "link": "https://en.yna.co.kr/view/AEN20261211000500315",
+    "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/11 09:56",
+    "headline": "[속보 12/11 09:56] (LEAD) S. Korea, U.S. agree to resume nuclear-powered submarine talks; no tangible progress on U.S.-N. Korea dialogue: Seoul official",
+    "link": "https://en.yna.co.kr/view/AEN20261211000352315",
+    "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/11 09:56",
+    "headline": "[속보 12/11 09:56] S. Korea, U.S. agree to swiftly resume talks on nuclear-powered submarines, nuclear fuel enrichment: Seoul official",
+    "link": "https://en.yna.co.kr/view/AEN20261211000351315",
+    "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/11 09:56",
+    "headline": "[속보 12/11 09:56] (URGENT) S. Korea, U.S. agree to swiftly resume talks on nuclear-powered submarines, nuclear fuel enrichment: Seoul official",
+    "link": "https://en.yna.co.kr/view/AEN20261211000300315",
+    "source": "YonhapEN"
   }
 ]
