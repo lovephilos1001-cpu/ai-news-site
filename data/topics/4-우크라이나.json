@@ -1,41 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "10/31 22:07",
-    "headline": "Trump administration approves potential Patriot missiles sale to Ukraine",
-    "link": "https://www.japantimes.co.jp/news/2026/10/31/world/ukraine-patriot-missile-sale-approve/",
-    "source": "JapanTimes"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "10/31 22:36",
-    "headline": "US approves sale of 500 Patriot missiles to Ukraine",
-    "link": "https://www.bbc.co.uk/news/articles/c3vgxznlx7jzo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "10/31 22:36",
-    "headline": "Trump administration approves potential Patriot missiles sale to Ukraine",
-    "link": "https://www.japantimes.co.jp/news/2026/10/31/world/ukraine-patriot-missile-sale-approve/",
-    "source": "JapanTimes"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "10/31 22:40",
-    "headline": "US approves sale of 500 Patriot missiles to Ukraine",
-    "link": "https://www.bbc.co.uk/news/articles/c3vgxznlx7jzo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "10/31 22:40",
-    "headline": "Trump administration approves potential Patriot missiles sale to Ukraine",
-    "link": "https://www.japantimes.co.jp/news/2026/10/31/world/ukraine-patriot-missile-sale-approve/",
-    "source": "JapanTimes"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/02 04:56",
     "headline": "[속보 11/02 04:56] Russian strikes cut power to thousands in Ukraine as Kherson ceasefire to end within hours",
     "link": "https://www.bbc.co.uk/news/articles/c64g1y90p71eo?at_medium=RSS&at_campaign=rss",
@@ -1466,5 +1431,45 @@
     "headline": "[속보 12/12 04:56] Kushner says ‘considerable’ work left to end Ukraine war",
     "link": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/12 05:30",
+    "headline": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+    "link": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+    "source": "CNBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/12 05:30",
+    "headline": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+    "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/12 05:30",
+    "headline": "Kushner says ‘considerable’ work left to end Ukraine war",
+    "link": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/12 05:30",
+    "headline": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
+    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
+    "source": "SCMP",
+    "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/12 05:30",
+    "headline": "Ukraine says Russia behind Kyiv car blast that killed military officials",
+    "link": "https://www.scmp.com/news/world/europe/article/3377767/car-explosion-kills-4-central-kyiv",
+    "source": "SCMP",
+    "comment": ""
   }
 ]
