@@ -1,14 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/03 16:00",
-    "headline": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
-    "link": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/03 21:11",
     "headline": "[속보 12/03 21:11] (LEAD) Court rejects arrest warrant for top scorer in tax accountant exam cheating scandal",
     "link": "https://en.yna.co.kr/view/AEN20261203003551315",
@@ -1457,5 +1449,12 @@
     "headline": "[속보 12/11 11:56] Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
     "link": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/11 14:11",
+    "headline": "[속보 12/11 14:11] Salman Rushdie attacker gets 10 more years in US prison on terror charges",
+    "link": "https://www.scmp.com/news/world/united-states-canada/article/3377651/salman-rushdies-attacker-sentenced-10-years-federal-prison-over-authors-stabbing",
+    "source": "SCMP"
   }
 ]
