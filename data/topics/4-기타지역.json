@@ -1,28 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/04 05:30",
-    "headline": "(LEAD) Court rejects arrest warrant for top scorer in tax accountant exam cheating scandal",
-    "link": "https://en.yna.co.kr/view/AEN20261203003551315",
-    "source": "YonhapEN",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/04 05:41",
-    "headline": "[속보 12/04 05:41] Bitcoin plunges on encryption warnings",
-    "link": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/04 10:26",
-    "headline": "[속보 12/04 10:26] S. Korea, U.S. to hold strategic talks on N.K. nuclear deterrence next week",
-    "link": "https://www.koreaherald.com/article/10959043",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/04 10:56",
     "headline": "[속보 12/04 10:56] S. Korea, US to hold strategic talks on N.K. nuclear deterrence next week",
     "link": "https://www.koreaherald.com/article/10959043",
@@ -1458,5 +1436,29 @@
     "headline": "[속보 12/11 19:26] IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
     "link": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
     "source": "CNBC"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/11 22:00",
+    "headline": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
+    "link": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
+    "source": "CNBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/11 22:00",
+    "headline": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+    "link": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+    "source": "CNBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/11 22:00",
+    "headline": "N. Korea denounces S. Korea-U.S. NCG meeting, calls &apos;denuclearization&apos; its enemy",
+    "link": "https://www.koreaherald.com/article/10966428",
+    "source": "KoreaHerald",
+    "comment": ""
   }
 ]

@@ -2,13 +2,6 @@
   {
     "topic_name": "유가·자원전쟁",
     "date_kst": "10/15 19:08",
-    "headline": "[속보 10/15 19:08] Ukraine to resume strikes on Russian refineries, shattering hopes of an 'energy ceasefire'",
-    "link": "https://www.cnbc.com/2026/10/15/ukraine-russia-energy-ceasefire-zelenskyy.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
-    "date_kst": "10/15 19:08",
     "headline": "[속보 10/15 19:08] Ukraine to Resume Russian Oil Refinery Strikes After Failed Energy Ceasefire",
     "link": "https://oilprice.com/Latest-Energy-News/World-News/Ukraine-to-Resume-Russian-Oil-Refinery-Strikes-After-Failed-Energy-Ceasefire.html",
     "source": "OilPrice"
@@ -1450,5 +1443,13 @@
     "headline": "[속보 12/11 19:26] IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
     "link": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
     "source": "CNBC"
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/11 22:00",
+    "headline": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+    "link": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+    "source": "CNBC",
+    "comment": ""
   }
 ]
