@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "유가·자원전쟁",
-    "date_kst": "10/15 04:11",
-    "headline": "[속보 10/15 04:11] Ship Sinks in Strait of Hormuz as Iran Escalates Maritime Attacks",
-    "link": "https://oilprice.com/Geopolitics/Middle-East/Ship-Sinks-in-Strait-of-Hormuz-as-Iran-Escalates-Maritime-Attacks.html",
-    "source": "OilPrice"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
     "date_kst": "10/15 19:08",
     "headline": "[속보 10/15 19:08] Ukraine to resume strikes on Russian refineries, shattering hopes of an 'energy ceasefire'",
     "link": "https://www.cnbc.com/2026/10/15/ukraine-russia-energy-ceasefire-zelenskyy.html",
@@ -1450,5 +1443,12 @@
     "link": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
     "source": "AlJazeera",
     "comment": ""
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/11 19:26",
+    "headline": "[속보 12/11 19:26] IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+    "link": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+    "source": "CNBC"
   }
 ]
