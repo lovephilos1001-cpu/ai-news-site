@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "10/27 19:56",
-    "headline": "[속보 10/27 19:56] Melania Trump-brokered local ceasefire begins as Russia continues attacks on Ukraine",
-    "link": "https://www.cnbc.com/2026/10/27/russia-ukraine-zelenskyy-trump-putin-ceasefire.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "10/27 21:26",
-    "headline": "[속보 10/27 21:26] Norway, Finland leaders hold ‘frank’ talk with Putin on ending Ukraine war",
-    "link": "https://www.scmp.com/news/world/europe/article/3372326/norway-finland-leaders-hold-frank-talk-putin-ending-ukraine-war",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "10/29 22:41",
     "headline": "[속보 10/29 22:41] ‘Horrific’ Russian drone strike kills 14 at Ukraine train station",
     "link": "https://www.japantimes.co.jp/news/2026/10/29/world/ukraine-dnipro-train-strike/",
@@ -1465,6 +1451,20 @@
     "date_kst": "12/12 00:19",
     "headline": "[속보 12/12 00:19] Four killed in suspected car bombing in central Kyiv",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/12 00:41",
+    "headline": "[속보 12/12 00:41] 'No siren, no warning': At scene of Kyiv car bomb attack",
+    "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/12 00:41",
+    "headline": "[속보 12/12 00:41] Al Jazeera reports from scene of suspected Kyiv car bomb",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/al-jazeera-reports-from-scene-of-suspected-kyiv-car-bomb?traffic_source=rss",
     "source": "AlJazeera"
   }
 ]
