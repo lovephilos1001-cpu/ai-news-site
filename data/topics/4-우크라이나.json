@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "10/24 01:41",
-    "headline": "[속보 10/24 01:41] Melania Trump brokers ceasefire in Russian-occupied Ukraine city, White House says",
-    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3371983/melania-trump-brokers-ceasefire-russian-occupied-ukraine-city-white-house-says",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "10/24 05:26",
-    "headline": "[속보 10/24 05:26] Russia, Ukraine agree to Melania Trump-brokered localised ceasefire",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/10/23/russia-ukraine-agree-to-melania-trump-brokered-localised-ceasefire?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "10/25 03:32",
     "headline": "[속보 10/25 03:32] Ukraine’s military says Starlink satellite connection stable after recent restrictions",
     "link": "https://www.theguardian.com/world/2026/oct/24/ukraine-zelenskyy-military-starlink-satellite-connection-stable-after-restrictions",
@@ -1458,6 +1444,22 @@
   {
     "topic_name": "우크라이나",
     "date_kst": "12/11 05:30",
+    "headline": "Putin doubles down on Ukraine war aims as Russians ask when it will end",
+    "link": "https://www.japantimes.co.jp/news/2026/12/10/world/russia-ukraine-war-aims/",
+    "source": "JapanTimes",
+    "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/11 16:00",
+    "headline": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+    "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/11 16:00",
     "headline": "Putin doubles down on Ukraine war aims as Russians ask when it will end",
     "link": "https://www.japantimes.co.jp/news/2026/12/10/world/russia-ukraine-war-aims/",
     "source": "JapanTimes",

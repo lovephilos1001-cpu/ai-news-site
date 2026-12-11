@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "유가·자원전쟁",
-    "date_kst": "10/15 02:41",
-    "headline": "[속보 10/15 02:41] Two container ships sink near strait of Hormuz amid surge in Iranian attacks",
-    "link": "https://www.theguardian.com/world/2026/oct/14/container-ship-sinks-strait-of-hormuz-surge-iranian-attacks-iran-us-midterm-elections",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
     "date_kst": "10/15 04:11",
     "headline": "[속보 10/15 04:11] Ship Sinks in Strait of Hormuz as Iran Escalates Maritime Attacks",
     "link": "https://oilprice.com/Geopolitics/Middle-East/Ship-Sinks-in-Strait-of-Hormuz-as-Iran-Escalates-Maritime-Attacks.html",
@@ -1449,5 +1442,13 @@
     "headline": "[속보 12/11 11:26] US, South Korea agree to resume nuclear submarine and fuel talks",
     "link": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/11 16:00",
+    "headline": "US, South Korea agree to resume nuclear submarine and fuel talks",
+    "link": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
   }
 ]
