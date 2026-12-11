@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "10/31 14:26",
-    "headline": "[속보 10/31 14:26] US greenlights $2.1bn Patriot missile sale to Ukraine",
-    "link": "https://www.aljazeera.com/news/2026/10/31/us-greenlights-2-1bn-patriot-missile-sale-to-ukraine?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "10/31 17:26",
-    "headline": "[속보 10/31 17:26] Trump administration approves potential Patriot missiles sale to Ukraine",
-    "link": "https://www.japantimes.co.jp/news/2026/10/31/world/ukraine-patriot-missile-sale-approve/",
-    "source": "JapanTimes"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "10/31 22:07",
     "headline": "US approves sale of 500 Patriot missiles to Ukraine",
     "link": "https://www.bbc.co.uk/news/articles/c3vgxznlx7jzo?at_medium=RSS&at_campaign=rss",
@@ -1465,6 +1451,20 @@
     "date_kst": "12/12 01:56",
     "headline": "[속보 12/12 01:56] Ukraine says Russia behind Kyiv car blast that killed military officials",
     "link": "https://www.scmp.com/news/world/europe/article/3377767/car-explosion-kills-4-central-kyiv",
+    "source": "SCMP"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/12 02:56",
+    "headline": "[속보 12/12 02:56] Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+    "link": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+    "source": "CNBC"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/12 02:56",
+    "headline": "[속보 12/12 02:56] Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
+    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
     "source": "SCMP"
   }
 ]
