@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/02 04:56",
-    "headline": "[속보 11/02 04:56] Russian strikes cut power to thousands in Ukraine as Kherson ceasefire to end within hours",
-    "link": "https://www.bbc.co.uk/news/articles/c64g1y90p71eo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "11/02 04:56",
-    "headline": "[속보 11/02 04:56] Longest truce of Ukraine war, in Kherson region, set to end",
-    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3372908/longest-truce-ukraine-war-kherson-region-set-end",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/02 05:11",
     "headline": "[속보 11/02 05:11] Russian strikes cut power to thousands in Ukraine as Kherson ceasefire to end",
     "link": "https://www.bbc.co.uk/news/articles/c64g1y90p71eo?at_medium=RSS&at_campaign=rss",
@@ -1471,5 +1457,19 @@
     "link": "https://www.scmp.com/news/world/europe/article/3377767/car-explosion-kills-4-central-kyiv",
     "source": "SCMP",
     "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/12 06:41",
+    "headline": "[속보 12/12 06:41] Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+    "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/12 06:41",
+    "headline": "[속보 12/12 06:41] Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
