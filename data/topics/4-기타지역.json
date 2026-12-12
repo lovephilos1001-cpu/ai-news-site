@@ -2,14 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/04 16:00",
-    "headline": "Huawei warning missing from Jensen Huang’s Senate remarks, as chip scrutiny grows",
-    "link": "https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows",
-    "source": "SCMP",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/04 16:00",
     "headline": "Samsung Electronics wins record $200b export award amid AI memory boom",
     "link": "https://www.koreaherald.com/article/10959521",
     "source": "KoreaHerald",
@@ -1460,5 +1452,13 @@
     "headline": "[속보 12/12 15:41] Milwaukee mosque attack: What we know about the victims, suspect",
     "link": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/12 16:00",
+    "headline": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+    "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
   }
 ]
