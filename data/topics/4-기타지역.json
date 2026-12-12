@@ -1,28 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/04 16:00",
-    "headline": "Samsung Electronics wins record US$200 bln export award amid AI memory boom",
-    "link": "https://en.yna.co.kr/view/AEN20261204005500320",
-    "source": "YonhapEN",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/04 16:11",
-    "headline": "[속보 12/04 16:11] UN chief condemns drone strike on humanitarian site in Sudan",
-    "link": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/04 21:26",
-    "headline": "[속보 12/04 21:26] Huawei warning missing from Jensen Huang’s Senate remarks, as chip scrutiny grows",
-    "link": "https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/04 22:00",
     "headline": "Huawei warning missing from Jensen Huang’s Senate remarks, as chip scrutiny grows",
     "link": "https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows",
@@ -1459,5 +1437,29 @@
     "headline": "[속보 12/13 01:41] Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
     "link": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/13 05:30",
+    "headline": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
+    "link": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/13 05:30",
+    "headline": "World’s oldest person Ethel Caterham dies at 117, last surviving subject of Edward VII",
+    "link": "https://www.scmp.com/news/world/europe/article/3377810/worlds-oldest-person-ethel-caterham-dies-117-last-surviving-subject-edward-vii",
+    "source": "SCMP",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/13 05:30",
+    "headline": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+    "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+    "source": "CNBC",
+    "comment": ""
   }
 ]
