@@ -1,27 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/02 11:41",
-    "headline": "[속보 11/02 11:41] Cyber attacks hit Russia, Ukraine after truce ends",
-    "link": "https://www.japantimes.co.jp/news/2026/11/02/world/politics/cyber-attacks-russia-ukraine-truce/",
-    "source": "JapanTimes"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "11/02 13:11",
-    "headline": "[속보 11/02 13:11] Cyberattacks hit Russia and Ukraine after truce ends",
-    "link": "https://www.japantimes.co.jp/news/2026/11/02/world/politics/cyber-attacks-russia-ukraine-truce/",
-    "source": "JapanTimes"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "11/02 13:11",
-    "headline": "[속보 11/02 13:11] Emergency apps in Ukraine and Russia hacked after longest truce of war ends",
-    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3372908/longest-truce-ukraine-war-kherson-region-set-end",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/02 13:26",
     "headline": "[속보 11/02 13:26] Russian strikes cut power to thousands in Ukraine as Kherson ceasefire ends",
     "link": "https://www.bbc.co.uk/news/articles/c64g1y90p71eo?at_medium=RSS&at_campaign=rss",
@@ -1474,6 +1453,30 @@
     "headline": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
     "source": "AlJazeera",
+    "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/12 22:00",
+    "headline": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+    "link": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+    "source": "CNBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/12 22:00",
+    "headline": "Russia’s Putin agrees to a holiday ceasefire in Ukraine",
+    "link": "https://www.japantimes.co.jp/news/2026/12/12/world/russia-putin-holiday-ceasefire-ukraine/",
+    "source": "JapanTimes",
+    "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/12 22:00",
+    "headline": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
+    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
+    "source": "SCMP",
     "comment": ""
   }
 ]

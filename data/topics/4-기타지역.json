@@ -2,22 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/04 16:00",
-    "headline": "Samsung Electronics wins record $200b export award amid AI memory boom",
-    "link": "https://www.koreaherald.com/article/10959521",
-    "source": "KoreaHerald",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/04 16:00",
-    "headline": "S. Korea, US to hold nuclear deterrence talks amid push for OPCON transfer",
-    "link": "https://www.koreaherald.com/article/10959450",
-    "source": "KoreaHerald",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/04 16:00",
     "headline": "S. Korea, US to hold strategic talks on N.K. nuclear deterrence next week",
     "link": "https://www.koreaherald.com/article/10959043",
     "source": "KoreaHerald",
@@ -1459,6 +1443,22 @@
     "headline": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
     "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/12 22:00",
+    "headline": "World’s oldest person Ethel Caterham dies at 117, last surviving subject of Edward VII",
+    "link": "https://www.scmp.com/news/world/europe/article/3377810/worlds-oldest-person-ethel-caterham-dies-117-last-surviving-subject-edward-vii",
+    "source": "SCMP",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/12 22:00",
+    "headline": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+    "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+    "source": "CNBC",
     "comment": ""
   }
 ]
