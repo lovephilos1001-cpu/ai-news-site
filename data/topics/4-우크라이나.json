@@ -2,13 +2,6 @@
   {
     "topic_name": "우크라이나",
     "date_kst": "11/02 05:30",
-    "headline": "Russian strikes cut power to thousands in Ukraine as Kherson ceasefire to end",
-    "link": "https://www.bbc.co.uk/news/articles/c64g1y90p71eo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "11/02 05:30",
     "headline": "Longest truce of Ukraine war, in Kherson region, set to end",
     "link": "https://www.scmp.com/news/world/russia-central-asia/article/3372908/longest-truce-ukraine-war-kherson-region-set-end",
     "source": "SCMP"
@@ -1471,5 +1464,12 @@
     "headline": "[속보 12/12 11:26] Russia’s Putin agrees to a holiday ceasefire in Ukraine",
     "link": "https://www.japantimes.co.jp/news/2026/12/12/world/russia-putin-holiday-ceasefire-ukraine/",
     "source": "JapanTimes"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/12 13:26",
+    "headline": "[속보 12/12 13:26] Russia, Ukraine agree to Trump-mediated holiday ceasefires",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
