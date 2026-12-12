@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/02 05:11",
-    "headline": "[속보 11/02 05:11] Russian strikes cut power to thousands in Ukraine as Kherson ceasefire to end",
-    "link": "https://www.bbc.co.uk/news/articles/c64g1y90p71eo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/02 05:30",
     "headline": "Russian strikes cut power to thousands in Ukraine as Kherson ceasefire to end",
     "link": "https://www.bbc.co.uk/news/articles/c64g1y90p71eo?at_medium=RSS&at_campaign=rss",
@@ -1471,5 +1464,12 @@
     "headline": "[속보 12/12 06:41] Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/12 11:26",
+    "headline": "[속보 12/12 11:26] Russia’s Putin agrees to a holiday ceasefire in Ukraine",
+    "link": "https://www.japantimes.co.jp/news/2026/12/12/world/russia-putin-holiday-ceasefire-ukraine/",
+    "source": "JapanTimes"
   }
 ]
