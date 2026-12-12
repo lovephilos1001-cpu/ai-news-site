@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/04 15:41",
-    "headline": "[속보 12/04 15:41] Samsung Electronics wins record US$200 bln export award amid AI memory boom",
-    "link": "https://en.yna.co.kr/view/AEN20261204005500320",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/04 16:00",
     "headline": "Huawei warning missing from Jensen Huang’s Senate remarks, as chip scrutiny grows",
     "link": "https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows",
@@ -1458,6 +1451,13 @@
     "topic_name": "기타 지역",
     "date_kst": "12/12 14:26",
     "headline": "[속보 12/12 14:26] Milwaukee mosque attack: What we know about the victims, suspected gunman",
+    "link": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/12 15:41",
+    "headline": "[속보 12/12 15:41] Milwaukee mosque attack: What we know about the victims, suspect",
     "link": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
     "source": "AlJazeera"
   }
