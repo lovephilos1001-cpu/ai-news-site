@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/04 10:56",
-    "headline": "[속보 12/04 10:56] S. Korea, US to hold strategic talks on N.K. nuclear deterrence next week",
-    "link": "https://www.koreaherald.com/article/10959043",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/04 13:56",
-    "headline": "[속보 12/04 13:56] Huawei warning missing from Jensen Huang’s Senate remarks, as chip scrutiny grows",
-    "link": "https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/04 14:56",
     "headline": "[속보 12/04 14:56] S. Korea, US to hold nuclear deterrence talks amid push for OPCON transfer",
     "link": "https://www.koreaherald.com/article/10959450",
@@ -1460,5 +1446,19 @@
     "link": "https://www.koreaherald.com/article/10966428",
     "source": "KoreaHerald",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/12 09:41",
+    "headline": "[속보 12/12 09:41] One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+    "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/12 09:41",
+    "headline": "[속보 12/12 09:41] Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
