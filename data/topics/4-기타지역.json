@@ -1,21 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/05 15:26",
-    "headline": "[속보 12/05 15:26] At least 30 hostages taken at Canadian-run Reko Diq copper-gold mine in Pakistan",
-    "link": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
-    "source": "France24"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/05 16:00",
-    "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/05 16:00",
     "headline": "US Supreme Court will not stop Fort Hood attacker's execution",
     "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
@@ -1464,5 +1449,21 @@
     "headline": "[속보 12/14 05:26] Serbia explosion death toll rises to 14 as thousands still displaced",
     "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
     "source": "BBC"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/14 05:30",
+    "headline": "Serbia explosion death toll rises to 14 as thousands still displaced",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/14 05:30",
+    "headline": "India and Canada strike landmark trade deal after years of tensions",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
   }
 ]

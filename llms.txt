@@ -17,6 +17,7 @@ https://marketbriefwire.com/paid/premium.json — $0.01/요청, x402 프로토�
 x402 사양: https://www.x402.org/
 
 ## 최근 브리핑
+- [[12/14 05:30] 삼성전자, 국내 AI반도체 설계기업 리벨리온에 지분 투자 검토 - 연합뉴스](https://marketbriefwire.com/20261213-2032.html) — 12/14 05:30
 - [[12/13 22:00] 삼성전자, 국내 AI반도체 설계기업 리벨리온에 지분 투자 검토 - 연합뉴스](https://marketbriefwire.com/20261213-1302.html) — 12/13 22:00
 - [[12/13 16:00] 삼성전자, 국내 AI반도체 설계기업 리벨리온에 지분 투자 검토 - 연합뉴스](https://marketbriefwire.com/20261213-0702.html) — 12/13 16:00
 - [[12/13 05:30] 반도체 호황 넘어 지속 성장으로…AI 투자·금융·고용 지원체계 개선 주문 - 뉴스핌](https://marketbriefwire.com/20261212-2032.html) — 12/13 05:30
@@ -36,4 +37,3 @@ x402 사양: https://www.x402.org/
 - [[12/08 16:00] Vance says Jensen Huang hearing shows Congress should strengthen export controls](https://marketbriefwire.com/20261208-0702.html) — 12/08 16:00
 - [[12/08 05:30] SK하이닉스·TSMC, 엔비디아 의존도 낮춘다…매출 20% 집중 부담 - AI타임스](https://marketbriefwire.com/20261207-2032.html) — 12/08 05:30
 - [[12/07 22:00] 中 텅스텐 매장량 두 배 되나…AI 반도체 광물 공급망 주목 - 머니투데이](https://marketbriefwire.com/20261207-1302.html) — 12/07 22:00
-- [[12/07 16:00] 中 텅스텐 매장량 두 배 되나…AI 반도체 광물 공급망 주목 - 머니투데이](https://marketbriefwire.com/20261207-0702.html) — 12/07 16:00
