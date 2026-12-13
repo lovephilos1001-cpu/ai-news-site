@@ -17,6 +17,7 @@ https://marketbriefwire.com/paid/premium.json — $0.01/요청, x402 프로토�
 x402 사양: https://www.x402.org/
 
 ## 최근 브리핑
+- [[12/13 16:00] 삼성전자, 국내 AI반도체 설계기업 리벨리온에 지분 투자 검토 - 연합뉴스](https://marketbriefwire.com/20261213-0702.html) — 12/13 16:00
 - [[12/13 05:30] 반도체 호황 넘어 지속 성장으로…AI 투자·금융·고용 지원체계 개선 주문 - 뉴스핌](https://marketbriefwire.com/20261212-2032.html) — 12/13 05:30
 - [[12/12 22:00] Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank](https://marketbriefwire.com/20261212-1302.html) — 12/12 22:00
 - [[12/12 16:00] Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank](https://marketbriefwire.com/20261212-0702.html) — 12/12 16:00
@@ -36,4 +37,3 @@ x402 사양: https://www.x402.org/
 - [[12/07 22:00] 中 텅스텐 매장량 두 배 되나…AI 반도체 광물 공급망 주목 - 머니투데이](https://marketbriefwire.com/20261207-1302.html) — 12/07 22:00
 - [[12/07 16:00] 中 텅스텐 매장량 두 배 되나…AI 반도체 광물 공급망 주목 - 머니투데이](https://marketbriefwire.com/20261207-0702.html) — 12/07 16:00
 - [[12/07 05:30] 엔비디아, 대만발 AI 반도체 공급망 재조사…중국 우회 수출 의혹에 공시 지연 - 제민일보](https://marketbriefwire.com/20261206-2032.html) — 12/07 05:30
-- [[12/06 22:00] 마이크론, 연간 매출 256% 폭증…HBM4E 양산으로 2027년 AI 반도체 시장 공략 - 제민일보](https://marketbriefwire.com/20261206-1301.html) — 12/06 22:00

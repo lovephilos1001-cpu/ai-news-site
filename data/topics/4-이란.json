@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "이란",
-    "date_kst": "11/03 18:56",
-    "headline": "[속보 11/03 18:56] US strikes Iranian island ahead of midterm elections",
-    "link": "https://www.bbc.co.uk/news/articles/cx240mrm3g8vo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "이란",
     "date_kst": "11/03 19:11",
     "headline": "[속보 11/03 19:11] Oil prices climb after U.S. strikes Iran's Qeshm Island",
     "link": "https://www.cnbc.com/2026/11/03/oil-prices-climb-after-us-reportedly-strikes-irans-qeshm-island.html",
@@ -1469,6 +1462,14 @@
     "headline": "Iran war live: Trump says US is ‘winning’, cannot ‘quit’ war with Iran",
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
     "source": "AlJazeera",
+    "comment": ""
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/13 16:00",
+    "headline": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+    "link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+    "source": "CNBC",
     "comment": ""
   }
 ]
