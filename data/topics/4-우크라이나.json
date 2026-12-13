@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/02 13:26",
-    "headline": "[속보 11/02 13:26] Civilians in Ukraine&apos;s Kherson prepare for return of war as localized ceasefire ends",
-    "link": "https://www.koreaherald.com/article/10922735",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/02 16:00",
     "headline": "Russia, Ukraine air raid alert apps hit by cyberattacks after truce ends",
     "link": "https://www.aljazeera.com/news/2026/11/2/ukraine-blames-russia-after-air-alert-app-sends-out-false-warnings?traffic_source=rss",
@@ -1478,6 +1471,14 @@
     "headline": "Trump urges Zelenskyy to make deal to end Ukraine war",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
     "source": "AlJazeera",
+    "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/13 22:00",
+    "headline": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
+    "link": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril",
+    "source": "NPR",
     "comment": ""
   }
 ]
