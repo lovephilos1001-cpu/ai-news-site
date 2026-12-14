@@ -2,14 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/05 22:00",
-    "headline": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-    "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/05 22:00",
     "headline": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
     "source": "AlJazeera",
@@ -1463,5 +1455,12 @@
     "headline": "[속보 12/14 19:11] (LEAD) Unification minister nominee calls for restoring 2018 inter-Korean military pact",
     "link": "https://en.yna.co.kr/view/AEN20261214003751315",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/14 21:26",
+    "headline": "[속보 12/14 21:26] Australia remembers Bondi attack, promises to curb antisemitism",
+    "link": "https://www.scmp.com/news/asia/australasia/article/3378033/australia-remembers-bondi-attack-promises-curb-antisemitism",
+    "source": "SCMP"
   }
 ]
