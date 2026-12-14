@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/05 18:11",
-    "headline": "[속보 12/05 18:11] At least 5 killed as fighters take hostages at Pakistani copper-gold mine",
-    "link": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/05 18:26",
-    "headline": "[속보 12/05 18:26] At least 30 hostages taken at Canadian-run mine in Pakistan",
-    "link": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
-    "source": "France24"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/05 18:41",
     "headline": "[속보 12/05 18:41] Five killed and foreign hostages seized in militant attack on Pakistan mine",
     "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
@@ -1463,5 +1449,19 @@
     "headline": "[속보 12/14 11:11] S. Korean firms secure 58 pct of CES 2027 Innovation Awards",
     "link": "https://en.yna.co.kr/view/AEN20261214004100320",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/14 13:26",
+    "headline": "[속보 12/14 13:26] Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
+    "link": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/14 13:26",
+    "headline": "[속보 12/14 13:26] Australia’s Albanese calls for human control of AI amid major cyberattacks",
+    "link": "https://www.scmp.com/news/asia/australasia/article/3377925/australias-albanese-calls-human-control-ai-amid-major-cyberattacks",
+    "source": "SCMP"
   }
 ]
