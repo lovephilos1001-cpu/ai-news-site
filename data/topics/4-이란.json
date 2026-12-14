@@ -1,22 +1,6 @@
 [
   {
     "topic_name": "이란",
-    "date_kst": "11/03 22:00",
-    "headline": "U.S. strikes Iran’s Qeshm Island as Vance hopes for ‘negotiated settlement’ with Tehran",
-    "link": "https://www.cnbc.com/2026/11/03/iran-us-vance-trump-strikes.html",
-    "source": "CNBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "이란",
-    "date_kst": "11/03 22:00",
-    "headline": "US strikes Iranian island ahead of midterm elections",
-    "link": "https://www.bbc.co.uk/news/articles/cx240mrm3g8vo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "이란",
     "date_kst": "11/03 22:11",
     "headline": "[속보 11/03 22:11] US conducts series of ‘defensive strikes’ against Iran",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/3/us-conducts-series-of-defensive-strikes-against-iran?traffic_source=rss",
@@ -1472,5 +1456,19 @@
     "link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
     "source": "CNBC",
     "comment": ""
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/14 12:26",
+    "headline": "[속보 12/14 12:26] 'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+    "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+    "source": "CNBC"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/14 12:26",
+    "headline": "[속보 12/14 12:26] Iran war live: Trump says US ‘may go offensive’ and ‘finish it all off’",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
