@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/02 20:41",
-    "headline": "[속보 11/02 20:41] Hackers send fake nuclear threat alert to Ukraine emergency app",
-    "link": "https://www.theguardian.com/world/2026/nov/02/hackers-fake-nuclear-chemical-threat-alert-kyiv-ukraine-emergency-app",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/02 22:00",
     "headline": "Hackers send fake nuclear threat alert to Ukraine emergency app",
     "link": "https://www.theguardian.com/world/2026/nov/02/hackers-fake-nuclear-chemical-threat-alert-kyiv-ukraine-emergency-app",
@@ -1480,5 +1473,12 @@
     "headline": "[속보 12/14 11:56] Ukraine hits back on battlefield while suffering under Russian strikes",
     "link": "https://www.japantimes.co.jp/news/2026/12/14/world/politics/ukraine-battlefield-russian-strikes/",
     "source": "JapanTimes"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/15 06:26",
+    "headline": "[속보 12/15 06:26] Russia-Ukraine war dominates discussions at G20 summit",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/russia-ukraine-war-dominates-discussions-at-g20-summit?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
