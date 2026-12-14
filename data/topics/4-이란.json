@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "이란",
-    "date_kst": "11/03 22:11",
-    "headline": "[속보 11/03 22:11] US conducts series of ‘defensive strikes’ against Iran",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/3/us-conducts-series-of-defensive-strikes-against-iran?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "이란",
     "date_kst": "11/03 22:56",
     "headline": "[속보 11/03 22:56] Oil price falls amid hope of a breakthrough to end Iran war",
     "link": "https://www.theguardian.com/business/2026/nov/02/oil-price-falls-amid-hope-of-a-breakthrough-to-end-iran-war",
@@ -1468,6 +1461,13 @@
     "topic_name": "이란",
     "date_kst": "12/14 12:26",
     "headline": "[속보 12/14 12:26] Iran war live: Trump says US ‘may go offensive’ and ‘finish it all off’",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/14 12:56",
+    "headline": "[속보 12/14 12:56] Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
     "source": "AlJazeera"
   }
