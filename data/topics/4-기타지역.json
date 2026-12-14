@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/06 01:26",
-    "headline": "[속보 12/06 01:26] At least five killed in Pakistan mine attack, dozens still held hostage",
-    "link": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage",
-    "source": "France24"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/06 02:11",
-    "headline": "[속보 12/06 02:11] Armed men kill at least 30 in village attacks in central Nigeria",
-    "link": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/06 02:26",
     "headline": "[속보 12/06 02:26] Three foreigners among eight killed in militant attack on Pakistan mine",
     "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
@@ -1461,5 +1447,21 @@
     "headline": "[속보 12/14 21:56] Six killed in military helicopter crash in Indonesia",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/six-killed-in-military-helicopter-crash-in-indonesia?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/14 22:00",
+    "headline": "Scores killed as earthquake strikes mountainous Chinese region",
+    "link": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/14 22:00",
+    "headline": "Six killed in military helicopter crash in Indonesia",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/six-killed-in-military-helicopter-crash-in-indonesia?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
   }
 ]

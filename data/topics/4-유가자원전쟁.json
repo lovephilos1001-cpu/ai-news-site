@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "유가·자원전쟁",
-    "date_kst": "10/16 04:41",
-    "headline": "[속보 10/16 04:41] Ukraine Strikes Major Russian Oil Refinery",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Ukraine-Strikes-Major-Russian-Oil-Refinery.html",
-    "source": "OilPrice"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
     "date_kst": "10/16 15:26",
     "headline": "[속보 10/16 15:26] Trump calls Ukraine’s resumption of strikes on Russian oil refineries a ‘disgrace’",
     "link": "https://www.theguardian.com/world/2026/oct/16/trump-calls-ukraines-resumption-of-strikes-on-russian-oil-refineries-a-disgrace",
@@ -1452,5 +1445,13 @@
     "headline": "[속보 12/14 19:56] UK accuses Russia of cyberattack on energy sector this summer",
     "link": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/14 22:00",
+    "headline": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+    "link": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+    "source": "CNBC",
+    "comment": ""
   }
 ]
