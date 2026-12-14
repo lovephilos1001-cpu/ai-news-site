@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/06 02:26",
-    "headline": "[속보 12/06 02:26] Three foreigners among eight killed in militant attack on Pakistan mine",
-    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/06 02:56",
     "headline": "[속보 12/06 02:56] Pakistan says all terrorists killed after 8 hostages die in mining camp attack",
     "link": "https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack",
@@ -1463,5 +1456,12 @@
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/six-killed-in-military-helicopter-crash-in-indonesia?traffic_source=rss",
     "source": "AlJazeera",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/14 23:11",
+    "headline": "[속보 12/14 23:11] Drone attack on Sudan’s capital Khartoum kills one",
+    "link": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
