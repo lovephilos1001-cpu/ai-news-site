@@ -1,27 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/06 04:41",
-    "headline": "[속보 12/06 04:41] US military executes Fort Hood attacker by firing squad",
-    "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/06 04:41",
-    "headline": "[속보 12/06 04:41] Nine killed in Baloch separatist attack on Pakistan mine",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/06 05:26",
-    "headline": "[속보 12/06 05:26] Eight killed, including three foreigners, in separatist attack on Pakistan's Reko Diq mine",
-    "link": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
-    "source": "France24"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/06 05:30",
     "headline": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
     "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
@@ -1463,5 +1442,29 @@
     "headline": "[속보 12/15 03:41] Teenager pleads not guilty to murder of chef in New York subway attack",
     "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
     "source": "BBC"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/15 05:30",
+    "headline": "Teenager pleads not guilty to murder of chef in New York subway attack",
+    "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/15 05:30",
+    "headline": "Scores killed as earthquake strikes mountainous Chinese region",
+    "link": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/15 05:30",
+    "headline": "Drone attack on Sudan’s capital Khartoum kills one",
+    "link": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
   }
 ]
