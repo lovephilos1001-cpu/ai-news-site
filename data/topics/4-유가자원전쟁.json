@@ -2,13 +2,6 @@
   {
     "topic_name": "유가·자원전쟁",
     "date_kst": "10/15 19:26",
-    "headline": "[속보 10/15 19:26] Russia and Ukraine resume energy strikes despite Trump warnings",
-    "link": "https://www.theguardian.com/world/2026/oct/15/us-effort-to-get-russia-ukraine-energy-ceasefire-collapses",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
-    "date_kst": "10/15 19:26",
     "headline": "[속보 10/15 19:26] Ukraine resumes attacks on Russian oil refineries, officials say, after brief truce",
     "link": "https://www.npr.org/2026/10/15/g-s1-148194/russia-ukraine-war",
     "source": "NPR"
@@ -1452,5 +1445,12 @@
     "link": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
     "source": "CNBC",
     "comment": ""
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/14 14:56",
+    "headline": "[속보 12/14 14:56] Oil Prices Rebound After Reports of Houthi Attacks on Saudi Arabia",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rebound-After-Reports-of-Houthi-Attacks-on-Saudi-Arabia.html",
+    "source": "OilPrice"
   }
 ]
