@@ -2,14 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/05 22:00",
-    "headline": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-    "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-    "source": "NPR",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/05 22:00",
     "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
     "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
@@ -1466,5 +1458,12 @@
     "link": "https://www.japantimes.co.jp/news/2026/12/14/world/politics/houthi-attacks-mbs-saudi-arabia/",
     "source": "JapanTimes",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/14 18:45",
+    "headline": "[속보 12/14 18:45] Aston Martin Formula One team cuts ties with attack drone maker Ondas",
+    "link": "https://www.japantimes.co.jp/sports/2026/12/14/more-sports/aston-martin-drone-mak/",
+    "source": "JapanTimes"
   }
 ]
