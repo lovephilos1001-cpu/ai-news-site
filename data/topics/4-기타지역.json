@@ -1,14 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/05 22:00",
-    "headline": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/06 01:26",
     "headline": "[속보 12/06 01:26] At least five killed in Pakistan mine attack, dozens still held hostage",
     "link": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage",
@@ -1462,5 +1454,12 @@
     "headline": "[속보 12/14 21:26] Australia remembers Bondi attack, promises to curb antisemitism",
     "link": "https://www.scmp.com/news/asia/australasia/article/3378033/australia-remembers-bondi-attack-promises-curb-antisemitism",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/14 21:56",
+    "headline": "[속보 12/14 21:56] Six killed in military helicopter crash in Indonesia",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/six-killed-in-military-helicopter-crash-in-indonesia?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
