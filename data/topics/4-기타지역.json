@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/06 02:56",
-    "headline": "[속보 12/06 02:56] Pakistan says all terrorists killed after 8 hostages die in mining camp attack",
-    "link": "https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/06 04:41",
     "headline": "[속보 12/06 04:41] US military executes Fort Hood attacker by firing squad",
     "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
@@ -1463,5 +1456,12 @@
     "headline": "[속보 12/14 23:11] Drone attack on Sudan’s capital Khartoum kills one",
     "link": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/15 03:41",
+    "headline": "[속보 12/15 03:41] Teenager pleads not guilty to murder of chef in New York subway attack",
+    "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
   }
 ]
