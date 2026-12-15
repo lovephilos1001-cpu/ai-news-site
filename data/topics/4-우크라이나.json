@@ -1,14 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/03 16:00",
-    "headline": "Russian bombing of Ukrainian aid centre kills at least 26, Kyiv says",
-    "link": "https://www.theguardian.com/world/2026/nov/03/russia-bombs-ukrainian-aid-centre-komyshuvakha",
-    "source": "Guardian",
-    "comment": ""
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/03 16:26",
     "headline": "[속보 11/03 16:26] Russian bombing kills 29 people at Ukraine aid centre, Kyiv says",
     "link": "https://www.bbc.co.uk/news/articles/cjy56dndlyz0o?at_medium=RSS&at_campaign=rss",
@@ -1479,6 +1471,13 @@
     "topic_name": "우크라이나",
     "date_kst": "12/16 00:11",
     "headline": "[속보 12/16 00:11] Russia and Ukraine to swap 3,000 prisoners in largest exchange of war",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/16 00:41",
+    "headline": "[속보 12/16 00:41] Russia and Ukraine begin largest prisoner exchange of the war",
     "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
     "source": "BBC"
   }
