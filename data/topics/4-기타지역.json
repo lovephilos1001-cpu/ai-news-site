@@ -1,30 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/06 16:00",
-    "headline": "US military executes Fort Hood attacker by firing squad",
-    "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/06 16:00",
-    "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
-    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/06 16:00",
-    "headline": "New Yorkers march to honour Chinese chef killed in subway attack",
-    "link": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/06 18:56",
     "headline": "[속보 12/06 18:56] Pakistan says all attackers are dead following a mining camp attack",
     "link": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack",
@@ -1460,5 +1436,29 @@
     "headline": "[속보 12/15 12:26] Finnish president warns of ‘AI catastrophe’ at G20",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/15 16:00",
+    "headline": "Huawei’s surge in Ascend AI chips to fuel long-term shift towards domestic suppliers: Nomura",
+    "link": "https://www.scmp.com/tech/tech-war/article/3378018/huaweis-surge-ascend-ai-chips-fuel-long-term-shift-towards-domestic-suppliers-nomura",
+    "source": "SCMP",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/15 16:00",
+    "headline": "Teenager pleads not guilty to murder of chef in New York subway attack",
+    "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/15 16:00",
+    "headline": "At least 13 killed in armed attack in Colombia, president says",
+    "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
   }
 ]

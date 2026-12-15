@@ -2,13 +2,6 @@
   {
     "topic_name": "유가·자원전쟁",
     "date_kst": "10/16 20:19",
-    "headline": "[속보 10/16 20:19] Trump calls Ukraine’s renewed strikes on Russian oil refineries ‘a disgrace’",
-    "link": "https://www.theguardian.com/world/2026/oct/16/trump-calls-ukraines-resumption-of-strikes-on-russian-oil-refineries-a-disgrace",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
-    "date_kst": "10/16 20:19",
     "headline": "[속보 10/16 20:19] EU rallies around Zelensky as rift widens with Trump over Russia energy strikes",
     "link": "https://www.scmp.com/news/world/europe/article/3371174/european-leaders-back-zelensky-ukraine-us-ties-fray-over-trumps-russia-sanctions-lift?utm_source=rss_feed",
     "source": "SCMP"
@@ -1454,5 +1447,13 @@
     "headline": "[속보 12/15 11:11] Huawei’s surge in Ascend AI chips to fuel long-term shift towards domestic suppliers: Nomura",
     "link": "https://www.scmp.com/tech/tech-war/article/3378018/huaweis-surge-ascend-ai-chips-fuel-long-term-shift-towards-domestic-suppliers-nomura",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/15 16:00",
+    "headline": "Huawei’s surge in Ascend AI chips to fuel long-term shift towards domestic suppliers: Nomura",
+    "link": "https://www.scmp.com/tech/tech-war/article/3378018/huaweis-surge-ascend-ai-chips-fuel-long-term-shift-towards-domestic-suppliers-nomura",
+    "source": "SCMP",
+    "comment": ""
   }
 ]

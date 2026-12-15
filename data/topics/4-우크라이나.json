@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/03 05:26",
-    "headline": "[속보 11/03 05:26] Russian bombing kills 26 people at Ukraine aid centre, Kyiv says",
-    "link": "https://www.bbc.co.uk/news/articles/cjy56dndlyz0o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/03 05:30",
     "headline": "Russian bombing kills 26 people at Ukraine aid centre, Kyiv says",
     "link": "https://www.bbc.co.uk/news/articles/cjy56dndlyz0o?at_medium=RSS&at_campaign=rss",
@@ -1479,5 +1472,13 @@
     "headline": "[속보 12/15 12:41] G20 summit puts Putin on defensive over Ukraine war",
     "link": "https://www.japantimes.co.jp/news/2026/12/15/world/g20-summit-putin-defensive-ukraine-war/",
     "source": "JapanTimes"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/15 16:00",
+    "headline": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+    "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
   }
 ]
