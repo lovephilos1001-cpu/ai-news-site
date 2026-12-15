@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "유가·자원전쟁",
-    "date_kst": "10/16 20:19",
-    "headline": "[속보 10/16 20:19] EU rallies around Zelensky as rift widens with Trump over Russia energy strikes",
-    "link": "https://www.scmp.com/news/world/europe/article/3371174/european-leaders-back-zelensky-ukraine-us-ties-fray-over-trumps-russia-sanctions-lift?utm_source=rss_feed",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
     "date_kst": "10/16 21:11",
     "headline": "[속보 10/16 21:11] Oil Prices Head for Weekly Gain as Hormuz Attacks Rattle Markets",
     "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Weekly-Gain-as-Hormuz-Attacks-Rattle-Markets.html",
@@ -1455,5 +1448,12 @@
     "link": "https://www.scmp.com/tech/tech-war/article/3378018/huaweis-surge-ascend-ai-chips-fuel-long-term-shift-towards-domestic-suppliers-nomura",
     "source": "SCMP",
     "comment": ""
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/16 07:26",
+    "headline": "[속보 12/16 07:26] Who’s in control of the Strait of Hormuz?",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
