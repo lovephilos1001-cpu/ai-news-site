@@ -1,14 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/03 05:30",
-    "headline": "Russian bombing kills 26 people at Ukraine aid centre, Kyiv says",
-    "link": "https://www.bbc.co.uk/news/articles/cjy56dndlyz0o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/03 10:26",
     "headline": "[속보 11/03 10:26] Russian bombing of Ukrainian aid centre kills at least 26, Kyiv says",
     "link": "https://www.theguardian.com/world/2026/nov/03/russia-bombs-ukrainian-aid-centre-komyshuvakha",
@@ -1480,5 +1472,12 @@
     "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
     "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/15 16:26",
+    "headline": "[속보 12/15 16:26] Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
+    "link": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
