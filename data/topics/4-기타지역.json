@@ -2,14 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/06 05:30",
-    "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/06 05:30",
     "headline": "Nine killed in Baloch separatist attack on Pakistan mine",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
     "source": "AlJazeera",
@@ -1463,5 +1455,12 @@
     "headline": "[속보 12/15 10:03] (LEAD) N. Korea cites S. Korea-U.S. nuclear deterrence talks as 'impetus' for nuclear buildup",
     "link": "https://en.yna.co.kr/view/AEN20261215000751315",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/15 10:41",
+    "headline": "[속보 12/15 10:41] At least 13 killed in armed attack in Colombia, president says",
+    "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
   }
 ]
