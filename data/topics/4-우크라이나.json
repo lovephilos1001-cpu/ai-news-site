@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/03 10:26",
-    "headline": "[속보 11/03 10:26] Russian bombing of Ukrainian aid centre kills at least 26, Kyiv says",
-    "link": "https://www.theguardian.com/world/2026/nov/03/russia-bombs-ukrainian-aid-centre-komyshuvakha",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "11/03 10:41",
-    "headline": "[속보 11/03 10:41] Multiple Russian strikes kill at least 26 at Ukraine aid centre",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/3/multiple-russian-strikes-kill-at-least-26-at-ukraine-aid-centre?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/03 11:26",
     "headline": "[속보 11/03 11:26] Russian strike on Ukraine aid hub kills 26 as US announces new peace talks",
     "link": "https://www.aljazeera.com/news/2026/11/2/russian-bombing-of-ukrainian-aid-centre-kills-24-people-zelenskyy?traffic_source=rss",
@@ -1479,5 +1465,19 @@
     "headline": "[속보 12/15 16:26] Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
     "link": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/15 18:41",
+    "headline": "[속보 12/15 18:41] Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+    "link": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
+    "source": "CNBC"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/15 18:41",
+    "headline": "[속보 12/15 18:41] Putin’s defense of Ukraine war gets heavy pushback at G20",
+    "link": "https://www.japantimes.co.jp/news/2026/12/15/world/politics/g20-putin-defense/",
+    "source": "JapanTimes"
   }
 ]
