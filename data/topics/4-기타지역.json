@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/06 18:56",
-    "headline": "[속보 12/06 18:56] Pakistan says all attackers are dead following a mining camp attack",
-    "link": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack",
-    "source": "France24"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/06 19:26",
     "headline": "[속보 12/06 19:26] Man arrested at Bondi beach as community gathers to remember attack",
     "link": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/crime-legal/man-arrested-bondi-beach-attack/",
@@ -1460,5 +1453,12 @@
     "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/15 17:56",
+    "headline": "[속보 12/15 17:56] Japan’s industrial edge in the AI hardware race",
+    "link": "https://www.japantimes.co.jp/commentary/2026/12/15/world/japans-industrial-ai-edge/",
+    "source": "JapanTimes"
   }
 ]
