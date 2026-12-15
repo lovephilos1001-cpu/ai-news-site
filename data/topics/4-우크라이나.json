@@ -1,28 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/03 19:56",
-    "headline": "[속보 11/03 19:56] Russia bombs aid centre and shelter in Ukraine, killing at least 29 people",
-    "link": "https://www.theguardian.com/world/2026/nov/03/russia-bombs-ukrainian-aid-centre-komyshuvakha",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "11/03 21:41",
-    "headline": "[속보 11/03 21:41] Russia bombs humanitarian hub in Ukraine, killing at least 31 people",
-    "link": "https://www.theguardian.com/world/2026/nov/03/russia-bombs-ukrainian-aid-centre-komyshuvakha",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "11/03 22:00",
-    "headline": "Russia bombs humanitarian hub in Ukraine, killing at least 31 people",
-    "link": "https://www.theguardian.com/world/2026/nov/03/russia-bombs-ukrainian-aid-centre-komyshuvakha",
-    "source": "Guardian",
-    "comment": ""
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/04 07:41",
     "headline": "[속보 11/04 07:41] President Zelenskyy says US elections will impact war in Ukraine",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/3/president-zelenskyy-says-us-elections-will-impact-war-in-ukraine?traffic_source=rss",
@@ -1480,5 +1458,29 @@
     "headline": "[속보 12/16 01:56] Russia and Ukraine conduct largest prisoner swap of war",
     "link": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/16 05:30",
+    "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/16 05:30",
+    "headline": "Russia and Ukraine free 1,000 prisoners of war",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/16 05:30",
+    "headline": "Russia and Ukraine conduct largest prisoner swap of war",
+    "link": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
   }
 ]
