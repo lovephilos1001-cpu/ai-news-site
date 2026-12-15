@@ -2,13 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/06 19:26",
-    "headline": "[속보 12/06 19:26] Man arrested at Bondi beach as community gathers to remember attack",
-    "link": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/crime-legal/man-arrested-bondi-beach-attack/",
-    "source": "JapanTimes"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/06 19:26",
     "headline": "[속보 12/06 19:26] Crowds gather at Sydney's Bondi Beach to mark anniversary of deadly anti-Semitic attack",
     "link": "https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary",
     "source": "France24"
@@ -1460,5 +1453,13 @@
     "headline": "[속보 12/15 17:56] Japan’s industrial edge in the AI hardware race",
     "link": "https://www.japantimes.co.jp/commentary/2026/12/15/world/japans-industrial-ai-edge/",
     "source": "JapanTimes"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/15 22:00",
+    "headline": "Japan’s industrial edge in the AI hardware race",
+    "link": "https://www.japantimes.co.jp/commentary/2026/12/15/world/japans-industrial-ai-edge/",
+    "source": "JapanTimes",
+    "comment": ""
   }
 ]

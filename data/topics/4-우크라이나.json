@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/03 11:26",
-    "headline": "[속보 11/03 11:26] Russian strike on Ukraine aid hub kills 26 as US announces new peace talks",
-    "link": "https://www.aljazeera.com/news/2026/11/2/russian-bombing-of-ukrainian-aid-centre-kills-24-people-zelenskyy?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "11/03 11:26",
-    "headline": "[속보 11/03 11:26] Russian bombing of Ukraine aid centre and shelter kills 26",
-    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3373043/russia-bombs-aid-centre-and-shelter-southern-ukraine-killing-24-authorities-say",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/03 13:26",
     "headline": "[속보 11/03 13:26] Ukraine says Russian strikes dash peace hopes after 26 killed",
     "link": "https://www.koreaherald.com/article/10924074",
@@ -1479,5 +1465,21 @@
     "headline": "[속보 12/15 18:41] Putin’s defense of Ukraine war gets heavy pushback at G20",
     "link": "https://www.japantimes.co.jp/news/2026/12/15/world/politics/g20-putin-defense/",
     "source": "JapanTimes"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/15 22:00",
+    "headline": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+    "link": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
+    "source": "CNBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/15 22:00",
+    "headline": "Putin’s defense of Ukraine war gets heavy pushback at G20",
+    "link": "https://www.japantimes.co.jp/news/2026/12/15/world/politics/g20-putin-defense/",
+    "source": "JapanTimes",
+    "comment": ""
   }
 ]

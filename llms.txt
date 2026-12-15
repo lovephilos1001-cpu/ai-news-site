@@ -17,6 +17,7 @@ https://marketbriefwire.com/paid/premium.json — $0.01/요청, x402 프로토�
 x402 사양: https://www.x402.org/
 
 ## 최근 브리핑
+- [[12/15 22:00] ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20](https://marketbriefwire.com/20261215-1302.html) — 12/15 22:00
 - [[12/15 16:00] ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20](https://marketbriefwire.com/20261215-0702.html) — 12/15 16:00
 - [[12/15 05:30] 中 희토류 수출통제에 AI 반도체 공급망 흔들…엔비디아도 영향권 - 아주경제](https://marketbriefwire.com/20261214-2032.html) — 12/15 05:30
 - [[12/14 22:00] 中 희토류 수출통제에 AI 반도체 공급망 흔들…엔비디아도 영향권 - 아주경제](https://marketbriefwire.com/20261214-1302.html) — 12/14 22:00
@@ -36,4 +37,3 @@ x402 사양: https://www.x402.org/
 - [[12/10 05:30] Federal Reserve issues FOMC statement](https://marketbriefwire.com/20261209-2032.html) — 12/10 05:30
 - [[12/09 22:00] "자율주행부터 HBM까지"…연세대, AI 반도체 인재 양성 속도 ↑ - 머니투데이](https://marketbriefwire.com/20261209-1302.html) — 12/09 22:00
 - [[12/09 16:00] 씨티 "내년 코스피 7,500…AI 반도체 성장세 지속" - 연합뉴스](https://marketbriefwire.com/20261209-0702.html) — 12/09 16:00
-- [[12/09 05:30] 美 기준금리 인상 수순…AI 반도체 실적에 주목 - 연합뉴스TV](https://marketbriefwire.com/20261208-2032.html) — 12/09 05:30
