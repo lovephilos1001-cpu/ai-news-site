@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "유가·자원전쟁",
-    "date_kst": "10/16 17:26",
-    "headline": "[속보 10/16 17:26] Trump Condemns Ukraine’s Russian Refinery Strikes as a “Disgrace”",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Trump-Condemns-Ukraines-Russian-Refinery-Strikes-as-a-Disgrace.html",
-    "source": "OilPrice"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
     "date_kst": "10/16 20:19",
     "headline": "[속보 10/16 20:19] Trump calls Ukraine’s renewed strikes on Russian oil refineries ‘a disgrace’",
     "link": "https://www.theguardian.com/world/2026/oct/16/trump-calls-ukraines-resumption-of-strikes-on-russian-oil-refineries-a-disgrace",
@@ -1454,5 +1447,12 @@
     "link": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
     "source": "CNBC",
     "comment": ""
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/15 11:11",
+    "headline": "[속보 12/15 11:11] Huawei’s surge in Ascend AI chips to fuel long-term shift towards domestic suppliers: Nomura",
+    "link": "https://www.scmp.com/tech/tech-war/article/3378018/huaweis-surge-ascend-ai-chips-fuel-long-term-shift-towards-domestic-suppliers-nomura",
+    "source": "SCMP"
   }
 ]

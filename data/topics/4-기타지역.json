@@ -1,14 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/06 05:30",
-    "headline": "Nine killed in Baloch separatist attack on Pakistan mine",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/06 08:26",
     "headline": "[속보 12/06 08:26] Watch: What we know about attack on Pakistan mine",
     "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
@@ -1462,5 +1454,12 @@
     "headline": "[속보 12/15 10:41] At least 13 killed in armed attack in Colombia, president says",
     "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
     "source": "BBC"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/15 11:11",
+    "headline": "[속보 12/15 11:11] Huawei’s surge in Ascend AI chips to fuel long-term shift towards domestic suppliers: Nomura",
+    "link": "https://www.scmp.com/tech/tech-war/article/3378018/huaweis-surge-ascend-ai-chips-fuel-long-term-shift-towards-domestic-suppliers-nomura",
+    "source": "SCMP"
   }
 ]
