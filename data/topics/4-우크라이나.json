@@ -1,14 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/02 22:00",
-    "headline": "Hackers send fake nuclear threat alert to Ukraine emergency app",
-    "link": "https://www.theguardian.com/world/2026/nov/02/hackers-fake-nuclear-chemical-threat-alert-kyiv-ukraine-emergency-app",
-    "source": "Guardian",
-    "comment": ""
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/03 03:41",
     "headline": "[속보 11/03 03:41] Russian bombing kills 24 people at Ukraine aid centre, Kyiv says",
     "link": "https://www.bbc.co.uk/news/articles/cjy56dndlyz0o?at_medium=RSS&at_campaign=rss",
@@ -1480,5 +1472,12 @@
     "headline": "[속보 12/15 06:26] Russia-Ukraine war dominates discussions at G20 summit",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/russia-ukraine-war-dominates-discussions-at-g20-summit?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/15 12:11",
+    "headline": "[속보 12/15 12:11] Russia confirms Christmas and New Year ceasefires in Ukraine",
+    "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
   }
 ]
