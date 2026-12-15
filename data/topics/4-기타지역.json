@@ -2,30 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/06 05:30",
-    "headline": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-    "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-    "source": "NPR",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/06 05:30",
-    "headline": "US military executes Fort Hood attacker by firing squad",
-    "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/06 05:30",
-    "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
-    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/06 05:30",
     "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
     "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
@@ -1466,5 +1442,26 @@
     "link": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss",
     "source": "AlJazeera",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/15 10:03",
+    "headline": "[속보 12/15 10:03] Hanwha Ocean, KEPCO E&C to jointly develop floating nuclear power plant",
+    "link": "https://www.koreaherald.com/article/10969520",
+    "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/15 10:03",
+    "headline": "[속보 12/15 10:03] N. Korea cites S. Korea-US nuclear deterrence talks as &apos;impetus&apos; for nuclear buildup",
+    "link": "https://www.koreaherald.com/article/10969491",
+    "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/15 10:03",
+    "headline": "[속보 12/15 10:03] (LEAD) N. Korea cites S. Korea-U.S. nuclear deterrence talks as 'impetus' for nuclear buildup",
+    "link": "https://en.yna.co.kr/view/AEN20261215000751315",
+    "source": "YonhapEN"
   }
 ]
