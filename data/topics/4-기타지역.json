@@ -2,14 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/06 16:00",
-    "headline": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-    "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-    "source": "NPR",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/06 16:00",
     "headline": "US military executes Fort Hood attacker by firing squad",
     "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
@@ -1461,5 +1453,12 @@
     "headline": "[속보 12/15 12:11] (2nd LD) N. Korea cites S. Korea-U.S. nuclear deterrence talks as 'impetus' for nuclear buildup",
     "link": "https://en.yna.co.kr/view/AEN20261215000752315",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/15 12:26",
+    "headline": "[속보 12/15 12:26] Finnish president warns of ‘AI catastrophe’ at G20",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
