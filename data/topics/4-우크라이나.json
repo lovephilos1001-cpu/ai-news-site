@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/04 07:41",
-    "headline": "[속보 11/04 07:41] President Zelenskyy says US elections will impact war in Ukraine",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/3/president-zelenskyy-says-us-elections-will-impact-war-in-ukraine?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/04 12:11",
     "headline": "[속보 11/04 12:11] Russia bombards Ukraine power grid before Abu Dhabi talks; Merz urges Moscow to engage",
     "link": "https://www.japantimes.co.jp/news/2026/11/04/world/politics/russia-ukraine-power-abu-dhabi-merz/",
@@ -1482,5 +1475,12 @@
     "link": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
     "source": "AlJazeera",
     "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/16 05:41",
+    "headline": "[속보 12/16 05:41] Russia and Ukraine free 1,000 prisoners of war",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
