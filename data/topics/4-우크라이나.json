@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/05 22:41",
-    "headline": "[속보 11/05 22:41] Police bodycam captures moments before deadly Russian strike in Ukraine",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/5/police-bodycam-captures-moments-before-deadly-russian-strike-in-ukraine?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/06 06:11",
     "headline": "[속보 11/06 06:11] Melania Trump hosts Russia-Ukraine meeting after Oleshky ceasefire",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/5/melania-trump-hosts-russia-ukraine-meeting-after-oleshky-ceasefire?traffic_source=rss",
@@ -1483,5 +1476,13 @@
     "headline": "[속보 12/16 19:02] Ukraine and Russia swap prisoners ahead of ceasefire",
     "link": "https://www.npr.org/2026/12/16/nx-s1-6080218/ukraine-and-russia-swap-prisoners-ahead-of-ceasefire",
     "source": "NPR"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/16 22:00",
+    "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
   }
 ]
