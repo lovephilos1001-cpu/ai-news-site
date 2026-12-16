@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "러시아",
-    "date_kst": "10/10 09:41",
-    "headline": "[속보 10/10 09:41] Trump's diesel agreement with Putin accused of contradicting Russia sanctions law",
-    "link": "https://www.cnbc.com/2026/10/09/trump-putin-diesel-russia-sanctions-ukraine.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "러시아",
     "date_kst": "10/10 16:00",
     "headline": "Trump's diesel agreement with Putin accused of contradicting Russia sanctions law",
     "link": "https://www.cnbc.com/2026/10/09/trump-putin-diesel-russia-sanctions-ukraine.html",
@@ -1451,5 +1444,13 @@
     "headline": "[속보 12/16 12:41] G20 takeaways: A boost for Russia, a warm welcome for Xi and little progress on AI",
     "link": "https://www.japantimes.co.jp/news/2026/12/16/world/politics/g20-takeaways-russia-xi-ai/",
     "source": "JapanTimes"
+  },
+  {
+    "topic_name": "러시아",
+    "date_kst": "12/16 16:00",
+    "headline": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
+    "link": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+    "source": "CNBC",
+    "comment": ""
   }
 ]

@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/04 12:11",
-    "headline": "[속보 11/04 12:11] Russia bombards Ukraine power grid before Abu Dhabi talks; Merz urges Moscow to engage",
-    "link": "https://www.japantimes.co.jp/news/2026/11/04/world/politics/russia-ukraine-power-abu-dhabi-merz/",
-    "source": "JapanTimes"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/05 22:41",
     "headline": "[속보 11/05 22:41] Ukraine says bodycam video shows deadly Russian double-tap bombing",
     "link": "https://www.bbc.co.uk/news/articles/c98rz6penv86o?at_medium=RSS&at_campaign=rss",
@@ -1482,5 +1475,13 @@
     "headline": "[속보 12/16 05:41] Russia and Ukraine free 1,000 prisoners of war",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/16 16:00",
+    "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
   }
 ]
