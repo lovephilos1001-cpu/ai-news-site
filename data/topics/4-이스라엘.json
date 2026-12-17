@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "이스라엘",
-    "date_kst": "10/01 20:41",
-    "headline": "[속보 10/01 20:41] A midair stabbing on a flight to Israel is being investigated as a possible terrorist attack",
-    "link": "https://www.npr.org/2026/09/30/nx-s1-5985806/flydubai-flight-dubai-tel-aviv-israel",
-    "source": "NPR"
-  },
-  {
-    "topic_name": "이스라엘",
     "date_kst": "10/05 11:26",
     "headline": "[속보 10/05 11:26] Netanyahu orders security review of flights to Israel after Flydubai attack",
     "link": "https://www.japantimes.co.jp/news/2026/10/05/world/israel-flight-security-flydubai-attack/",
@@ -1454,5 +1447,12 @@
     "link": "https://www.scmp.com/news/world/middle-east/article/3378377/2-killed-after-israeli-artillery-shell-inadvertently-hits-un-facility-syria",
     "source": "SCMP",
     "comment": ""
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/17 17:56",
+    "headline": "[속보 12/17 17:56] Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+    "link": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
