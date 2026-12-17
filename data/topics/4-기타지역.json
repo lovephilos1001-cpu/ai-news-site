@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/07 16:56",
-    "headline": "[속보 12/07 16:56] (4th LD) LG Energy Solution resumes production at 7 global plants after cyberattack",
-    "link": "https://en.yna.co.kr/view/AEN20261207004054320",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/07 17:11",
-    "headline": "[속보 12/07 17:11] Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
-    "link": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack",
-    "source": "NPR"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/07 17:11",
     "headline": "[속보 12/07 17:11] Pakistan accuses India's spy agency of masterminding copper mine attack",
     "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
@@ -1462,5 +1448,19 @@
     "headline": "[속보 12/18 01:26] Oil Prices Rise as Tanker Attacks Overshadow Glut Fears",
     "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Tanker-Attacks-Overshadow-Glut-Fears.html",
     "source": "OilPrice"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/18 02:11",
+    "headline": "[속보 12/18 02:11] ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+    "link": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/18 02:11",
+    "headline": "[속보 12/18 02:11] Arrest warrants sought for 3 NEC officials over alleged alteration of voting records",
+    "link": "https://en.yna.co.kr/view/AEN20261217009500315",
+    "source": "YonhapEN"
   }
 ]
