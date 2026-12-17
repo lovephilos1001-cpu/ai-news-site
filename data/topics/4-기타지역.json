@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/07 14:41",
-    "headline": "[속보 12/07 14:41] Malaysia begins second round of migrant repatriations to war-torn Myanmar",
-    "link": "https://www.france24.com/en/asia-pacific/20261207-malaysia-begins-second-round-of-migrant-repatriations-to-war-torn-myanmar",
-    "source": "France24"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/07 14:56",
-    "headline": "[속보 12/07 14:56] LG Energy Solution halts global production as cyberattack puts LG Group on alert",
-    "link": "https://www.koreaherald.com/article/10961452",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/07 15:41",
     "headline": "[속보 12/07 15:41] Malaysia sends migrants back to war-torn Myanmar",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
@@ -1460,5 +1446,21 @@
     "headline": "[속보 12/17 12:26] S. Korean, U.S. defense chiefs look forward to advancing OPCON transition talks at SCM early next year: joint statement",
     "link": "https://en.yna.co.kr/view/AEN20261216011400315",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/17 16:00",
+    "headline": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+    "link": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+    "source": "CNBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/17 16:00",
+    "headline": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+    "link": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
+    "source": "CNBC",
+    "comment": ""
   }
 ]
