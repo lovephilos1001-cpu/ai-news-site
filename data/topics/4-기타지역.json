@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/07 17:11",
-    "headline": "[속보 12/07 17:11] Pakistan accuses India's spy agency of masterminding copper mine attack",
-    "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/07 17:41",
     "headline": "[속보 12/07 17:41] Cyberattack Forces LG Energy Solution to Halt Battery Production Worldwide",
     "link": "https://oilprice.com/Latest-Energy-News/World-News/Cyberattack-Forces-LG-Energy-Solution-to-Halt-Battery-Production-Worldwide.html",
@@ -1462,5 +1455,12 @@
     "headline": "[속보 12/18 02:11] Arrest warrants sought for 3 NEC officials over alleged alteration of voting records",
     "link": "https://en.yna.co.kr/view/AEN20261217009500315",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/18 05:26",
+    "headline": "[속보 12/18 05:26] ‘Small and fat’: Ronaldo accused of body shaming stadium steward",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-cristiano-ronaldo-bullying-remark-steward-controversy?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
