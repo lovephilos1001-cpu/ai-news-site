@@ -2,14 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/07 22:00",
-    "headline": "Japan’s biggest IPO of 2026 suspended after cyberattack",
-    "link": "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/07 22:00",
     "headline": "Malaysia sends migrants back to war-torn Myanmar",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
     "source": "AlJazeera",
@@ -1466,5 +1458,12 @@
     "link": "https://en.yna.co.kr/view/AEN20261217009500315",
     "source": "YonhapEN",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/18 06:26",
+    "headline": "[속보 12/18 06:26] ICC reveals arrest warrants for Venezuelan officials over alleged crimes",
+    "link": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
