@@ -1,41 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/07 10:11",
-    "headline": "[속보 12/07 10:11] US military launches another boat strike in Caribbean Sea, killing two",
-    "link": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/07 10:26",
-    "headline": "[속보 12/07 10:26] S. Korea develops military hazard analysis system to predict chemical, biological, nuclear threats",
-    "link": "https://www.koreaherald.com/article/10960983",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/07 10:41",
-    "headline": "[속보 12/07 10:41] US military kills 2 in strike on alleged drug boat in Caribbean",
-    "link": "https://www.scmp.com/news/world/americas/article/3377047/us-military-kills-2-narco-terrorists-caribbean-boat-strike",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/07 11:11",
-    "headline": "[속보 12/07 11:11] LG Energy Solution shuts down global IT systems after cyberattack",
-    "link": "https://www.koreaherald.com/article/10960562",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/07 11:11",
-    "headline": "[속보 12/07 11:11] LG Energy Solution suspends production at global plants after cyberattack",
-    "link": "https://en.yna.co.kr/view/AEN20261207004000320",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/07 11:26",
     "headline": "[속보 12/07 11:26] LG Energy Solution suspends global production following cyberattack",
     "link": "https://www.koreaherald.com/article/10961127",
@@ -1460,5 +1425,40 @@
     "link": "https://www.koreaherald.com/article/10971428",
     "source": "KoreaHerald",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/17 09:11",
+    "headline": "[속보 12/17 09:11] S. Korea, US aim to announce target year for wartime OPCON transfer at SCM early next year",
+    "link": "https://www.koreaherald.com/article/10972122",
+    "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/17 09:11",
+    "headline": "[속보 12/17 09:11] (2nd LD) S. Korea, U.S. aim to announce target year for wartime OPCON transfer at SCM early next year",
+    "link": "https://en.yna.co.kr/view/AEN20261216011452315",
+    "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/17 09:11",
+    "headline": "[속보 12/17 09:11] (LEAD) S. Korea, U.S. aim to announce target year for wartime OPCON transfer at SCM early next year",
+    "link": "https://en.yna.co.kr/view/AEN20261216011451315",
+    "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/17 09:11",
+    "headline": "[속보 12/17 09:11] S. Korea, U.S. aim to announce target year for wartime OPCON transfer at SCM early next year",
+    "link": "https://en.yna.co.kr/view/AEN20261216011400315",
+    "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/17 09:11",
+    "headline": "[속보 12/17 09:11] (URGENT) S. Korea, U.S. aim to announce target year for wartime OPCON transition at SCM early next year: defense ministry",
+    "link": "https://en.yna.co.kr/view/AEN20261216011300315",
+    "source": "YonhapEN"
   }
 ]
