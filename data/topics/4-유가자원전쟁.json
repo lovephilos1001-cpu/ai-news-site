@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "유가·자원전쟁",
-    "date_kst": "10/16 21:11",
-    "headline": "[속보 10/16 21:11] Oil Prices Head for Weekly Gain as Hormuz Attacks Rattle Markets",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Weekly-Gain-as-Hormuz-Attacks-Rattle-Markets.html",
-    "source": "OilPrice"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
     "date_kst": "10/16 23:11",
     "headline": "[속보 10/16 23:11] Ukraine Defies Trump With Renewed Attacks on Russian Oil Infrastructure",
     "link": "https://oilprice.com/Geopolitics/Europe/Ukraine-Defies-Trump-With-Renewed-Attacks-on-Russian-Oil-Infrastructure.html",
@@ -1455,5 +1448,12 @@
     "headline": "[속보 12/16 07:26] Who’s in control of the Strait of Hormuz?",
     "link": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/18 01:26",
+    "headline": "[속보 12/18 01:26] Oil Prices Rise as Tanker Attacks Overshadow Glut Fears",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Tanker-Attacks-Overshadow-Glut-Fears.html",
+    "source": "OilPrice"
   }
 ]

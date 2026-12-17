@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/07 16:11",
-    "headline": "[속보 12/07 16:11] (3rd LD) LG Energy Solution suspends global production after cyberattack",
-    "link": "https://en.yna.co.kr/view/AEN20261207004053320",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/07 16:56",
     "headline": "[속보 12/07 16:56] (4th LD) LG Energy Solution resumes production at 7 global plants after cyberattack",
     "link": "https://en.yna.co.kr/view/AEN20261207004054320",
@@ -1462,5 +1455,12 @@
     "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
     "source": "CNBC",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/18 01:26",
+    "headline": "[속보 12/18 01:26] Oil Prices Rise as Tanker Attacks Overshadow Glut Fears",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Tanker-Attacks-Overshadow-Glut-Fears.html",
+    "source": "OilPrice"
   }
 ]
