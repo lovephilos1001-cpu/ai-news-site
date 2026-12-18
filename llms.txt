@@ -17,6 +17,7 @@ https://marketbriefwire.com/paid/premium.json — $0.01/요청, x402 프로토�
 x402 사양: https://www.x402.org/
 
 ## 최근 브리핑
+- [[12/18 16:00] 삼성 180조·TSMC 31조·스페이스X 23조…텍사스에 AI 반도체 공급망 집결 - 임팩트온](https://marketbriefwire.com/20261218-0702.html) — 12/18 16:00
 - [[12/18 05:30] High-NA EUV: Up In Stitches](https://marketbriefwire.com/20261217-2031.html) — 12/18 05:30
 - [[12/17 22:00] 삼성 '턴키'vsTSMC·SK하이닉스 '협업'…美 AI 반도체 경쟁 새 국면 - 아이뉴스24](https://marketbriefwire.com/20261217-1302.html) — 12/17 22:00
 - [[12/17 16:00] TSMC to Build $22.6B Fab in Texas](https://marketbriefwire.com/20261217-0702.html) — 12/17 16:00
@@ -36,4 +37,3 @@ x402 사양: https://www.x402.org/
 - [[12/12 22:00] Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank](https://marketbriefwire.com/20261212-1302.html) — 12/12 22:00
 - [[12/12 16:00] Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank](https://marketbriefwire.com/20261212-0702.html) — 12/12 16:00
 - [[12/12 05:30] Chip export control bills in peril as House fails to advance defense authorization measure](https://marketbriefwire.com/20261211-2032.html) — 12/12 05:30
-- [[12/11 22:00] Chip export control bills in peril as House fails to advance defense authorization measure](https://marketbriefwire.com/20261211-1302.html) — 12/11 22:00

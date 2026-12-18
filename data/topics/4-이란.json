@@ -1,21 +1,6 @@
 [
   {
     "topic_name": "이란",
-    "date_kst": "11/04 22:00",
-    "headline": "Iran's chief negotiator says Americans voted 'no to war'",
-    "link": "https://www.bbc.co.uk/news/articles/c6d934npl9y8o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "이란",
-    "date_kst": "11/05 02:41",
-    "headline": "[속보 11/05 02:41] Americans have said 'NO TO WAR,' Iran speaker says as Democrats take Congress",
-    "link": "https://www.cnbc.com/2026/11/04/us-midterm-elections-iran-war-speaker.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "이란",
     "date_kst": "11/05 02:41",
     "headline": "[속보 11/05 02:41] Iran, US still far apart on deal to end war as Qatar pushes mediation",
     "link": "https://www.koreaherald.com/article/10925560",
@@ -1470,5 +1455,21 @@
     "headline": "[속보 12/18 14:56] Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks",
     "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html",
     "source": "OilPrice"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/18 16:00",
+    "headline": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/18 16:00",
+    "headline": "Iran hits at least eight oil tankers in a day, sources say",
+    "link": "https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/",
+    "source": "JapanTimes",
+    "comment": ""
   }
 ]
