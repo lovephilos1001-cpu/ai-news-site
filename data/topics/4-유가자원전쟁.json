@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "유가·자원전쟁",
-    "date_kst": "10/18 21:11",
-    "headline": "[속보 10/18 21:11] Oil facilities hit in deadly overnight attack on St Petersburg",
-    "link": "https://www.bbc.co.uk/news/articles/c3eweygrjzd7o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
-    "date_kst": "10/19 13:11",
-    "headline": "[속보 10/19 13:11] Strong winds fueled grass fire at Canadian military base that killed four",
-    "link": "https://www.koreaherald.com/article/10907166",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
     "date_kst": "10/21 21:41",
     "headline": "[속보 10/21 21:41] Russia to Send First Diesel Tanker to U.S. on Thursday",
     "link": "https://oilprice.com/Latest-Energy-News/World-News/Russia-to-Send-First-Diesel-Tanker-to-US-on-Thursday.html",
@@ -1455,5 +1441,19 @@
     "headline": "[속보 12/18 12:11] Iran hits at least eight oil tankers in a day, sources say",
     "link": "https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/",
     "source": "JapanTimes"
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/18 14:56",
+    "headline": "[속보 12/18 14:56] Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+    "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+    "source": "CNBC"
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/18 14:56",
+    "headline": "[속보 12/18 14:56] Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html",
+    "source": "OilPrice"
   }
 ]

@@ -1,21 +1,6 @@
 [
   {
     "topic_name": "이란",
-    "date_kst": "11/04 16:00",
-    "headline": "Iran says US reply to Hormuz plan ‘unconvincing’; Trump confirms strikes",
-    "link": "https://www.aljazeera.com/news/2026/11/4/iran-says-us-reply-to-hormuz-plan-unconvincing-trump-confirms-strikes?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "이란",
-    "date_kst": "11/04 19:26",
-    "headline": "[속보 11/04 19:26] Iran's chief negotiator says Americans voted 'no to war'",
-    "link": "https://www.bbc.co.uk/news/articles/c6d934npl9y8o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "이란",
     "date_kst": "11/04 22:00",
     "headline": "Iran's chief negotiator says Americans voted 'no to war'",
     "link": "https://www.bbc.co.uk/news/articles/c6d934npl9y8o?at_medium=RSS&at_campaign=rss",
@@ -1471,5 +1456,19 @@
     "headline": "[속보 12/18 12:11] Iran hits at least eight oil tankers in a day, sources say",
     "link": "https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/",
     "source": "JapanTimes"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/18 14:56",
+    "headline": "[속보 12/18 14:56] Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+    "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+    "source": "CNBC"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/18 14:56",
+    "headline": "[속보 12/18 14:56] Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html",
+    "source": "OilPrice"
   }
 ]
