@@ -2,13 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/08 15:11",
-    "headline": "[속보 12/08 15:11] (LEAD) Personal info of some 5.7 mln digital wallet service users breached in cyberattack",
-    "link": "https://en.yna.co.kr/view/AEN20261208005352320",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/08 15:11",
     "headline": "[속보 12/08 15:11] Personal info of some 5.7 mln digital wallet service users breached in cyberattack",
     "link": "https://en.yna.co.kr/view/AEN20261208005351320",
     "source": "YonhapEN"
@@ -1461,5 +1454,12 @@
     "headline": "[속보 12/18 13:11] Cuba strengthens defences as US military pressure mounts",
     "link": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/18 15:41",
+    "headline": "[속보 12/18 15:41] Seoul shares end nearly flat after Micron warning",
+    "link": "https://en.yna.co.kr/view/AEN20261218008300320",
+    "source": "YonhapEN"
   }
 ]
