@@ -2,14 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/08 05:30",
-    "headline": "LG Energy resumes some battery output after cyberattack",
-    "link": "https://www.japantimes.co.jp/business/2026/12/07/companies/lg-energy-resumes-battery-output/",
-    "source": "JapanTimes",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/08 05:30",
     "headline": "Cyberattack disrupts LG Energy Solution&apos;s global production, puts LG Group on alert",
     "link": "https://www.koreaherald.com/article/10961452",
     "source": "KoreaHerald",
@@ -1463,5 +1455,12 @@
     "headline": "[속보 12/18 09:41] U.S. should rule out sanctions exemptions for N.K. economic zones amid forced labor practices: report",
     "link": "https://en.yna.co.kr/view/AEN20261218001200315",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/18 09:56",
+    "headline": "[속보 12/18 09:56] S. Korea to launch consultative group to neutralize hackers, raise penalties for cyberattacks",
+    "link": "https://www.koreaherald.com/article/10973650",
+    "source": "KoreaHerald"
   }
 ]
