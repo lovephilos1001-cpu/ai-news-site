@@ -2,13 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/08 17:41",
-    "headline": "[속보 12/08 17:41] Pakistani air strike in Afghanistan kills 3 security personnel, officials say",
-    "link": "https://www.scmp.com/news/asia/south-asia/article/3377270/pakistani-air-strike-afghanistan-kills-3-security-personnel-officials-say",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/08 17:41",
     "headline": "[속보 12/08 17:41] Hanwha Aerospace partners with French firms on long-range precision strike systems",
     "link": "https://www.koreaherald.com/article/10963017",
     "source": "KoreaHerald"
@@ -1460,5 +1453,12 @@
     "headline": "[속보 12/18 16:26] Jacky Liang killing: US judge releases 15-year-old girl arrested in New York subway attack",
     "link": "https://www.scmp.com/news/world/united-states-canada/article/3378536/jacky-liang-killing-us-judge-releases-15-year-old-girl-arrested-after-subway-beating",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/18 16:56",
+    "headline": "[속보 12/18 16:56] (2nd LD) Seoul shares end nearly flat after Micron warning",
+    "link": "https://en.yna.co.kr/view/AEN20261218008352320",
+    "source": "YonhapEN"
   }
 ]
