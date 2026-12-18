@@ -1,22 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/08 16:00",
-    "headline": "Personal info of some 5.7m digital wallet service users breached in cyberattack",
-    "link": "https://www.koreaherald.com/article/10962763",
-    "source": "KoreaHerald",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/08 16:00",
-    "headline": "(LEAD) Personal info of some 5.7 mln digital wallet service users breached in cyberattack",
-    "link": "https://en.yna.co.kr/view/AEN20261208005352320",
-    "source": "YonhapEN",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/08 17:41",
     "headline": "[속보 12/08 17:41] Afghanistan says at least three soldiers killed in Pakistani strike",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss",
@@ -1462,5 +1446,19 @@
     "link": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
     "source": "AlJazeera",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/18 16:11",
+    "headline": "[속보 12/18 16:11] (LEAD) Seoul shares end nearly flat after Micron warning",
+    "link": "https://en.yna.co.kr/view/AEN20261218008351320",
+    "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/18 16:11",
+    "headline": "[속보 12/18 16:11] (URGENT) Seoul shares end nearly flat after Micron warning",
+    "link": "https://en.yna.co.kr/view/AEN20261218008400320",
+    "source": "YonhapEN"
   }
 ]
