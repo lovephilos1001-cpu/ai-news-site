@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "유가·자원전쟁",
-    "date_kst": "10/22 22:11",
-    "headline": "[속보 10/22 22:11] Oil prices jump to five-month high as attacks threaten global supply",
-    "link": "https://www.theguardian.com/business/2026/oct/22/oil-prices-jump-five-month-high-threats-supply",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
     "date_kst": "10/23 03:11",
     "headline": "[속보 10/23 03:11] Iran says seven ships hit in Hormuz Strait, warns US of wider response",
     "link": "https://www.aljazeera.com/news/2026/10/22/iran-says-seven-ships-hit-in-hormuz-strait-warns-us-of-wider-response?traffic_source=rss",
@@ -1457,5 +1450,12 @@
     "link": "https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/",
     "source": "JapanTimes",
     "comment": ""
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/18 21:41",
+    "headline": "[속보 12/18 21:41] Oil Prices Surge Above $80 as Iran Strikes Eight Tankers",
+    "link": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Surge-Above-80-as-Iran-Strikes-Eight-Tankers.html",
+    "source": "OilPrice"
   }
 ]
