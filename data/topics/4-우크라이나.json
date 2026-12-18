@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/06 06:11",
-    "headline": "[속보 11/06 06:11] Melania Trump hosts Russia-Ukraine meeting after Oleshky ceasefire",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/5/melania-trump-hosts-russia-ukraine-meeting-after-oleshky-ceasefire?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "11/06 06:26",
-    "headline": "[속보 11/06 06:26] Melania Trump calls for lasting peace after brokering local Russia-Ukraine ceasefire",
-    "link": "https://en.yna.co.kr/view/AEN20261106000400315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/08 21:41",
     "headline": "[속보 11/08 21:41] Russian strikes on Ukraine leave hundreds of thousands without electricity",
     "link": "https://www.aljazeera.com/news/2026/11/8/russian-strikes-on-ukraine-leave-hundreds-of-thousands-without-electricity?traffic_source=rss",
@@ -1484,5 +1470,19 @@
     "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
     "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/19 00:11",
+    "headline": "[속보 12/19 00:11] Ukraine strikes Russian bridge to Crimea, Russia says",
+    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/19 00:11",
+    "headline": "[속보 12/19 00:11] Ukraine strikes key bridge that connects Russia with Crimea",
+    "link": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
