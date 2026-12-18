@@ -2,20 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/08 17:41",
-    "headline": "[속보 12/08 17:41] Afghanistan says at least three soldiers killed in Pakistani strike",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/08 17:41",
-    "headline": "[속보 12/08 17:41] Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
-    "link": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/08 17:41",
     "headline": "[속보 12/08 17:41] Pakistani air strike in Afghanistan kills 3 security personnel, officials say",
     "link": "https://www.scmp.com/news/asia/south-asia/article/3377270/pakistani-air-strike-afghanistan-kills-3-security-personnel-officials-say",
     "source": "SCMP"
@@ -1460,5 +1446,19 @@
     "headline": "[속보 12/18 16:11] (URGENT) Seoul shares end nearly flat after Micron warning",
     "link": "https://en.yna.co.kr/view/AEN20261218008400320",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/18 16:26",
+    "headline": "[속보 12/18 16:26] Judge orders release of girl, 15, arrested after fatal New York subway attack",
+    "link": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/18 16:26",
+    "headline": "[속보 12/18 16:26] Jacky Liang killing: US judge releases 15-year-old girl arrested in New York subway attack",
+    "link": "https://www.scmp.com/news/world/united-states-canada/article/3378536/jacky-liang-killing-us-judge-releases-15-year-old-girl-arrested-after-subway-beating",
+    "source": "SCMP"
   }
 ]
