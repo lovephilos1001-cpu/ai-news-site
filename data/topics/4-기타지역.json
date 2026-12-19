@@ -1,22 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/09 05:30",
-    "headline": "Far right takes power in German state for first time since World War Two",
-    "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/09 05:30",
-    "headline": "Indonesia’s military evacuates thousands from Papua after riots",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/09 09:41",
     "headline": "[속보 12/09 09:41] German far right takes state power for first time since World War II",
     "link": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/afd-eastern-state-win/",
@@ -1468,5 +1452,19 @@
     "link": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
     "source": "AlJazeera",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/20 05:26",
+    "headline": "[속보 12/20 05:26] Houthis claim strikes on Saudi power stations, urge port evacuations",
+    "link": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/20 05:26",
+    "headline": "[속보 12/20 05:26] Houthis Claim Attacks on Two Saudi Oil Refineries",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
+    "source": "OilPrice"
   }
 ]
