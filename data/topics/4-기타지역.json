@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/09 09:41",
-    "headline": "[속보 12/09 09:41] German far right takes state power for first time since World War II",
-    "link": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/afd-eastern-state-win/",
-    "source": "JapanTimes"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/09 10:41",
     "headline": "[속보 12/09 10:41] FM nominee Lim backs independent sanctions against N. Korea for denuclearization",
     "link": "https://en.yna.co.kr/view/AEN20261209003000315",
@@ -1466,5 +1459,13 @@
     "headline": "[속보 12/20 05:26] Houthis Claim Attacks on Two Saudi Oil Refineries",
     "link": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
     "source": "OilPrice"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/20 05:30",
+    "headline": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+    "link": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
   }
 ]
