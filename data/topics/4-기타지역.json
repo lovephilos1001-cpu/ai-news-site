@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/09 00:11",
-    "headline": "[속보 12/09 00:11] Indonesia’s military evacuates thousands from Papua after riots",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/09 05:30",
     "headline": "Far right takes power in German state for first time since World War Two",
     "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
@@ -1467,5 +1460,13 @@
     "headline": "[속보 12/19 14:41] Lee asks for U.S. cooperation on nuclear-powered submarines, nuclear energy issues",
     "link": "https://en.yna.co.kr/view/AEN20261219000655315",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/19 16:00",
+    "headline": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
   }
 ]
