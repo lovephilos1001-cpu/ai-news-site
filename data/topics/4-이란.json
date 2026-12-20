@@ -1,21 +1,6 @@
 [
   {
     "topic_name": "이란",
-    "date_kst": "11/05 03:56",
-    "headline": "[속보 11/05 03:56] Trump says Iran war justified despite polls drubbing",
-    "link": "https://www.aljazeera.com/news/2026/11/4/no-regrets-trump-says-iran-war-justified-despite-polls-drubbing?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "이란",
-    "date_kst": "11/05 05:30",
-    "headline": "Americans have said 'NO TO WAR,' Iran speaker says as Democrats take Congress",
-    "link": "https://www.cnbc.com/2026/11/04/us-midterm-elections-iran-war-speaker.html",
-    "source": "CNBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "이란",
     "date_kst": "11/05 05:30",
     "headline": "Iran's chief negotiator says Americans voted 'no to war'",
     "link": "https://www.bbc.co.uk/news/articles/c6d934npl9y8o?at_medium=RSS&at_campaign=rss",
@@ -1473,5 +1458,19 @@
     "link": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Surge-Above-80-as-Iran-Strikes-Eight-Tankers.html",
     "source": "OilPrice",
     "comment": ""
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/20 13:56",
+    "headline": "[속보 12/20 13:56] U.S. Senate will probe how Trump took Washington to war in Iran",
+    "link": "https://www.japantimes.co.jp/news/2026/12/20/world/politics/us-senate-probe-trump-iran-war/",
+    "source": "JapanTimes"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/20 13:56",
+    "headline": "[속보 12/20 13:56] US Senate will probe how Trump took US to war in Iran",
+    "link": "https://www.koreaherald.com/article/10975072",
+    "source": "KoreaHerald"
   }
 ]
