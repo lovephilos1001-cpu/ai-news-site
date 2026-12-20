@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/09 11:26",
-    "headline": "[속보 12/09 11:26] Saudi Kingdom Tower damaged in latest Houthi strike on Riyadh landmarks",
-    "link": "https://www.scmp.com/news/world/middle-east/article/3377363/saudi-kingdom-tower-damaged-latest-houthi-strike-riyadh-landmarks",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/09 11:26",
-    "headline": "[속보 12/09 11:26] With multiple awards in tow, Tigers star Kim Do-yeong eyes batting title",
-    "link": "https://www.koreaherald.com/article/10963737",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/09 11:41",
     "headline": "[속보 12/09 11:41] Riyadh’s iconic Kingdom Tower damaged as Houthi attacks on Saudi capital escalate",
     "link": "https://www.scmp.com/news/world/middle-east/article/3377363/saudi-kingdom-tower-damaged-latest-houthi-strike-riyadh-landmarks",
@@ -1466,6 +1452,20 @@
     "date_kst": "12/20 09:11",
     "headline": "[속보 12/20 09:11] N. Korea's key party meeting enters 2nd day, no mention yet of military, foreign policy",
     "link": "https://en.yna.co.kr/view/AEN20261220000400315",
+    "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/20 11:26",
+    "headline": "[속보 12/20 11:26] S. Korea on track to revive talks with US on nuclear-powered submarines, nuclear power program",
+    "link": "https://www.koreaherald.com/article/10975006",
+    "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/20 11:26",
+    "headline": "[속보 12/20 11:26] (News Focus) S. Korea on track to revive talks with U.S. on nuclear-powered submarines, nuclear power program",
+    "link": "https://en.yna.co.kr/view/AEN20261219004500315",
     "source": "YonhapEN"
   }
 ]
