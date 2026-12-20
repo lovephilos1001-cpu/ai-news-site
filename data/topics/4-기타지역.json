@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/09 10:41",
-    "headline": "[속보 12/09 10:41] FM nominee Lim backs independent sanctions against N. Korea for denuclearization",
-    "link": "https://en.yna.co.kr/view/AEN20261209003000315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/09 11:26",
-    "headline": "[속보 12/09 11:26] Houthi strike on Riyadh’s Kingdom Tower injures 13, damages site",
-    "link": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/09 11:26",
     "headline": "[속보 12/09 11:26] Saudi Kingdom Tower damaged in latest Houthi strike on Riyadh landmarks",
     "link": "https://www.scmp.com/news/world/middle-east/article/3377363/saudi-kingdom-tower-damaged-latest-houthi-strike-riyadh-landmarks",
@@ -1467,5 +1453,19 @@
     "link": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
     "source": "AlJazeera",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/20 09:11",
+    "headline": "[속보 12/20 09:11] N. Korea&apos;s key party meeting enters 2nd day, no mention yet of military, foreign policy",
+    "link": "https://www.koreaherald.com/article/10974931",
+    "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/20 09:11",
+    "headline": "[속보 12/20 09:11] N. Korea's key party meeting enters 2nd day, no mention yet of military, foreign policy",
+    "link": "https://en.yna.co.kr/view/AEN20261220000400315",
+    "source": "YonhapEN"
   }
 ]
