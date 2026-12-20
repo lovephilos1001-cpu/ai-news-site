@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "이스라엘",
-    "date_kst": "10/05 11:26",
-    "headline": "[속보 10/05 11:26] Netanyahu orders security review of international flights to Israel after Flydubai attack",
-    "link": "https://www.scmp.com/news/world/middle-east/article/3369732/netanyahu-orders-security-review-international-flights-israel-after-flydubai-attack?utm_source=rss_feed",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "이스라엘",
     "date_kst": "10/05 12:41",
     "headline": "[속보 10/05 12:41] Netanyahu orders security review of flights to Israel after cockpit attack",
     "link": "https://www.scmp.com/news/world/middle-east/article/3369732/netanyahu-orders-security-review-international-flights-israel-after-flydubai-attack?utm_source=rss_feed",
@@ -1455,5 +1448,12 @@
     "link": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
     "source": "AlJazeera",
     "comment": ""
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/21 05:41",
+    "headline": "[속보 12/21 05:41] Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+    "link": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
