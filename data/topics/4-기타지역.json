@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/09 12:56",
-    "headline": "[속보 12/09 12:56] Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
-    "link": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/09 13:11",
-    "headline": "[속보 12/09 13:11] Saudi Kingdom Tower damaged and 13 injured in latest Houthi attack on a Riyadh landmark",
-    "link": "https://www.japantimes.co.jp/news/2026/12/09/world/politics/houthis-saudi-landmark-warning/",
-    "source": "JapanTimes"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/09 13:41",
     "headline": "[속보 12/09 13:41] Far-right party takes power in German state for the first time since World War II",
     "link": "https://www.koreaherald.com/article/10964000",
@@ -1467,5 +1453,19 @@
     "headline": "[속보 12/20 13:26] Cyberattacks on large Korean firms surge nearly 10-fold in Dec.",
     "link": "https://www.koreaherald.com/article/10975058",
     "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/20 14:41",
+    "headline": "[속보 12/20 14:41] Australia's Home Affairs department hit in latest wave of cyber-attacks",
+    "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/20 14:41",
+    "headline": "[속보 12/20 14:41] Australia’s Department of Home Affairs hit by cyberattack",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
