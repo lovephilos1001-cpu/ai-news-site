@@ -2,14 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/09 16:00",
-    "headline": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
-    "link": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/09 16:00",
     "headline": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
     "link": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
     "source": "AlJazeera",
@@ -1468,5 +1460,12 @@
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
     "source": "AlJazeera",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/20 18:26",
+    "headline": "[속보 12/20 18:26] Cyberattack hits Australia’s Home Affairs Department",
+    "link": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
