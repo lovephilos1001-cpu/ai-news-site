@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/09 11:41",
-    "headline": "[속보 12/09 11:41] Riyadh’s iconic Kingdom Tower damaged as Houthi attacks on Saudi capital escalate",
-    "link": "https://www.scmp.com/news/world/middle-east/article/3377363/saudi-kingdom-tower-damaged-latest-houthi-strike-riyadh-landmarks",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/09 12:26",
     "headline": "[속보 12/09 12:26] AI is ‘slipping beyond our control’, top Microsoft executive warns",
     "link": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss",
@@ -1466,6 +1459,13 @@
     "date_kst": "12/20 11:26",
     "headline": "[속보 12/20 11:26] (News Focus) S. Korea on track to revive talks with U.S. on nuclear-powered submarines, nuclear power program",
     "link": "https://en.yna.co.kr/view/AEN20261219004500315",
+    "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/20 11:41",
+    "headline": "[속보 12/20 11:41] Lee asks for U.S. cooperation on nuclear-powered submarines, nuclear energy issues",
+    "link": "https://en.yna.co.kr/view/AEN20261219000655315",
     "source": "YonhapEN"
   }
 ]
