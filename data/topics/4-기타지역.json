@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/09 12:26",
-    "headline": "[속보 12/09 12:26] AI is ‘slipping beyond our control’, top Microsoft executive warns",
-    "link": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/09 12:56",
     "headline": "[속보 12/09 12:56] Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
     "link": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
@@ -1467,5 +1460,12 @@
     "headline": "[속보 12/20 11:41] Lee asks for U.S. cooperation on nuclear-powered submarines, nuclear energy issues",
     "link": "https://en.yna.co.kr/view/AEN20261219000655315",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/20 13:26",
+    "headline": "[속보 12/20 13:26] Cyberattacks on large Korean firms surge nearly 10-fold in Dec.",
+    "link": "https://www.koreaherald.com/article/10975058",
+    "source": "KoreaHerald"
   }
 ]
