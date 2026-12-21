@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/08 21:41",
-    "headline": "[속보 11/08 21:41] Russian strikes on Ukraine leave hundreds of thousands without electricity",
-    "link": "https://www.aljazeera.com/news/2026/11/8/russian-strikes-on-ukraine-leave-hundreds-of-thousands-without-electricity?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/08 22:00",
     "headline": "Russian strikes on Ukraine leave hundreds of thousands without electricity",
     "link": "https://www.aljazeera.com/news/2026/11/8/russian-strikes-on-ukraine-leave-hundreds-of-thousands-without-electricity?traffic_source=rss",
@@ -1484,5 +1477,12 @@
     "headline": "[속보 12/19 00:11] Ukraine strikes key bridge that connects Russia with Crimea",
     "link": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/21 09:26",
+    "headline": "[속보 12/21 09:26] Ukraine attacks key Crimean bridge for second time in days",
+    "link": "https://www.japantimes.co.jp/news/2026/12/21/world/ukraine-attacks-crimean-bridge/",
+    "source": "JapanTimes"
   }
 ]
