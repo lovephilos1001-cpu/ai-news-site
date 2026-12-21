@@ -1,34 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/10 10:26",
-    "headline": "[속보 12/10 10:26] N. Korea silent on latest missile launches",
-    "link": "https://www.koreaherald.com/article/10965140",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/10 10:26",
-    "headline": "[속보 12/10 10:26] Rail workers put off planned strike after reaching tentative deal with management",
-    "link": "https://www.koreaherald.com/article/10965136",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/10 11:26",
-    "headline": "[속보 12/10 11:26] (LEAD) N. Korea silent on latest missile launches",
-    "link": "https://en.yna.co.kr/view/AEN20261210001551315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/10 11:26",
-    "headline": "[속보 12/10 11:26] (LEAD) S. Korea, Czech Republic pledge to keep Dukovany nuclear project on track",
-    "link": "https://en.yna.co.kr/view/AEN20261210001251320",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/10 11:56",
     "headline": "[속보 12/10 11:56] One killed in drone attack that Colombian president says targeted him",
     "link": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
@@ -1470,5 +1442,37 @@
     "headline": "[속보 12/21 15:56] Malaysia’s Barisan Nasional quits PM Anwar’s government",
     "link": "https://www.scmp.com/week-asia/politics/article/3378790/malaysias-barisan-nasional-quits-pm-anwars-government",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/21 16:00",
+    "headline": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+    "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/21 16:00",
+    "headline": "Malaysia’s Barisan Nasional quits PM Anwar’s government",
+    "link": "https://www.scmp.com/week-asia/politics/article/3378790/malaysias-barisan-nasional-quits-pm-anwars-government",
+    "source": "SCMP",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/21 16:00",
+    "headline": "Next year&apos;s budget for rewards for corruption reports rises 7-fold after removal of reward cap",
+    "link": "https://www.koreaherald.com/article/10976011",
+    "source": "KoreaHerald",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/21 16:00",
+    "headline": "Next year's budget for rewards for corruption reports rises 7-fold after removal of reward cap",
+    "link": "https://en.yna.co.kr/view/AEN20261221003400315",
+    "source": "YonhapEN",
+    "comment": ""
   }
 ]

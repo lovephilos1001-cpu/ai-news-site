@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/10 10:56",
-    "headline": "[속보 11/10 10:56] Top diplomats of S. Korea, France discuss ties, Ukraine war",
-    "link": "https://www.koreaherald.com/article/10931888",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/10 11:41",
     "headline": "[속보 11/10 11:41] Russia, Ukraine envoys to talk ceasefire monitoring, territory",
     "link": "https://www.japantimes.co.jp/news/2026/11/10/world/politics/russia-ukraine-ceasefire-territory/",
@@ -1482,5 +1475,13 @@
     "headline": "[속보 12/21 13:41] Russia kills 4 in Ukraine as Kyiv attacks Crimea&apos;s Kerch Bridge with 200 drones and missiles",
     "link": "https://www.koreaherald.com/article/10975994",
     "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/21 16:00",
+    "headline": "Ukraine attacks key Crimean bridge for second time in days",
+    "link": "https://www.japantimes.co.jp/news/2026/12/21/world/ukraine-attacks-crimean-bridge/",
+    "source": "JapanTimes",
+    "comment": ""
   }
 ]
