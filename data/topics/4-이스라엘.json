@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "이스라엘",
-    "date_kst": "10/05 12:41",
-    "headline": "[속보 10/05 12:41] Netanyahu orders security review of flights to Israel after cockpit attack",
-    "link": "https://www.scmp.com/news/world/middle-east/article/3369732/netanyahu-orders-security-review-international-flights-israel-after-flydubai-attack?utm_source=rss_feed",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "이스라엘",
     "date_kst": "10/07 14:41",
     "headline": "[속보 10/07 14:41] Israelis pause to mark October 7 Hamas-attack anniversary",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/10/7/israelis-pause-to-mark-october-7-hamas-attack-anniversary?traffic_source=rss",
@@ -1455,5 +1448,12 @@
     "headline": "[속보 12/21 05:41] Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
     "link": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/22 08:11",
+    "headline": "[속보 12/22 08:11] Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+    "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
   }
 ]
