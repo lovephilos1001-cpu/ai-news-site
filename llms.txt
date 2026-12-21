@@ -17,6 +17,7 @@ https://marketbriefwire.com/paid/premium.json — $0.01/요청, x402 프로토�
 x402 사양: https://www.x402.org/
 
 ## 최근 브리핑
+- [[12/22 05:30] 美 상원, 대중 AI 반도체 수출통제 강화…韓도 영향권 - 전자신문](https://marketbriefwire.com/20261221-2032.html) — 12/22 05:30
 - [[12/21 22:00] 미 상원, 대중 반도체 수출통제법 통과…K반도체 영향은 - 매일경제 마켓](https://marketbriefwire.com/20261221-1302.html) — 12/21 22:00
 - [[12/21 16:00] [마켓뷰] 美 반도체 수출통제법 통과…코스피 불확실성 지속 - 연합뉴스](https://marketbriefwire.com/20261221-0702.html) — 12/21 16:00
 - [[12/21 05:30] Senate approves AI chip export control bills amid Nvidia scandal, sends to House](https://marketbriefwire.com/20261220-2032.html) — 12/21 05:30
@@ -36,4 +37,3 @@ x402 사양: https://www.x402.org/
 - [[12/16 16:00] EU Chips Act 2.0 Targets Demand and Supply Chain Gaps](https://marketbriefwire.com/20261216-0702.html) — 12/16 16:00
 - [[12/16 05:30] AMD, TSMC 생산능력 확보에 촉각…엔비디아와 AI 반도체 공급망 경쟁 - 제민일보](https://marketbriefwire.com/20261215-2032.html) — 12/16 05:30
 - [[12/15 22:00] ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20](https://marketbriefwire.com/20261215-1302.html) — 12/15 22:00
-- [[12/15 16:00] ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20](https://marketbriefwire.com/20261215-0702.html) — 12/15 16:00
