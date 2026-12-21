@@ -1,14 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/09 22:00",
-    "headline": "Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/10 09:56",
     "headline": "[속보 12/10 09:56] S. Korea, U.S. reaffirm shared goal of denuclearizing N. Korea",
     "link": "https://en.yna.co.kr/view/AEN20261210001900315",
@@ -1471,5 +1463,12 @@
     "link": "https://en.yna.co.kr/view/AEN20261220001500320",
     "source": "YonhapEN",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/21 12:41",
+    "headline": "[속보 12/21 12:41] UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+    "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
   }
 ]
