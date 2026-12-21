@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "유가·자원전쟁",
-    "date_kst": "10/28 14:56",
-    "headline": "[속보 10/28 14:56] Oil Prices Climb as Houthi Attacks Reignite Saudi Supply Fears",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Houthi-Attacks-Reignite-Saudi-Supply-Fears.html",
-    "source": "OilPrice"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
     "date_kst": "10/28 17:56",
     "headline": "[속보 10/28 17:56] Russia’s Crude Exports Set to Fall as Diesel Production Rises",
     "link": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Crude-Exports-Set-to-Fall-as-Diesel-Production-Rises.html",
@@ -1459,5 +1452,12 @@
     "headline": "[속보 12/20 11:41] Lee asks for U.S. cooperation on nuclear-powered submarines, nuclear energy issues",
     "link": "https://en.yna.co.kr/view/AEN20261219000655315",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/21 17:56",
+    "headline": "[속보 12/21 17:56] Two more ships attacked in Hormuz as Iran remains defiant",
+    "link": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
