@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "유가·자원전쟁",
-    "date_kst": "10/28 17:56",
-    "headline": "[속보 10/28 17:56] Russia’s Crude Exports Set to Fall as Diesel Production Rises",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Crude-Exports-Set-to-Fall-as-Diesel-Production-Rises.html",
-    "source": "OilPrice"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
     "date_kst": "10/29 07:41",
     "headline": "[속보 10/29 07:41] How Trump’s Russian Diesel Could End Up in Cuba Instead",
     "link": "https://oilprice.com/Latest-Energy-News/World-News/How-Trumps-Russian-Diesel-Could-End-Up-in-Cuba-Instead.html",
@@ -1459,5 +1452,12 @@
     "headline": "[속보 12/21 17:56] Two more ships attacked in Hormuz as Iran remains defiant",
     "link": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/21 18:48",
+    "headline": "[속보 12/21 18:48] Canada Says New Oil Pipeline Is Critical to National Security",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Canada-Says-New-Oil-Pipeline-Is-Critical-to-National-Security.html",
+    "source": "OilPrice"
   }
 ]
