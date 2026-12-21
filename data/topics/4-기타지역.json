@@ -2,27 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/10 11:56",
-    "headline": "[속보 12/10 11:56] Colombia deploys troops after president says drone targeted his helicopter",
-    "link": "https://www.scmp.com/news/world/americas/article/3377507/colombia-deploys-troops-after-president-says-drone-targeted-his-helicopter",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/10 11:56",
-    "headline": "[속보 12/10 11:56] Lee warns of possibility of &apos;sharp fluctuation&apos; in housing prices",
-    "link": "https://www.koreaherald.com/article/10965440",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/10 11:56",
-    "headline": "[속보 12/10 11:56] Top military officers of S. Korea, US reaffirm &apos;robust&apos; combined defense posture",
-    "link": "https://www.koreaherald.com/article/10965439",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/10 11:56",
     "headline": "[속보 12/10 11:56] Lee warns of possibility of 'sharp fluctuation' in housing prices",
     "link": "https://en.yna.co.kr/view/AEN20261210005800315",
     "source": "YonhapEN"
@@ -1474,5 +1453,29 @@
     "headline": "[속보 12/21 18:48] Canada Says New Oil Pipeline Is Critical to National Security",
     "link": "https://oilprice.com/Latest-Energy-News/World-News/Canada-Says-New-Oil-Pipeline-Is-Critical-to-National-Security.html",
     "source": "OilPrice"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/21 22:00",
+    "headline": "Next year&apos;s budget for rewards for corruption reports rises 7-fold after removal of reward cap",
+    "link": "https://www.koreaherald.com/article/10976011",
+    "source": "KoreaHerald",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/21 22:00",
+    "headline": "Canada Says New Oil Pipeline Is Critical to National Security",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Canada-Says-New-Oil-Pipeline-Is-Critical-to-National-Security.html",
+    "source": "OilPrice",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/21 22:00",
+    "headline": "Next year's budget for rewards for corruption reports rises 7-fold after removal of reward cap",
+    "link": "https://en.yna.co.kr/view/AEN20261221003400315",
+    "source": "YonhapEN",
+    "comment": ""
   }
 ]
