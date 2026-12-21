@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/10 13:41",
-    "headline": "[속보 12/10 13:41] Bangkok donates stone to Seoul's Korean War monument",
-    "link": "https://en.yna.co.kr/view/AEN20261210004600315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/10 14:56",
     "headline": "[속보 12/10 14:56] Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
     "link": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
@@ -1481,5 +1474,12 @@
     "link": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
     "source": "CNBC",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/22 06:26",
+    "headline": "[속보 12/22 06:26] Four people killed in drone attack on Iraq highway",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
