@@ -1,34 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/10 14:56",
-    "headline": "[속보 12/10 14:56] Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
-    "link": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/10 15:11",
-    "headline": "[속보 12/10 15:11] S. Korea, US reaffirm denuclearization of N. Korea, bolster nuclear deterrence",
-    "link": "https://www.koreaherald.com/article/10965724",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/10 15:11",
-    "headline": "[속보 12/10 15:11] (2nd LD) S. Korea, Czech Republic pledge to keep Dukovany nuclear project on track",
-    "link": "https://en.yna.co.kr/view/AEN20261210001252320",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/10 15:41",
-    "headline": "[속보 12/10 15:41] S. Korea, Finland sign deal paving way for Seoul&apos;s use of NATO artillery software",
-    "link": "https://www.koreaherald.com/article/10965786",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/10 15:41",
     "headline": "[속보 12/10 15:41] S. Korea, Finland sign deal paving way for Seoul's use of NATO artillery software",
     "link": "https://en.yna.co.kr/view/AEN20261210007500315",
@@ -1481,5 +1453,33 @@
     "headline": "[속보 12/22 06:26] Four people killed in drone attack on Iraq highway",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/22 09:36",
+    "headline": "[속보 12/22 09:36] N. Korea&apos;s Kim vows no change in military policy, nuclear expansion in key party meeting",
+    "link": "https://www.koreaherald.com/article/10976744",
+    "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/22 09:36",
+    "headline": "[속보 12/22 09:36] (LEAD) N. Korea's Kim vows no change in military policy, nuclear expansion in key party meeting",
+    "link": "https://en.yna.co.kr/view/AEN20261222000651315",
+    "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/22 09:36",
+    "headline": "[속보 12/22 09:36] N. Korea's Kim vows no change in military policy, nuclear expansion in key party meeting",
+    "link": "https://en.yna.co.kr/view/AEN20261222000600315",
+    "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/22 09:36",
+    "headline": "[속보 12/22 09:36] (URGENT) N. Korea's Kim vows to strengthen nuclear posture in key party meeting",
+    "link": "https://en.yna.co.kr/view/AEN20261222000300315",
+    "source": "YonhapEN"
   }
 ]
