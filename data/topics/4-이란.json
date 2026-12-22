@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "이란",
-    "date_kst": "11/08 03:26",
-    "headline": "[속보 11/08 03:26] US offers $20m reward for information about Iran's nuclear programme",
-    "link": "https://www.bbc.co.uk/news/articles/c6d091ev3p0jo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "이란",
-    "date_kst": "11/08 03:26",
-    "headline": "[속보 11/08 03:26] Iran’s nuclear programme: US offers US$20 million reward for information",
-    "link": "https://www.scmp.com/news/world/united-states-canada/article/3373625/irans-nuclear-programme-us-offers-us20-million-reward-information",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "이란",
     "date_kst": "11/08 05:30",
     "headline": "US offers $20m reward for information about Iran's nuclear programme",
     "link": "https://www.bbc.co.uk/news/articles/c6d091ev3p0jo?at_medium=RSS&at_campaign=rss",
@@ -1476,5 +1462,21 @@
     "headline": "[속보 12/22 22:11] Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
     "link": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/23 05:30",
+    "headline": "Iran blames US for deadly drone strike in Iraq",
+    "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/23 05:30",
+    "headline": "Deadly drone strike in Iraq sparks calls for revenge in Iran",
+    "link": "https://www.scmp.com/news/world/middle-east/article/3378980/deadly-drone-strike-iraq-sparks-calls-revenge-iran",
+    "source": "SCMP",
+    "comment": ""
   }
 ]
