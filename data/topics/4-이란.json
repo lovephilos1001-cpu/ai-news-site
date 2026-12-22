@@ -1,21 +1,6 @@
 [
   {
     "topic_name": "이란",
-    "date_kst": "11/07 16:26",
-    "headline": "[속보 11/07 16:26] Trump confirms US strikes in Iran, insists ‘it’s not a war’",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/7/trump-confirms-us-strikes-in-iran-insists-its-not-a?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "이란",
-    "date_kst": "11/07 22:00",
-    "headline": "Trump confirms US strikes in Iran, insists ‘it’s not a war’",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/7/trump-confirms-us-strikes-in-iran-insists-its-not-a?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "이란",
     "date_kst": "11/08 03:26",
     "headline": "[속보 11/08 03:26] US offers $20m reward for information about Iran's nuclear programme",
     "link": "https://www.bbc.co.uk/news/articles/c6d091ev3p0jo?at_medium=RSS&at_campaign=rss",
@@ -1477,5 +1462,19 @@
     "link": "https://www.scmp.com/news/world/middle-east/article/3378980/deadly-drone-strike-iraq-sparks-calls-revenge-iran",
     "source": "SCMP",
     "comment": ""
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/22 22:11",
+    "headline": "[속보 12/22 22:11] Iran blames US for deadly drone strike in Iraq",
+    "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/22 22:11",
+    "headline": "[속보 12/22 22:11] Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+    "link": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
