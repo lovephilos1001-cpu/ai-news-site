@@ -1,35 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/10 16:26",
-    "headline": "[속보 12/10 16:26] (2nd LD) U.S.-N.K. dialogue only way to resolve N.K. nuclear issue: FM nominee Lim",
-    "link": "https://en.yna.co.kr/view/AEN20261210003252315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/10 16:41",
-    "headline": "[속보 12/10 16:41] US-NK dialogue only way to resolve NK nuclear issue: FM nominee Lim",
-    "link": "https://www.koreaherald.com/article/10965561",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/10 20:02",
-    "headline": "[속보 12/10 20:02] Colombian president says his helicopter was targeted in drone attack that killed woman",
-    "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/10 22:00",
-    "headline": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-    "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/10 22:00",
     "headline": "Cyberattacks against Australia’s retailers expand",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/cyberattacks-against-australias-retailers-expand?traffic_source=rss",
@@ -1481,5 +1452,33 @@
     "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
     "source": "CNBC",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/22 16:56",
+    "headline": "[속보 12/22 16:56] Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+    "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+    "source": "CNBC"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/22 16:56",
+    "headline": "[속보 12/22 16:56] US passes bill to ban prediction market bets on death and war",
+    "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/22 16:56",
+    "headline": "[속보 12/22 16:56] SpaceX successfully catches booster after Starship rocket launch",
+    "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/22 16:56",
+    "headline": "[속보 12/22 16:56] Iraq condemns drone strike amid suspicion of assassination",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
