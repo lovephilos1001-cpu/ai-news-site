@@ -1,14 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/10 22:00",
-    "headline": "Cyberattacks against Australia’s retailers expand",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/cyberattacks-against-australias-retailers-expand?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/10 22:11",
     "headline": "[속보 12/10 22:11] N. Korea says nuclear status &apos;will remain unchanged forever&apos;",
     "link": "https://www.koreaherald.com/article/10966148",
@@ -1480,5 +1472,12 @@
     "headline": "[속보 12/22 16:56] Iraq condemns drone strike amid suspicion of assassination",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/22 21:56",
+    "headline": "[속보 12/22 21:56] New JCS chief pledges political neutrality, efforts to build strong military",
+    "link": "https://www.koreaherald.com/article/10977719",
+    "source": "KoreaHerald"
   }
 ]
