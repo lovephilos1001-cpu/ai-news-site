@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "이란",
-    "date_kst": "11/06 00:41",
-    "headline": "[속보 11/06 00:41] Iran Reports More Tanker Fires in Strait of Hormuz",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-More-Tanker-Fires-in-Strait-of-Hormuz.html",
-    "source": "OilPrice"
-  },
-  {
-    "topic_name": "이란",
     "date_kst": "11/06 04:11",
     "headline": "[속보 11/06 04:11] Iran says tankers struck in Hormuz amid fears of new US attack",
     "link": "https://www.aljazeera.com/news/2026/11/5/iran-says-tankers-struck-in-hormuz-amid-fears-of-new-us-attack?traffic_source=rss",
@@ -1475,5 +1468,13 @@
     "headline": "[속보 12/22 12:26] Sirens sound as Kuwait comes under Iranian attack",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/22 16:00",
+    "headline": "Sirens sound as Kuwait comes under Iranian attack",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
   }
 ]

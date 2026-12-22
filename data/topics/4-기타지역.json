@@ -1,29 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/10 16:00",
-    "headline": "Colombia’s president says drone attack targeting his helicopter killed one",
-    "link": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/10 16:00",
-    "headline": "Colombia deploys troops after president says drone targeted his helicopter",
-    "link": "https://www.scmp.com/news/world/americas/article/3377507/colombia-deploys-troops-after-president-says-drone-targeted-his-helicopter",
-    "source": "SCMP",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/10 16:11",
-    "headline": "[속보 12/10 16:11] Cyberattacks against Australia’s retailers expand",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/cyberattacks-against-australias-retailers-expand?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/10 16:26",
     "headline": "[속보 12/10 16:26] (2nd LD) U.S.-N.K. dialogue only way to resolve N.K. nuclear issue: FM nominee Lim",
     "link": "https://en.yna.co.kr/view/AEN20261210003252315",
@@ -1480,5 +1457,29 @@
     "headline": "[속보 12/22 13:41] (2nd LD) N.K. leader highlights unspecified 'decisive' measures to expand nuclear capability at key party meeting",
     "link": "https://en.yna.co.kr/view/AEN20261222003700315",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/22 16:00",
+    "headline": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+    "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+    "source": "CNBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/22 16:00",
+    "headline": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+    "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+    "source": "CNBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/22 16:00",
+    "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+    "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+    "source": "CNBC",
+    "comment": ""
   }
 ]
