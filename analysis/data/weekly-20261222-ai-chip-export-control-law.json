@@ -1,0 +1,66 @@
+{
+  "title": "대중 AI칩 수출통제법 가결, 서명만 남았다: 규제가 바꿀 지형",
+  "framework": "원인-파급 체인 (법안 경과 → 규제 대상 → 산업 파급 → 확인할 것)",
+  "data_asof": "2026-12-22 수집 데이터",
+  "intro": "이번 주 가장 무게가 큰 흐름은 미국 의회가 중국을 겨냥한 첨단 AI칩 수출통제 법안을 통과시킨 일입니다. 상원에 이어 하원도 가결해 이제 트럼프 대통령의 서명만 남았습니다. 이 글은 법안이 무엇을 죄는지, 그것이 한국 AI반도체 생태계에 어떤 신호를 보내는지 정리합니다.",
+  "sections": [
+    {
+      "heading": "1. 무슨 일이 있었나: 상원·하원 모두 통과",
+      "body": "<p>미국 상원은 대중국 AI반도체 수출통제를 강화하는 법안을 <b>만장일치</b>로 가결했습니다(인공지능신문 보도). 이어 하원도 AI 수출통제 관련 법안을 가결해 법안이 트럼프 대통령에게 넘어갔고, 연합뉴스와 마켓인은 \"서명만 남았다\"고 전했습니다(CNBC 보도도 같은 내용).</p><p>여기서 <b>수출통제</b>는 특정 나라로 반도체나 장비, 기술이 넘어가는 것을 법으로 막거나 제한하는 제도를 뜻합니다. 국가 안보를 이유로 쓰이며, 이번에는 칩 자체뿐 아니라 칩을 만드는 장비까지 범위에 들어간 것이 특징으로 보도되었습니다.</p>"
+    },
+    {
+      "heading": "2. 법이 죄는 곳: 칩의 '위치'와 '장비'",
+      "body": "<p>보도에 따르면 이번 법안은 세 방향으로 규제를 넓힙니다.</p><ul><li><b>반도체 위치 확인</b>: 칩이 어디에 있는지 추적하려는 장치입니다. 칩이 엉뚱한 나라로 흘러가는 것을 막으려는 목적으로 읽힙니다.</li><li><b>제조장비 규제</b>: 칩을 만드는 기계까지 규제 대상에 넣었다는 점이 핵심입니다. 칩 판매만 막으면 우회 생산이 가능하기 때문입니다.</li><li><b>대중국 첨단칩 판매 제한 강화</b>: 상원 보도 제목 기준으로 규제 대상이 확대되었습니다.</li></ul><p>다만 세부 조항(어떤 칩과 장비가 대상인지, 시행 날짜가 언제인지)은 수집한 자료에서 확인되지 않습니다. 이 부분은 지금 단정하기 어렵습니다.</p>"
+    },
+    {
+      "heading": "3. 왜 지금 중요한가: 법은 '통과'보다 '서명과 시행'이 다음 신호",
+      "body": "<p>의회 가결 자체는 시작점입니다. 법으로 효력을 얻으려면 서명이 필요하고, 그 뒤 실제 시행 규칙이 나와야 기업이 움직입니다. 그래서 지금은 <b>\"어떤 규칙이 나올지\"를 기다리는 구간</b>이라고 볼 수 있습니다.</p><p>같은 날 시장에서는 코스피가 -1.72%, 나스닥은 +0.52%, S&amp;P500은 +0.63%로 움직였습니다. 다만 이 등락이 법안 때문인지는 수집 자료만으로 알 수 없습니다. 원/달러 환율은 1,333.72원, 미국 10년물 국채금리는 5.01%로 기록되었지만, 이 역시 법안과 직접 연결하는 근거는 없습니다.</p>"
+    },
+    {
+      "heading": "4. 한국 쪽 파급: 국산 AI반도체가 '현장'으로 나가는 흐름",
+      "body": "<p>같은 시기 한국에서는 국산 AI반도체를 실제 현장에 붙이는 소식이 이어졌습니다.</p><ul><li>삼성전자가 국산 AI반도체 기업 딥엑스와 협업한 '성공사례'를 소개했습니다(연합뉴스).</li><li>국산 AI반도체를 탑재한 로봇이 달걀 수거와 화재 진압 등 현장 실증에 나섰다는 보도가 있었습니다(뉴스1, 전자신문).</li><li>지디넷코리아는 국산 AI반도체와 로봇을 결합한 <b>피지컬 AI</b>(로봇처럼 실제 물리 세계에서 움직이는 AI) 실증 성과를 공개했다고 전했습니다.</li></ul><p>해석해 보면, 최첨단 칩을 해외에서 조달하기 어려워질수록 국내에서는 <b>성능 경쟁보다 현장 적용과 실증 실적</b>이 중요해질 수 있습니다. 다만 이것은 기사들을 엮은 해석이며, 수출통제가 국산 칩 수요를 얼마나 바꿀지는 자료로 확인되지 않습니다.</p>"
+    },
+    {
+      "heading": "5. 아직 모르는 것과 지켜볼 것",
+      "body": "<ul><li>트럼프 대통령의 서명 시점과 최종 법 문구</li><li>시행 날짜와 세부 규칙(칩·장비의 구체적 범위)</li><li>한국 기업 장비·칩 공급망에 대한 직접 영향의 크기</li><li>로봇·현장용 국산 칩 실증이 실제 매출이나 계약으로 이어지는지 여부</li></ul><p>위 항목들은 이번 수집 자료에 없습니다. 확인되기 전까지는 '가능성'으로만 읽는 것이 안전합니다. 이 글은 투자 판단을 제시하지 않으며, 구조를 이해하기 위한 정보 정리입니다.</p>"
+    }
+  ],
+  "sources": [
+    {
+      "name": "CNBC_Tech — House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+    },
+    {
+      "name": "연합뉴스 — 美의회, 대중 첨단 AI칩 수출통제법 가결…트럼프 서명만 남아 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwSmMzejFEMDB3WFctd19LV0J4a2gtYnBMeklPb1hiTlhkSVRoVHZXNG1OdmNBYlJ5eFdOZG0wcHF1eHR6QzNRcGY2Sy1Ma0N2SXhMRm5zTDQ3aGPSAWBBVV95cUxPMTRVNWQ5dTFHTk80a3JQaTJBNmc1S3dTQ0FmYTh4UW1xYkVzNWtvWHNqV2p4SGRySTB2TUNzTnpTcG1GN3VaZm1HVzNYdEpLRlZMQkV4M1ktWWJjazJnbkY?oc=5"
+    },
+    {
+      "name": "마켓인 — 美상원 이어 하원도, 대중 AI 반도체 수출통제 강화…트럼프 서명만 남아 - 마켓인",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhY1RRMWhfTGc5b1hnaFhkY2laXzVYZElndkcwel9rM3FxU0RNVEVLRFJabllrc1FRWlF2eG9NOGpYNVNYTVZwSTRNazlDb05ndXllWlFsblhMWkVDSURGbVRsUDZ4QU1OYndwZzZWTENyUWM?oc=5"
+    },
+    {
+      "name": "인공지능신문 — 美 상원, 대중국 AI 반도체 수출통제 강화법 만장일치 가결…반도체 위치 확인부터 제조장비까지 규제 확대 - 인공지능신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BQkg3X1d6Wk1rVVpLM20wNHR3bTJiY3VrSkFNa1Y5VUJPUUtGTklDZl9Pa01HUzhDa0t0bXJmdGU4UWFBS0xtQUpfTHZtcWdnY3ljY292QjE2M2FGZy1zMURqWmtjLVU?oc=5"
+    },
+    {
+      "name": "연합뉴스 — 국산 AI반도체 딥엑스와 협업 내세운 삼성전자…'성공사례' 소개 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxV2R2aWVBckptWjhvS2JxcHZKcDc5aUJJZGtCRXR4QTJVTlFSc1FOREFqV1NzZ2Q5T2xFMzFnZFdtZjNXUEVSRXd3YzlMSmN5SWZzbmlyOHVBTE3SAWBBVV95cUxNQU0zNDdReW5tbDJUYlJyV0M1YUZydi11WFdrNHBQR1BwbDJ5Q2plMEJKSksya0ZlWmFzbFkzU1psSjlpZC1OSDY4S1ZJNmlrUHJfQU14aFEzMThpdWxrWGQ?oc=5"
+    },
+    {
+      "name": "전자신문 — 국산 AI반도체 탑재한 로봇, 화재현장·양계농가 누빈다 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0xb3E5VV9vdVdoTlEya24xQTBzWmZ1bzlSelhhXzZSekg2ai1fZjREbFJxZmY4bE4wRkNqdXQ2TnV5LXdzcjB6Qi1Ec2ZNUQ?oc=5"
+    },
+    {
+      "name": "뉴스1 — 달걀 수거부터 화재 진압 로봇까지…AI반도체 실증 성과 - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95eTFJWGhSd1RfYnh4RnBKQ29OYldaSkhJNDRJUGQ4MVhWZnhabzV5aHcyUmdNT1N3YzRqa19BajNoM0V4UUNOM1oyRmw1c3g0eExna1pqRjdBdw?oc=5"
+    },
+    {
+      "name": "지디넷코리아 — 국산 AI반도체·로봇 결합한 피지컬 AI 실증 성과 공개 - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGUWY1R0tvcUNfUHZ6cFFNWVBSX1FOb3JjS28tb0FBcl9nSDYzd1pYYm1EdWRSdHN0NkxneE9vN2FyTVNUbER1NTdnVGh5YS11Mkk5bzdR?oc=5"
+    },
+    {
+      "name": "금리·지표: yfinance 실시간 조회",
+      "url": ""
+    }
+  ]
+}
