@@ -1,28 +1,6 @@
 [
   {
     "topic_name": "이란",
-    "date_kst": "11/07 15:41",
-    "headline": "[속보 11/07 15:41] How the Iran war helped Democrats win the midterms",
-    "link": "https://www.aljazeera.com/opinions/2026/11/7/how-the-iran-war-helped-democrats-win-the-midterms?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "이란",
-    "date_kst": "11/07 16:00",
-    "headline": "How the Iran war helped Democrats win the midterms",
-    "link": "https://www.aljazeera.com/opinions/2026/11/7/how-the-iran-war-helped-democrats-win-the-midterms?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "이란",
-    "date_kst": "11/07 16:26",
-    "headline": "[속보 11/07 16:26] Qatari PM says US willing to seek solution to war with Iran",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/7/qatari-pm-says-us-willing-to-seek-solution-to-war-with-iran?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "이란",
     "date_kst": "11/07 16:26",
     "headline": "[속보 11/07 16:26] Trump confirms US strikes in Iran, insists ‘it’s not a war’",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/7/trump-confirms-us-strikes-in-iran-insists-its-not-a?traffic_source=rss",
@@ -1475,5 +1453,29 @@
     "headline": "[속보 12/22 21:56] Bodies of Iranians killed in drone strike arrive in Iran",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/22 22:00",
+    "headline": "Bodies of Iranians killed in drone strike arrive in Iran",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/22 22:00",
+    "headline": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+    "link": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/22 22:00",
+    "headline": "Deadly drone strike in Iraq sparks calls for revenge in Iran",
+    "link": "https://www.scmp.com/news/world/middle-east/article/3378980/deadly-drone-strike-iraq-sparks-calls-revenge-iran",
+    "source": "SCMP",
+    "comment": ""
   }
 ]

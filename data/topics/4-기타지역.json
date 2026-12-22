@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/10 22:11",
-    "headline": "[속보 12/10 22:11] N. Korea says nuclear status &apos;will remain unchanged forever&apos;",
-    "link": "https://www.koreaherald.com/article/10966148",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/10 22:11",
-    "headline": "[속보 12/10 22:11] N. Korea says nuclear status 'will remain unchanged forever'",
-    "link": "https://en.yna.co.kr/view/AEN20261210012100315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/11 02:05",
     "headline": "[속보 12/11 02:05] Nobel Peace Prize winner Pillay urges Europe support for ICC facing US sanctions",
     "link": "https://www.scmp.com/news/world/europe/article/3377630/nobel-peace-prize-winner-pillay-urges-europe-support-icc-facing-us-sanctions",
@@ -1479,5 +1465,21 @@
     "headline": "[속보 12/22 21:56] New JCS chief pledges political neutrality, efforts to build strong military",
     "link": "https://www.koreaherald.com/article/10977719",
     "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/22 22:00",
+    "headline": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+    "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+    "source": "CNBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/22 22:00",
+    "headline": "US passes bill to ban prediction market bets on death and war",
+    "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
   }
 ]
