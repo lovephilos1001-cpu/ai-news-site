@@ -1,22 +1,6 @@
 [
   {
     "topic_name": "이란",
-    "date_kst": "11/08 05:30",
-    "headline": "US offers $20m reward for information about Iran's nuclear programme",
-    "link": "https://www.bbc.co.uk/news/articles/c6d091ev3p0jo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "이란",
-    "date_kst": "11/09 05:30",
-    "headline": "Risk of Iran war escalation remains high despite Democratic sweep in U.S. midterm elections",
-    "link": "https://www.cnbc.com/2026/11/07/iran-war-midterm-election-oil-price-trump.html",
-    "source": "CNBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "이란",
     "date_kst": "11/10 01:56",
     "headline": "[속보 11/10 01:56] France accuses Iran of cyberattack on European fridges",
     "link": "https://www.aljazeera.com/news/2026/11/9/france-accuses-iran-of-cyberattack-on-european-fridges?traffic_source=rss",
@@ -1478,5 +1462,19 @@
     "link": "https://www.scmp.com/news/world/middle-east/article/3378980/deadly-drone-strike-iraq-sparks-calls-revenge-iran",
     "source": "SCMP",
     "comment": ""
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/23 06:26",
+    "headline": "[속보 12/23 06:26] Senate Democrat calls Hegseth to testify before Congress on Iran war",
+    "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+    "source": "CNBC"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/23 06:26",
+    "headline": "[속보 12/23 06:26] Hegseth summoned to answer for Iran war when Democrats take Senate control",
+    "link": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
