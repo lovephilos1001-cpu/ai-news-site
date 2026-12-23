@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/16 17:11",
-    "headline": "[속보 11/16 17:11] 'You're going to win the war': Harry praises war veterans on surprise Ukraine visit",
-    "link": "https://www.bbc.co.uk/news/articles/c60evn992jq8o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/16 22:00",
     "headline": "Ukraine strikes bridge linking Russia to Crimea in 1,336-drone barrage",
     "link": "https://www.scmp.com/week-asia/politics/article/3374595/ukraine-strikes-bridge-linking-russia-crimea-1336-drone-barrage",
@@ -1479,6 +1472,13 @@
     "topic_name": "우크라이나",
     "date_kst": "12/24 06:11",
     "headline": "[속보 12/24 06:11] Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
+    "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/24 07:11",
+    "headline": "[속보 12/24 07:11] Russian strikes kill at least 20 in Kyiv hours before Christmas ceasefire",
     "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
     "source": "AlJazeera"
   }
