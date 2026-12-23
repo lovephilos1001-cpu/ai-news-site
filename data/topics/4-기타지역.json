@@ -2,13 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/11 09:56",
-    "headline": "[속보 12/11 09:56] (LEAD) S. Korea, U.S. agree to resume nuclear-powered submarine talks; no tangible progress on U.S.-N. Korea dialogue: Seoul official",
-    "link": "https://en.yna.co.kr/view/AEN20261211000352315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/11 09:56",
     "headline": "[속보 12/11 09:56] S. Korea, U.S. agree to swiftly resume talks on nuclear-powered submarines, nuclear fuel enrichment: Seoul official",
     "link": "https://en.yna.co.kr/view/AEN20261211000351315",
     "source": "YonhapEN"
@@ -1482,5 +1475,12 @@
     "headline": "[속보 12/23 10:11] SpaceX completes historic double-catch of orbital rocket",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/23 11:41",
+    "headline": "[속보 12/23 11:41] SpaceX catches Starship after booster in milestone for rocket reusability",
+    "link": "https://www.scmp.com/news/world/united-states-canada/article/3379044/spacex-scores-historic-starship-double-catch-drive-full-rocket-reusability",
+    "source": "SCMP"
   }
 ]
