@@ -2,13 +2,6 @@
   {
     "topic_name": "유가·자원전쟁",
     "date_kst": "10/30 16:41",
-    "headline": "[속보 10/30 16:41] Houthi forces claim six attacks on Saudi airports, oil facilities",
-    "link": "https://www.aljazeera.com/news/2026/10/30/houthi-forces-claim-six-attacks-on-saudi-airports-oil-facilities?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
-    "date_kst": "10/30 16:41",
     "headline": "[속보 10/30 16:41] Houthis Claim Fresh Strikes on Saudi Oil Refineries and Aramco Facilities",
     "link": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Fresh-Strikes-on-Saudi-Oil-Refineries-and-Aramco-Facilities.html",
     "source": "OilPrice"
@@ -1462,5 +1455,12 @@
     "link": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
     "source": "CNBC",
     "comment": ""
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/23 14:41",
+    "headline": "[속보 12/23 14:41] Oil Prices Fall as Trump Signals No Immediate Strikes on Iran",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html",
+    "source": "OilPrice"
   }
 ]

@@ -1,21 +1,6 @@
 [
   {
     "topic_name": "이란",
-    "date_kst": "11/10 02:41",
-    "headline": "[속보 11/10 02:41] France accuses Iran of cyberattack on supermarket fridges",
-    "link": "https://www.aljazeera.com/news/2026/11/9/france-accuses-iran-of-cyberattack-on-european-fridges?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "이란",
-    "date_kst": "11/10 05:30",
-    "headline": "France accuses Iran of cyberattack on supermarket fridges",
-    "link": "https://www.aljazeera.com/news/2026/11/9/france-accuses-iran-of-cyberattack-on-european-fridges?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "이란",
     "date_kst": "11/10 05:30",
     "headline": "Iran was behind cyber-attack on French supermarket freezers, Paris says",
     "link": "https://www.theguardian.com/world/2026/nov/09/france-blames-irans-revolutionary-guards-for-cyber-attacks-on-supermarket-fridges",
@@ -1476,5 +1461,19 @@
     "headline": "[속보 12/23 12:56] Iran war live: Trump says US has ‘no immediate plan’ on Iran",
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/23 14:41",
+    "headline": "[속보 12/23 14:41] No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/23 14:41",
+    "headline": "[속보 12/23 14:41] Oil Prices Fall as Trump Signals No Immediate Strikes on Iran",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html",
+    "source": "OilPrice"
   }
 ]
