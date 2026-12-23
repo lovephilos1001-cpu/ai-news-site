@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "이란",
-    "date_kst": "11/10 01:56",
-    "headline": "[속보 11/10 01:56] France accuses Iran of cyberattack on European fridges",
-    "link": "https://www.aljazeera.com/news/2026/11/9/france-accuses-iran-of-cyberattack-on-european-fridges?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "이란",
     "date_kst": "11/10 02:41",
     "headline": "[속보 11/10 02:41] France blames Iran’s Revolutionary Guards for cyber-attacks on supermarket fridges",
     "link": "https://www.theguardian.com/world/2026/nov/09/france-blames-irans-revolutionary-guards-for-cyber-attacks-on-supermarket-fridges",
@@ -1476,5 +1469,12 @@
     "headline": "[속보 12/23 06:26] Hegseth summoned to answer for Iran war when Democrats take Senate control",
     "link": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/23 11:56",
+    "headline": "[속보 12/23 11:56] Trump says 'no immediate plan' for new military action against Iran",
+    "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+    "source": "CNBC"
   }
 ]
