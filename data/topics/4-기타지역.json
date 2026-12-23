@@ -2,20 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/11 09:56",
-    "headline": "[속보 12/11 09:56] N. Korea denounces S. Korea-U.S. NCG meeting, calls &apos;denuclearization&apos; its enemy",
-    "link": "https://www.koreaherald.com/article/10966428",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/11 09:56",
-    "headline": "[속보 12/11 09:56] N. Korea denounces S. Korea-U.S. NCG meeting, calls 'denuclearization' its enemy",
-    "link": "https://en.yna.co.kr/view/AEN20261211000600315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/11 09:56",
     "headline": "[속보 12/11 09:56] (URGENT) N. Korea's foreign ministry denounces S. Korea-U.S. NCG meeting, calls 'denuclearization' its enemy: state media",
     "link": "https://en.yna.co.kr/view/AEN20261211000500315",
     "source": "YonhapEN"
@@ -1482,5 +1468,19 @@
     "headline": "[속보 12/23 08:26] US Congress passes bill to ban prediction market bets on war and death",
     "link": "https://www.scmp.com/news/us/politics/article/3379047/us-congress-passes-bill-ban-prediction-market-bets-war-and-death",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/23 09:26",
+    "headline": "[속보 12/23 09:26] N. Korea calls Japan&apos;s security revisions &apos;reinvasion&apos; bid, threatens to target all of Japan",
+    "link": "https://www.koreaherald.com/article/10977994",
+    "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/23 09:26",
+    "headline": "[속보 12/23 09:26] N. Korea calls Japan's security revisions 'reinvasion' bid, threatens to target all of Japan",
+    "link": "https://en.yna.co.kr/view/AEN20261223000900315",
+    "source": "YonhapEN"
   }
 ]

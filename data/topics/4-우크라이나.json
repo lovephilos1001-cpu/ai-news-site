@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/10 14:41",
-    "headline": "[속보 11/10 14:41] (LEAD) Top diplomats of S. Korea, France discuss ties, Ukraine war",
-    "link": "https://en.yna.co.kr/view/AEN20261110003151315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "11/10 17:56",
-    "headline": "[속보 11/10 17:56] US officials seek ‘final end’ to Russia-Ukraine war as Abu Dhabi talks begin",
-    "link": "https://www.theguardian.com/world/2026/nov/10/us-officials-russia-ukraine-war-abu-dhabi-talks",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/10 22:35",
     "headline": "[속보 11/10 22:35] U.S.-mediated talks on ending Russia-Ukraine war begin in Abu Dhabi",
     "link": "https://www.npr.org/2026/11/10/g-s1-152773/russia-ukraine-war-talks",
@@ -1483,5 +1469,19 @@
     "headline": "[속보 12/23 07:56] What we know about Ukraine's new ballistic missile",
     "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
     "source": "BBC"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/23 09:26",
+    "headline": "[속보 12/23 09:26] Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+    "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/23 09:26",
+    "headline": "[속보 12/23 09:26] Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+    "link": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
