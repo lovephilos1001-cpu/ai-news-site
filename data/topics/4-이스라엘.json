@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "이스라엘",
-    "date_kst": "10/08 01:26",
-    "headline": "[속보 10/08 01:26] Israelis demand accountability over 7 October failures three years after attacks",
-    "link": "https://www.bbc.co.uk/news/articles/c5zjx7xx3487o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "이스라엘",
     "date_kst": "10/08 05:30",
     "headline": "Israelis demand accountability over 7 October failures three years after attacks",
     "link": "https://www.bbc.co.uk/news/articles/c5zjx7xx3487o?at_medium=RSS&at_campaign=rss",
@@ -1455,5 +1448,13 @@
     "headline": "[속보 12/23 15:26] Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
     "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
     "source": "NPR"
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/23 16:00",
+    "headline": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+    "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+    "source": "NPR",
+    "comment": ""
   }
 ]
