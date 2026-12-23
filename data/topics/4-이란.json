@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "이란",
-    "date_kst": "11/10 09:26",
-    "headline": "[속보 11/10 09:26] Iran war live: Trump says war ‘effectively over’, Iran demands ‘surrender’",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/11/9/iran-war-live-trump-says-war-effectively-over-iran-demands-surrender?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "이란",
-    "date_kst": "11/10 09:56",
-    "headline": "[속보 11/10 09:56] Iran war live: Trump says escalation ‘unlikely’, Iran demands ‘surrender’",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/11/9/iran-war-live-trump-says-war-effectively-over-iran-demands-surrender?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "이란",
     "date_kst": "11/10 09:56",
     "headline": "[속보 11/10 09:56] After meeting Qatar PM, Trump calls Iran war ‘effectively over’ militarily",
     "link": "https://www.aljazeera.com/news/2026/11/9/trump-calls-iran-war-effectively-over-after-talks-with-qatar-pm?traffic_source=rss",
@@ -1477,5 +1463,21 @@
     "headline": "[속보 12/23 17:11] Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/23 22:00",
+    "headline": "Trump says 'no immediate plan' for new military action against Iran",
+    "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+    "source": "CNBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/23 22:00",
+    "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
   }
 ]

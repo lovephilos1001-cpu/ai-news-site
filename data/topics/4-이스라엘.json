@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "이스라엘",
-    "date_kst": "10/10 05:30",
-    "headline": "Flydubai co-pilot plotted ‘suicide’ attack on Israel, UAE says",
-    "link": "https://www.aljazeera.com/news/2026/10/9/flydubai-co-pilot-plotted-suicide-attack-on-israel-uae-says?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "이스라엘",
     "date_kst": "10/10 05:41",
     "headline": "[속보 10/10 05:41] Flydubai co-pilot plotted ‘suicide’ attack on Israel, UAE says",
     "link": "https://www.aljazeera.com/news/2026/10/9/flydubai-co-pilot-plotted-suicide-attack-on-israel-uae-says?traffic_source=rss",
@@ -1456,5 +1449,13 @@
     "headline": "[속보 12/23 20:56] Israeli attacks kill at least five people in Gaza",
     "link": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/23 22:00",
+    "headline": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+    "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+    "source": "NPR",
+    "comment": ""
   }
 ]
