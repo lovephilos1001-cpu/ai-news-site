@@ -1,14 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/10 22:35",
-    "headline": "U.S.-mediated talks on ending Russia-Ukraine war begin in Abu Dhabi",
-    "link": "https://www.npr.org/2026/11/10/g-s1-152773/russia-ukraine-war-talks",
-    "source": "NPR",
-    "comment": ""
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/11 13:11",
     "headline": "[속보 11/11 13:11] Kushner and Witkoff renew peace talks to end war between Russia and Ukraine",
     "link": "https://www.npr.org/2026/11/10/nx-s1-6034616/kushner-and-witkoff-renew-peace-talks-to-end-war-between-russia-and-ukraine",
@@ -1482,5 +1474,12 @@
     "headline": "[속보 12/23 14:41] Russian attacks kill seven in Ukraine hours before Christmas truce",
     "link": "https://www.koreaherald.com/article/10978470",
     "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/23 16:26",
+    "headline": "[속보 12/23 16:26] Russian air strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
   }
 ]
