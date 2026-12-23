@@ -1,21 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/13 05:30",
-    "headline": "Ukraine warns of fresh Starshield disruptions as U.S. envoys arrive in Moscow for talks with Putin",
-    "link": "https://www.cnbc.com/2026/11/12/starlink-starshield-ukraine-restrictions-spacex.html",
-    "source": "CNBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "11/16 11:26",
-    "headline": "[속보 11/16 11:26] Prince Harry praises war veterans on surprise visit to Ukraine",
-    "link": "https://www.bbc.co.uk/news/articles/c60evn992jq8o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/16 12:11",
     "headline": "[속보 11/16 12:11] Britain’s Prince Harry meets war-wounded on surprise Ukraine trip",
     "link": "https://www.scmp.com/news/world/europe/article/3374521/prince-harry-salutes-wounded-ukrainian-veterans-role-models-surprise-ukraine-visit",
@@ -1481,5 +1466,21 @@
     "headline": "[속보 12/24 01:41] Russian attacks kill at least 19 in Ukraine, hours before Christmas ceasefire",
     "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379174/russian-attacks-kill-least-19-ukraine-hours-christmas-ceasefire",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/24 05:30",
+    "headline": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/24 05:30",
+    "headline": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
   }
 ]
