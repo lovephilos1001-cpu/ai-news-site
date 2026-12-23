@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/12 19:26",
-    "headline": "[속보 11/12 19:26] Ukraine warns of fresh Starshield disruptions as U.S. envoys arrive in Moscow for talks with Putin",
-    "link": "https://www.cnbc.com/2026/11/12/starlink-starshield-ukraine-restrictions-spacex.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/12 22:56",
     "headline": "[속보 11/12 22:56] US envoys meet Putin as Zelenskyy says Starlink disrupted for Ukraine’s military again - Europe live",
     "link": "https://www.theguardian.com/world/live/2026/nov/12/us-envoys-in-moscow-meeting-putin-abu-dhabi-trilateral-ukraine-ceasefire-talks-latest-news-updates",
@@ -1480,6 +1473,13 @@
     "date_kst": "12/23 22:41",
     "headline": "[속보 12/23 22:41] Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
     "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/23 23:41",
+    "headline": "[속보 12/23 23:41] Deadly Russian strike on Kyiv damages residential buildings and a school",
+    "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
     "source": "BBC"
   }
 ]
