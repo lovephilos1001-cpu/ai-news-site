@@ -1,21 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/16 12:11",
-    "headline": "[속보 11/16 12:11] Britain’s Prince Harry meets war-wounded on surprise Ukraine trip",
-    "link": "https://www.scmp.com/news/world/europe/article/3374521/prince-harry-salutes-wounded-ukrainian-veterans-role-models-surprise-ukraine-visit",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "11/16 16:00",
-    "headline": "Prince Harry praises war veterans on surprise visit to Ukraine",
-    "link": "https://www.bbc.co.uk/news/articles/c60evn992jq8o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/16 17:11",
     "headline": "[속보 11/16 17:11] 'You're going to win the war': Harry praises war veterans on surprise Ukraine visit",
     "link": "https://www.bbc.co.uk/news/articles/c60evn992jq8o?at_medium=RSS&at_campaign=rss",
@@ -1482,5 +1467,19 @@
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
     "source": "AlJazeera",
     "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/24 06:11",
+    "headline": "[속보 12/24 06:11] Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/24 06:11",
+    "headline": "[속보 12/24 06:11] Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
+    "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
