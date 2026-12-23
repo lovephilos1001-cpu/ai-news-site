@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/12 00:56",
-    "headline": "[속보 11/12 00:56] Russia-Ukraine talks turn to post-war security but end without breakthrough",
-    "link": "https://www.bbc.co.uk/news/articles/ck792we7zrz4o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/12 16:00",
     "headline": "Russia-Ukraine talks turn to post-war security but end without breakthrough",
     "link": "https://www.bbc.co.uk/news/articles/ck792we7zrz4o?at_medium=RSS&at_campaign=rss",
@@ -1481,5 +1474,12 @@
     "headline": "[속보 12/23 16:41] Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
     "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
     "source": "BBC"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/23 18:41",
+    "headline": "[속보 12/23 18:41] Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
