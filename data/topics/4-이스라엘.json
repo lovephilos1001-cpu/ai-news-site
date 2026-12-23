@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "이스라엘",
-    "date_kst": "10/08 05:30",
-    "headline": "Israelis demand accountability over 7 October failures three years after attacks",
-    "link": "https://www.bbc.co.uk/news/articles/c5zjx7xx3487o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "이스라엘",
     "date_kst": "10/08 09:41",
     "headline": "[속보 10/08 09:41] Israelis mourn 7 October attack victims three years after deadly Hamas raid",
     "link": "https://www.bbc.co.uk/news/articles/cwkgj0g30m5jo?at_medium=RSS&at_campaign=rss",
@@ -1456,5 +1449,12 @@
     "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
     "source": "NPR",
     "comment": ""
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/23 19:26",
+    "headline": "[속보 12/23 19:26] Are the US and Israel shifting strategy in the war on Iran?",
+    "link": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
