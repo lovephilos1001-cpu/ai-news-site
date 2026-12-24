@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/13 01:41",
-    "headline": "[속보 12/13 01:41] Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
-    "link": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/13 05:30",
     "headline": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
     "link": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
@@ -1476,5 +1469,12 @@
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
     "source": "AlJazeera",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/25 00:41",
+    "headline": "[속보 12/25 00:41] At least 19 people killed in suicide bombing at Pakistan funeral",
+    "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
   }
 ]
