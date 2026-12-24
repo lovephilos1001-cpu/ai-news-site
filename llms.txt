@@ -17,6 +17,7 @@ https://marketbriefwire.com/paid/premium.json — $0.01/요청, x402 프로토�
 x402 사양: https://www.x402.org/
 
 ## 최근 브리핑
+- [[12/24 22:00] ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia](https://marketbriefwire.com/20261224-1301.html) — 12/24 22:00
 - [[12/24 16:00] ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia](https://marketbriefwire.com/20261224-0701.html) — 12/24 16:00
 - [[12/24 05:30] Trump leaves open whether he’ll sign AI chip export control bill](https://marketbriefwire.com/20261223-2031.html) — 12/24 05:30
 - [[12/23 22:00] 트럼프, 對中 AI 반도체 수출통제 법안 서명 유보…"두고 보자" - 조세일보](https://marketbriefwire.com/20261223-1302.html) — 12/23 22:00
@@ -36,4 +37,3 @@ x402 사양: https://www.x402.org/
 - [[12/19 05:30] 삼성전기, 엔비디아 AI 반도체 공급망 공략…4조 2,700억원 투자해 루빈 기판 생산 - 제민일보](https://marketbriefwire.com/20261218-2032.html) — 12/19 05:30
 - [[12/18 22:00] Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy](https://marketbriefwire.com/20261218-1302.html) — 12/18 22:00
 - [[12/18 16:00] 삼성 180조·TSMC 31조·스페이스X 23조…텍사스에 AI 반도체 공급망 집결 - 임팩트온](https://marketbriefwire.com/20261218-0702.html) — 12/18 16:00
-- [[12/18 05:30] High-NA EUV: Up In Stitches](https://marketbriefwire.com/20261217-2031.html) — 12/18 05:30

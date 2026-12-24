@@ -1,22 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/12 22:00",
-    "headline": "World’s oldest person Ethel Caterham dies at 117, last surviving subject of Edward VII",
-    "link": "https://www.scmp.com/news/world/europe/article/3377810/worlds-oldest-person-ethel-caterham-dies-117-last-surviving-subject-edward-vii",
-    "source": "SCMP",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/12 22:00",
-    "headline": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-    "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-    "source": "CNBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/13 01:41",
     "headline": "[속보 12/13 01:41] Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
     "link": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
@@ -1476,5 +1460,21 @@
     "headline": "[속보 12/24 21:41] At least 27 killed in suicide bombing in northwest Pakistan",
     "link": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
     "source": "France24"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/24 22:00",
+    "headline": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+    "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+    "source": "NPR",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/24 22:00",
+    "headline": "Suicide attack kills several at funeral in Pakistan",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
   }
 ]
