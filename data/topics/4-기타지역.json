@@ -1,14 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/12 16:00",
-    "headline": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-    "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/12 22:00",
     "headline": "World’s oldest person Ethel Caterham dies at 117, last surviving subject of Edward VII",
     "link": "https://www.scmp.com/news/world/europe/article/3377810/worlds-oldest-person-ethel-caterham-dies-117-last-surviving-subject-edward-vii",
@@ -1475,6 +1467,13 @@
     "topic_name": "기타 지역",
     "date_kst": "12/24 21:11",
     "headline": "[속보 12/24 21:11] Suicide bomber kills at least 27 in northwest Pakistan",
+    "link": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
+    "source": "France24"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/24 21:41",
+    "headline": "[속보 12/24 21:41] At least 27 killed in suicide bombing in northwest Pakistan",
     "link": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
     "source": "France24"
   }
