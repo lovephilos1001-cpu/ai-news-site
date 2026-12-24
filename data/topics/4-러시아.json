@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "러시아",
-    "date_kst": "10/12 22:00",
-    "headline": "Zelenskyy accuses Russia of violating Trump’s energy ceasefire as drone attacks continue",
-    "link": "https://www.cnbc.com/2026/10/12/russia-ukraine-energy-ceasefire-trump.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "러시아",
     "date_kst": "10/13 05:30",
     "headline": "Six Ukrainian energy sites hit by Russia since Trump announced ceasefire, Zelensky says",
     "link": "https://www.bbc.co.uk/news/articles/cvlyd4pdlwkxo?at_medium=RSS&at_campaign=rss",
@@ -1455,5 +1448,12 @@
     "headline": "[속보 12/24 06:11] Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
     "link": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
     "source": "CNBC"
+  },
+  {
+    "topic_name": "러시아",
+    "date_kst": "12/24 09:11",
+    "headline": "[속보 12/24 09:11] Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
