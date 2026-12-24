@@ -2,14 +2,6 @@
   {
     "topic_name": "우크라이나",
     "date_kst": "11/17 22:37",
-    "headline": "Ukraine hails attack on vital Kerch bridge linking Russia and Crimea – Europe live",
-    "link": "https://www.theguardian.com/world/live/2026/nov/17/europe-ukraine-russia-crimea-kerch-bridge-attack-latest-news-updates",
-    "source": "Guardian",
-    "comment": ""
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "11/17 22:37",
     "headline": "Putin's Crimea bridge partly collapses as Zelensky hails 'unprecedented' attack by Ukraine",
     "link": "https://www.bbc.co.uk/news/articles/cw772jk4rvmxo?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
@@ -1480,5 +1472,12 @@
     "headline": "[속보 12/24 18:56] Ukraine marks Christmas with temporary ceasefire with Russia",
     "link": "https://www.npr.org/2026/12/24/nx-s1-6089962/ukraine-marks-christmas-with-temporary-ceasefire-with-russia",
     "source": "NPR"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/24 21:11",
+    "headline": "[속보 12/24 21:11] Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+    "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
   }
 ]
