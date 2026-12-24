@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/12 11:11",
-    "headline": "[속보 12/12 11:11] World’s oldest person Ethel Caterham dies at 117, last surviving subject of Edward VII",
-    "link": "https://www.scmp.com/news/world/europe/article/3377810/worlds-oldest-person-ethel-caterham-dies-117-last-surviving-subject-edward-vii",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/12 14:26",
-    "headline": "[속보 12/12 14:26] Milwaukee mosque attack: What we know about the victims, suspected gunman",
-    "link": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/12 15:41",
     "headline": "[속보 12/12 15:41] Milwaukee mosque attack: What we know about the victims, suspect",
     "link": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
@@ -1477,5 +1463,19 @@
     "headline": "[속보 12/24 19:56] Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
     "link": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/24 20:26",
+    "headline": "[속보 12/24 20:26] Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+    "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+    "source": "NPR"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/24 20:26",
+    "headline": "[속보 12/24 20:26] Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
+    "link": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
