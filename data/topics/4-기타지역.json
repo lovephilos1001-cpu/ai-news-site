@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/11 11:26",
-    "headline": "[속보 12/11 11:26] US, South Korea agree to resume nuclear submarine and fuel talks",
-    "link": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/11 11:26",
-    "headline": "[속보 12/11 11:26] (LEAD) N. Korea denounces S. Korea-U.S. NCG meeting, calls 'denuclearization' its enemy",
-    "link": "https://en.yna.co.kr/view/AEN20261211000651315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/11 11:56",
     "headline": "[속보 12/11 11:56] Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
     "link": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss",
@@ -1481,6 +1467,20 @@
     "date_kst": "12/23 14:11",
     "headline": "[속보 12/23 14:11] Defense minister says wartime contingency plan 'certainly' needs updating following OPCON transfer",
     "link": "https://en.yna.co.kr/view/AEN20261223004500315",
+    "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/24 09:26",
+    "headline": "[속보 12/24 09:26] N. Korea again accuses Japan of &apos;aggressive&apos; military buildup, warns of &apos;countermeasures&apos;",
+    "link": "https://www.koreaherald.com/article/10979295",
+    "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/24 09:26",
+    "headline": "[속보 12/24 09:26] N. Korea again accuses Japan of 'aggressive' military buildup, warns of 'countermeasures'",
+    "link": "https://en.yna.co.kr/view/AEN20261224000900315",
     "source": "YonhapEN"
   }
 ]
