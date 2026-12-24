@@ -1,14 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/11 16:00",
-    "headline": "Salman Rushdie attacker gets 10 more years in US prison on terror charges",
-    "link": "https://www.scmp.com/news/world/united-states-canada/article/3377651/salman-rushdies-attacker-sentenced-10-years-federal-prison-over-authors-stabbing",
-    "source": "SCMP",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/11 19:26",
     "headline": "[속보 12/11 19:26] IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
     "link": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
@@ -1481,5 +1473,12 @@
     "headline": "[속보 12/24 16:41] Malaysia’s king orders resigned Umno ministers to stay in Anwar’s government",
     "link": "https://www.scmp.com/week-asia/politics/article/3379196/malaysias-king-orders-resigned-umno-ministers-stay-anwars-government",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/24 17:11",
+    "headline": "[속보 12/24 17:11] Bomb kills at least 12 people at funeral ceremony in northwestern Pakistan",
+    "link": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
