@@ -1,14 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/11 22:00",
-    "headline": "N. Korea denounces S. Korea-U.S. NCG meeting, calls &apos;denuclearization&apos; its enemy",
-    "link": "https://www.koreaherald.com/article/10966428",
-    "source": "KoreaHerald",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/12 09:41",
     "headline": "[속보 12/12 09:41] One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
     "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
@@ -1476,6 +1468,13 @@
     "topic_name": "기타 지역",
     "date_kst": "12/24 18:26",
     "headline": "[속보 12/24 18:26] Bomb kills at least 14 people at funeral ceremony in northwestern Pakistan",
+    "link": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/24 18:41",
+    "headline": "[속보 12/24 18:41] Bomb kills at least 18 people at funeral ceremony in northwestern Pakistan",
     "link": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
     "source": "AlJazeera"
   }
