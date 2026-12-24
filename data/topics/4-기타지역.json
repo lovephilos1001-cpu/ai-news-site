@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/11 19:26",
-    "headline": "[속보 12/11 19:26] IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
-    "link": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/11 22:00",
     "headline": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
     "link": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
@@ -1478,6 +1471,13 @@
     "topic_name": "기타 지역",
     "date_kst": "12/24 17:11",
     "headline": "[속보 12/24 17:11] Bomb kills at least 12 people at funeral ceremony in northwestern Pakistan",
+    "link": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/24 18:11",
+    "headline": "[속보 12/24 18:11] Bomb kills at least 13 people at funeral ceremony in northwestern Pakistan",
     "link": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
     "source": "AlJazeera"
   }
