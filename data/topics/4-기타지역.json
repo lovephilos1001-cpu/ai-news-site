@@ -2,14 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/11 16:00",
-    "headline": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
-    "link": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/11 16:00",
     "headline": "US, South Korea agree to resume nuclear submarine and fuel talks",
     "link": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
     "source": "AlJazeera",
@@ -1482,5 +1474,13 @@
     "headline": "[속보 12/24 11:26] (LEAD) N. Korea again accuses Japan of 'aggressive' military buildup, warns of 'countermeasures'",
     "link": "https://en.yna.co.kr/view/AEN20261224000951315",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/24 16:00",
+    "headline": "Finland shoots down suspect drone or missile in its airspace",
+    "link": "https://www.japantimes.co.jp/news/2026/12/24/world/finland-drone-missile-airspace/",
+    "source": "JapanTimes",
+    "comment": ""
   }
 ]

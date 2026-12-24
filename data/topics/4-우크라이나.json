@@ -2,20 +2,6 @@
   {
     "topic_name": "우크라이나",
     "date_kst": "11/17 22:37",
-    "headline": "[속보 11/17 22:37] Ukraine hails attack on vital Kerch bridge linking Russia and Crimea – Europe live",
-    "link": "https://www.theguardian.com/world/live/2026/nov/17/europe-ukraine-russia-crimea-kerch-bridge-attack-latest-news-updates",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "11/17 22:37",
-    "headline": "[속보 11/17 22:37] Putin's Crimea bridge partly collapses as Zelensky hails 'unprecedented' attack by Ukraine",
-    "link": "https://www.bbc.co.uk/news/articles/cw772jk4rvmxo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "11/17 22:37",
     "headline": "[속보 11/17 22:37] Ukraine damages Russia’s Crimean bridge in major strike",
     "link": "https://www.scmp.com/news/world/russia-central-asia/article/3374785/ukraine-damages-russias-crimean-bridge-major-strike",
     "source": "SCMP"
@@ -1478,5 +1464,21 @@
     "headline": "[속보 12/24 15:11] Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
     "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/24 16:00",
+    "headline": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+    "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/24 16:00",
+    "headline": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+    "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
   }
 ]

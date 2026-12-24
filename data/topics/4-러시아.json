@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "러시아",
-    "date_kst": "10/13 05:30",
-    "headline": "Six Ukrainian energy sites hit by Russia since Trump announced ceasefire, Zelensky says",
-    "link": "https://www.bbc.co.uk/news/articles/cvlyd4pdlwkxo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "러시아",
     "date_kst": "10/13 17:56",
     "headline": "[속보 10/13 17:56] Trump's diesel deal with Putin angers Europe",
     "link": "https://www.npr.org/2026/10/13/nx-s1-5998764/trumps-diesel-deal-with-putin-angers-europe",
@@ -1455,5 +1448,13 @@
     "headline": "[속보 12/24 09:11] Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "러시아",
+    "date_kst": "12/24 16:00",
+    "headline": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
   }
 ]
