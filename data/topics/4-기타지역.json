@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/11 14:11",
-    "headline": "[속보 12/11 14:11] Salman Rushdie attacker gets 10 more years in US prison on terror charges",
-    "link": "https://www.scmp.com/news/world/united-states-canada/article/3377651/salman-rushdies-attacker-sentenced-10-years-federal-prison-over-authors-stabbing",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/11 16:00",
     "headline": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
     "link": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss",
@@ -1482,5 +1475,12 @@
     "headline": "[속보 12/24 10:11] Finland shoots down suspect drone or missile in its airspace",
     "link": "https://www.japantimes.co.jp/news/2026/12/24/world/finland-drone-missile-airspace/",
     "source": "JapanTimes"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/24 11:26",
+    "headline": "[속보 12/24 11:26] (LEAD) N. Korea again accuses Japan of 'aggressive' military buildup, warns of 'countermeasures'",
+    "link": "https://en.yna.co.kr/view/AEN20261224000951315",
+    "source": "YonhapEN"
   }
 ]
