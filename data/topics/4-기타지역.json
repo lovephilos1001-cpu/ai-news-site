@@ -2,13 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/12 09:41",
-    "headline": "[속보 12/12 09:41] One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-    "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/12 09:41",
     "headline": "[속보 12/12 09:41] Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
     "source": "AlJazeera"
@@ -1477,5 +1470,12 @@
     "headline": "[속보 12/24 18:41] Bomb kills at least 18 people at funeral ceremony in northwestern Pakistan",
     "link": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/24 18:56",
+    "headline": "[속보 12/24 18:56] Suicide bomber kills 14, wounds 32 at funeral in northwestern Pakistan",
+    "link": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
+    "source": "SCMP"
   }
 ]
