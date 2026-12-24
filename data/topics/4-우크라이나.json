@@ -1,14 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/17 05:30",
-    "headline": "Albanese treads tightrope in upcoming Trump meeting, wanting Indo-Pacific engagement and end to Iran and Ukraine wars",
-    "link": "https://www.theguardian.com/australia-news/2026/nov/16/albanese-treads-tightrope-in-upcoming-trump-meeting-wanting-indo-pacific-engagement-and-end-to-iran-and-ukraine-wars",
-    "source": "Guardian",
-    "comment": ""
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/17 16:41",
     "headline": "[속보 11/17 16:41] Ukraine and Russia trade strikes on key bridges",
     "link": "https://www.bbc.co.uk/news/articles/cw772jk4rvmxo?at_medium=RSS&at_campaign=rss",
@@ -1479,5 +1471,12 @@
     "headline": "[속보 12/24 07:41] Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
     "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/24 11:41",
+    "headline": "[속보 12/24 11:41] Russian barrage kills at least 20 in Ukraine before Christmas ceasefire",
+    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379174/russian-attacks-kill-least-19-ukraine-hours-christmas-ceasefire",
+    "source": "SCMP"
   }
 ]
