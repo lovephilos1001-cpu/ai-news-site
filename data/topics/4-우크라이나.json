@@ -1,14 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/18 05:30",
-    "headline": "Ukraine damages Russia’s Crimean bridge in major strike",
-    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3374785/ukraine-damages-russias-crimean-bridge-major-strike",
-    "source": "SCMP",
-    "comment": ""
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/19 21:53",
     "headline": "[속보 11/19 21:53] Trump, Xi and Putin hold first-ever three-way talks, discussing nuclear arms, Ukraine war",
     "link": "https://www.koreaherald.com/article/10943230",
@@ -1480,5 +1472,12 @@
     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
     "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/25 06:56",
+    "headline": "[속보 12/25 06:56] Russia and Ukraine accuse each other of violating Christmas ceasefire",
+    "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+    "source": "NPR"
   }
 ]
