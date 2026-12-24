@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "이스라엘",
-    "date_kst": "10/16 23:26",
-    "headline": "[속보 10/16 23:26] Israeli settlers attack olive farmers and Washington Post journalist in West Bank",
-    "link": "https://www.theguardian.com/world/2026/oct/16/israeli-settlers-attack-olive-farmers-west-bank-washington-post-journalist-heidi-levine",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "이스라엘",
     "date_kst": "10/16 23:56",
     "headline": "[속보 10/16 23:56] Palestinians and US journalist injured by Israeli settlers in West Bank harvest attack",
     "link": "https://www.bbc.co.uk/news/articles/c65ynk7212vqo?at_medium=RSS&at_campaign=rss",
@@ -1458,5 +1451,12 @@
     "headline": "[속보 12/24 09:26] Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
     "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
     "source": "NPR"
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/25 02:26",
+    "headline": "[속보 12/25 02:26] Israeli strikes kill three in Gaza as children’s hospital generator fails",
+    "link": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
