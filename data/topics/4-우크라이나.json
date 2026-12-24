@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/17 22:56",
-    "headline": "[속보 11/17 22:56] ‘Unprecedented’ Ukraine attack on Crimean bridge",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/17/unprecedented-ukraine-attack-on-crimean-bridge?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/18 05:30",
     "headline": "Ukraine damages Russia’s Crimean bridge in major strike",
     "link": "https://www.scmp.com/news/world/russia-central-asia/article/3374785/ukraine-damages-russias-crimean-bridge-major-strike",
@@ -1477,6 +1470,14 @@
     "date_kst": "12/24 22:00",
     "headline": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
     "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/25 05:30",
+    "headline": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+    "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
     "comment": ""
   }

@@ -1,38 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/13 05:30",
-    "headline": "World’s oldest person Ethel Caterham dies at 117, last surviving subject of Edward VII",
-    "link": "https://www.scmp.com/news/world/europe/article/3377810/worlds-oldest-person-ethel-caterham-dies-117-last-surviving-subject-edward-vii",
-    "source": "SCMP",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/13 05:30",
-    "headline": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-    "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-    "source": "CNBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/13 16:00",
-    "headline": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-    "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-    "source": "CNBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/13 22:00",
-    "headline": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-    "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-    "source": "CNBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/13 22:00",
     "headline": "Massive explosion rips through Serbian sky early Saturday morning",
     "link": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
@@ -1475,5 +1443,37 @@
     "headline": "[속보 12/25 02:26] Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates",
     "link": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
     "source": "France24"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/25 05:30",
+    "headline": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+    "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+    "source": "NPR",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/25 05:30",
+    "headline": "At least 19 people killed in suicide bombing at Pakistan funeral",
+    "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/25 05:30",
+    "headline": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
+    "link": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
+    "source": "SCMP",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/25 05:30",
+    "headline": "At least 27 killed in suicide bombing in northwest Pakistan",
+    "link": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
+    "source": "France24",
+    "comment": ""
   }
 ]
