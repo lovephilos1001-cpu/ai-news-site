@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/12 09:41",
-    "headline": "[속보 12/12 09:41] Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/12 11:11",
     "headline": "[속보 12/12 11:11] World’s oldest person Ethel Caterham dies at 117, last surviving subject of Edward VII",
     "link": "https://www.scmp.com/news/world/europe/article/3377810/worlds-oldest-person-ethel-caterham-dies-117-last-surviving-subject-edward-vii",
@@ -1475,6 +1468,13 @@
     "topic_name": "기타 지역",
     "date_kst": "12/24 18:56",
     "headline": "[속보 12/24 18:56] Suicide bomber kills 14, wounds 32 at funeral in northwestern Pakistan",
+    "link": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
+    "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/24 19:56",
+    "headline": "[속보 12/24 19:56] Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
     "link": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
     "source": "SCMP"
   }
