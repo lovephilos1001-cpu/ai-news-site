@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/14 21:26",
-    "headline": "[속보 12/14 21:26] Australia remembers Bondi attack, promises to curb antisemitism",
-    "link": "https://www.scmp.com/news/asia/australasia/article/3378033/australia-remembers-bondi-attack-promises-curb-antisemitism",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/14 21:56",
     "headline": "[속보 12/14 21:56] Six killed in military helicopter crash in Indonesia",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/six-killed-in-military-helicopter-crash-in-indonesia?traffic_source=rss",
@@ -1477,5 +1470,12 @@
     "headline": "[속보 12/26 05:41] Ukrainians fear renewed attacks as Christmas ceasefire ends",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/26 08:26",
+    "headline": "[속보 12/26 08:26] Hong Kong shivers on Christmas Day as cold weather warning issued",
+    "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3379346/hong-kong-shivers-christmas-day-cold-weather-warning-issued",
+    "source": "SCMP"
   }
 ]
