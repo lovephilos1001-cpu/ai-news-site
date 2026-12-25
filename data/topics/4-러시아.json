@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "러시아",
-    "date_kst": "10/13 19:11",
-    "headline": "[속보 10/13 19:11] Ship sinks in new drone attack off Bulgaria, PM summons Russian ambassador",
-    "link": "https://www.bbc.co.uk/news/articles/cmn06w5x9g25o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "러시아",
-    "date_kst": "10/13 20:11",
-    "headline": "[속보 10/13 20:11] Bulgaria summons Russian ambassador after ship sinks in Black Sea drone attack",
-    "link": "https://www.bbc.co.uk/news/articles/cmn06w5x9g25o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "러시아",
     "date_kst": "10/13 20:11",
     "headline": "[속보 10/13 20:11] India to gain? Trump’s Russian diesel deal offers New Delhi leverage",
     "link": "https://www.scmp.com/week-asia/economics/article/3370749/india-gain-trumps-russian-diesel-deal-offers-delhi-leverage?utm_source=rss_feed",
@@ -1456,5 +1442,21 @@
     "headline": "[속보 12/26 00:41] Finland says downed unmanned object likely Russian missile, unlikely deliberate",
     "link": "https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "러시아",
+    "date_kst": "12/26 05:30",
+    "headline": "Finland says it likely shot down an armed Russian cruise missile",
+    "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
+  },
+  {
+    "topic_name": "러시아",
+    "date_kst": "12/26 05:30",
+    "headline": "Finland says downed unmanned object likely Russian missile, unlikely deliberate",
+    "link": "https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate",
+    "source": "SCMP",
+    "comment": ""
   }
 ]

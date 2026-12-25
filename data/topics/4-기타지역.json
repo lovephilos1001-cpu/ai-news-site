@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/14 18:45",
-    "headline": "[속보 12/14 18:45] Aston Martin Formula One team cuts ties with attack drone maker Ondas",
-    "link": "https://www.japantimes.co.jp/sports/2026/12/14/more-sports/aston-martin-drone-mak/",
-    "source": "JapanTimes"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/14 19:11",
-    "headline": "[속보 12/14 19:11] Scores killed as earthquake strikes mountainous Chinese region",
-    "link": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/14 19:11",
     "headline": "[속보 12/14 19:11] (LEAD) Unification minister nominee calls for restoring 2018 inter-Korean military pact",
     "link": "https://en.yna.co.kr/view/AEN20261214003751315",
@@ -1473,6 +1459,22 @@
     "date_kst": "12/25 22:00",
     "headline": "Two tankers collide off South Korea&apos;s southwestern coast, causing oil spill",
     "link": "https://www.koreaherald.com/article/10980296",
+    "source": "KoreaHerald",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/26 05:30",
+    "headline": "Ukrainian suspect extradited to South Korea over ransomware attacks on universities, companies",
+    "link": "https://www.koreaherald.com/article/10980382",
+    "source": "KoreaHerald",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/26 05:30",
+    "headline": "Korea Customs Service says cyberattack may have exposed 860,000 users&apos; data",
+    "link": "https://www.koreaherald.com/article/10980360",
     "source": "KoreaHerald",
     "comment": ""
   }
