@@ -2,14 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/13 22:00",
-    "headline": "Massive explosion rips through Serbian sky early Saturday morning",
-    "link": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
-    "source": "NPR",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/13 22:00",
     "headline": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
     "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
@@ -1475,5 +1467,12 @@
     "link": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
     "source": "France24",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/25 09:11",
+    "headline": "[속보 12/25 09:11] Japan’s Nuclear Comeback Is Running Out of Time",
+    "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html",
+    "source": "OilPrice"
   }
 ]
