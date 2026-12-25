@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "러시아",
-    "date_kst": "10/13 17:56",
-    "headline": "[속보 10/13 17:56] Trump's diesel deal with Putin angers Europe",
-    "link": "https://www.npr.org/2026/10/13/nx-s1-5998764/trumps-diesel-deal-with-putin-angers-europe",
-    "source": "NPR"
-  },
-  {
-    "topic_name": "러시아",
-    "date_kst": "10/13 17:56",
-    "headline": "[속보 10/13 17:56] Trump’s diesel deal with Putin causes GOP heartburn before vote",
-    "link": "https://www.japantimes.co.jp/news/2026/10/13/world/politics/trump-putin-deal-midterms/",
-    "source": "JapanTimes"
-  },
-  {
-    "topic_name": "러시아",
     "date_kst": "10/13 19:11",
     "headline": "[속보 10/13 19:11] Ship sinks in new drone attack off Bulgaria, PM summons Russian ambassador",
     "link": "https://www.bbc.co.uk/news/articles/cmn06w5x9g25o?at_medium=RSS&at_campaign=rss",
@@ -1456,5 +1442,19 @@
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
     "source": "AlJazeera",
     "comment": ""
+  },
+  {
+    "topic_name": "러시아",
+    "date_kst": "12/26 00:41",
+    "headline": "[속보 12/26 00:41] Finland says it likely shot down an armed Russian cruise missile",
+    "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "러시아",
+    "date_kst": "12/26 00:41",
+    "headline": "[속보 12/26 00:41] Finland says downed unmanned object likely Russian missile, unlikely deliberate",
+    "link": "https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate",
+    "source": "SCMP"
   }
 ]
