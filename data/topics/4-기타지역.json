@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/14 19:11",
-    "headline": "[속보 12/14 19:11] (LEAD) Unification minister nominee calls for restoring 2018 inter-Korean military pact",
-    "link": "https://en.yna.co.kr/view/AEN20261214003751315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/14 21:26",
     "headline": "[속보 12/14 21:26] Australia remembers Bondi attack, promises to curb antisemitism",
     "link": "https://www.scmp.com/news/asia/australasia/article/3378033/australia-remembers-bondi-attack-promises-curb-antisemitism",
@@ -1477,5 +1470,12 @@
     "link": "https://www.koreaherald.com/article/10980360",
     "source": "KoreaHerald",
     "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/26 05:41",
+    "headline": "[속보 12/26 05:41] Ukrainians fear renewed attacks as Christmas ceasefire ends",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
