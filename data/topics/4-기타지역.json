@@ -2,13 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/14 14:56",
-    "headline": "[속보 12/14 14:56] Houthi attacks threaten MBS’ grand ambitions for Saudi Arabia",
-    "link": "https://www.japantimes.co.jp/news/2026/12/14/world/politics/houthi-attacks-mbs-saudi-arabia/",
-    "source": "JapanTimes"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/14 14:56",
     "headline": "[속보 12/14 14:56] Oil Prices Rebound After Reports of Houthi Attacks on Saudi Arabia",
     "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rebound-After-Reports-of-Houthi-Attacks-on-Saudi-Arabia.html",
     "source": "OilPrice"
@@ -1474,5 +1467,12 @@
     "headline": "[속보 12/25 16:41] Ukrainian suspect extradited to S. Korea over ransomware attacks on universities, companies",
     "link": "https://en.yna.co.kr/view/AEN20261225002200315",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/25 17:26",
+    "headline": "[속보 12/25 17:26] Japan boosts five-year spending on US troops to record $10.25bn",
+    "link": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
