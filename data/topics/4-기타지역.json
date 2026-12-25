@@ -1,21 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/14 05:26",
-    "headline": "[속보 12/14 05:26] Serbia explosion death toll rises to 14 as thousands still displaced",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/14 05:30",
-    "headline": "Serbia explosion death toll rises to 14 as thousands still displaced",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/14 05:30",
     "headline": "India and Canada strike landmark trade deal after years of tensions",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss",
@@ -1473,5 +1458,19 @@
     "headline": "[속보 12/25 11:11] 2027: The year of unfinished wars?",
     "link": "https://www.japantimes.co.jp/news/2026/12/24/world/2027-year-unfinished-wars/",
     "source": "JapanTimes"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/25 11:56",
+    "headline": "[속보 12/25 11:56] Two tankers collide off South Korea&apos;s southwestern coast, causing oil spill",
+    "link": "https://www.koreaherald.com/article/10980296",
+    "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/25 11:56",
+    "headline": "[속보 12/25 11:56] 2 tankers collide off S. Korea's southwestern coast, causing oil spill",
+    "link": "https://en.yna.co.kr/view/AEN20261225001200315",
+    "source": "YonhapEN"
   }
 ]
