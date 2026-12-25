@@ -1,27 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/14 10:56",
-    "headline": "[속보 12/14 10:56] &apos;Possible Love&apos; wins more awards from U.S. critics",
-    "link": "https://www.koreaherald.com/article/10968480",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/14 10:56",
-    "headline": "[속보 12/14 10:56] 'Possible Love' wins more awards from U.S. critics",
-    "link": "https://en.yna.co.kr/view/AEN20261214002900315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/14 11:11",
-    "headline": "[속보 12/14 11:11] S. Korean firms secure 58 pct of CES 2027 Innovation Awards",
-    "link": "https://en.yna.co.kr/view/AEN20261214004100320",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/14 13:26",
     "headline": "[속보 12/14 13:26] Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
     "link": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
@@ -1471,5 +1450,29 @@
     "headline": "[속보 12/25 15:26] Korea Customs Service says cyberattack may have exposed 860,000 users&apos; data",
     "link": "https://www.koreaherald.com/article/10980360",
     "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/25 16:00",
+    "headline": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+    "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+    "source": "NPR",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/25 16:00",
+    "headline": "At least 19 people killed in suicide bombing at Pakistan funeral",
+    "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/25 16:00",
+    "headline": "Bethlehem celebrates Christmas with hopes for brighter postwar future",
+    "link": "https://www.japantimes.co.jp/news/2026/12/25/world/bethlehem-christmas-postwar-future/",
+    "source": "JapanTimes",
+    "comment": ""
   }
 ]
