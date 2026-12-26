@@ -2,14 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/15 05:30",
-    "headline": "Teenager pleads not guilty to murder of chef in New York subway attack",
-    "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/15 05:30",
     "headline": "Scores killed as earthquake strikes mountainous Chinese region",
     "link": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
@@ -1475,5 +1467,12 @@
     "headline": "[속보 12/26 12:26] Coast Guard investigating cause of oil tanker collision off southwestern coast",
     "link": "https://www.koreaherald.com/article/10980541",
     "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/26 13:56",
+    "headline": "[속보 12/26 13:56] South Korea to begin work on nuclear-powered submarine, seeking U.S. fuel",
+    "link": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/",
+    "source": "JapanTimes"
   }
 ]
