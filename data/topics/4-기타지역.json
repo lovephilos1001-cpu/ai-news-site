@@ -2,13 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/15 11:26",
-    "headline": "[속보 12/15 11:26] US maintains policy of complete denuclearization of N. Korea: State Dept.",
-    "link": "https://www.koreaherald.com/article/10969820",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/15 11:26",
     "headline": "[속보 12/15 11:26] U.S. maintains policy of complete denuclearization of N. Korea: State Dept.",
     "link": "https://en.yna.co.kr/view/AEN20261215004300315",
     "source": "YonhapEN"
@@ -1472,5 +1465,12 @@
     "headline": "[속보 12/27 00:56] Chad says 56 soldiers killed in Boko Haram attack",
     "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/27 01:56",
+    "headline": "[속보 12/27 01:56] U.S. Navy warship spotted off Cuba as fears of a strike grow",
+    "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+    "source": "CNBC"
   }
 ]
