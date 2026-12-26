@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "러시아",
-    "date_kst": "10/13 20:11",
-    "headline": "[속보 10/13 20:11] India to gain? Trump’s Russian diesel deal offers New Delhi leverage",
-    "link": "https://www.scmp.com/week-asia/economics/article/3370749/india-gain-trumps-russian-diesel-deal-offers-delhi-leverage?utm_source=rss_feed",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "러시아",
-    "date_kst": "10/14 03:41",
-    "headline": "[속보 10/14 03:41] More Republicans come out against Trump's diesel deal with Putin",
-    "link": "https://www.cnbc.com/2026/10/13/trump-russia-diesel-republicans.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "러시아",
     "date_kst": "10/14 03:41",
     "headline": "[속보 10/14 03:41] MI5 chief warns of threats to UK from Russia, Iran and AI",
     "link": "https://www.bbc.co.uk/news/articles/c60rl5vwpk02o?at_medium=RSS&at_campaign=rss",
@@ -1458,5 +1444,19 @@
     "link": "https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate",
     "source": "SCMP",
     "comment": ""
+  },
+  {
+    "topic_name": "러시아",
+    "date_kst": "12/26 23:56",
+    "headline": "[속보 12/26 23:56] Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+    "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+  },
+  {
+    "topic_name": "러시아",
+    "date_kst": "12/26 23:56",
+    "headline": "[속보 12/26 23:56] Finland reports new suspected Russian plane violation after protest over downed missile",
+    "link": "https://www.japantimes.co.jp/news/2026/12/26/world/finland-russian-plane-violation/",
+    "source": "JapanTimes"
   }
 ]
