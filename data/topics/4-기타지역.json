@@ -1,14 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/15 16:00",
-    "headline": "At least 13 killed in armed attack in Colombia, president says",
-    "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/15 17:56",
     "headline": "[속보 12/15 17:56] Japan’s industrial edge in the AI hardware race",
     "link": "https://www.japantimes.co.jp/commentary/2026/12/15/world/japans-industrial-ai-edge/",
@@ -1473,5 +1465,12 @@
     "headline": "[속보 12/27 05:56] The Hidden Cost of the World’s Nuclear Revival",
     "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
     "source": "OilPrice"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/27 08:56",
+    "headline": "[속보 12/27 08:56] Wave of U.S. military aircraft positioning near Cuba",
+    "link": "https://www.japantimes.co.jp/news/2026/12/27/world/us-military-cuba/",
+    "source": "JapanTimes"
   }
 ]
