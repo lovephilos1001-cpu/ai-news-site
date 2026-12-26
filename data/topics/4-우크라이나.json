@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/21 01:41",
-    "headline": "[속보 11/21 01:41] Russian missiles and drone hit Poland during attacks on Ukraine",
-    "link": "https://www.theguardian.com/world/2026/nov/20/russian-missiles-drone-poland-attacks-ukraine",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/21 05:30",
     "headline": "8 killed in Ukraine as Russia hits back after Crimea bridge attacks",
     "link": "https://www.scmp.com/news/world/europe/article/3375281/8-killed-ukraine-russia-hits-back-after-crimea-bridge-attacks",
@@ -1478,5 +1471,12 @@
     "headline": "[속보 12/26 10:56] Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
     "link": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/26 11:11",
+    "headline": "[속보 12/26 11:11] Ukraine’s Kyiv hit by missiles after Christmas ceasefire ends, mayor says",
+    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says",
+    "source": "SCMP"
   }
 ]
