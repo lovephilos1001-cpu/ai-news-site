@@ -1,21 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/20 22:00",
-    "headline": "Trump’s Ukraine Energy Truce Unravels as Russian Missiles Hit Kyiv",
-    "link": "https://oilprice.com/Energy/Energy-General/Trumps-Ukraine-Energy-Truce-Unravels-as-Russian-Missiles-Hit-Kyiv.html",
-    "source": "OilPrice",
-    "comment": ""
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "11/20 22:41",
-    "headline": "[속보 11/20 22:41] 8 killed in Ukraine as Russia hits back after Crimea bridge attacks",
-    "link": "https://www.scmp.com/news/world/europe/article/3375281/8-killed-ukraine-russia-hits-back-after-crimea-bridge-attacks",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/21 01:41",
     "headline": "[속보 11/21 01:41] Russian missiles and drone hit Poland during attacks on Ukraine",
     "link": "https://www.theguardian.com/world/2026/nov/20/russian-missiles-drone-poland-attacks-ukraine",
@@ -1479,5 +1464,19 @@
     "headline": "[속보 12/26 09:41] Russian missiles target Kyiv after Christmas truce ends",
     "link": "https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/",
     "source": "JapanTimes"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/26 10:56",
+    "headline": "[속보 12/26 10:56] Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/26 10:56",
+    "headline": "[속보 12/26 10:56] Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+    "link": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
