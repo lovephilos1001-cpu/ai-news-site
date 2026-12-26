@@ -1,14 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/21 16:00",
-    "headline": "‘So what if there’s a hole? It hasn’t collapsed’: Kyiv residents unbothered by Russian attacks on city’s bridges",
-    "link": "https://www.theguardian.com/world/2026/nov/21/kyiv-russian-attacks-bridges",
-    "source": "Guardian",
-    "comment": ""
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/21 22:00",
     "headline": "‘So what if there’s a hole? It hasn’t collapsed’: Kyiv residents unbothered by Russian attacks on city’s bridges",
     "link": "https://www.theguardian.com/world/2026/nov/21/kyiv-russian-attacks-bridges",
@@ -1477,5 +1469,12 @@
     "headline": "[속보 12/26 12:56] Kyiv attacked by missiles as Christmas ceasefire ends",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/26 13:26",
+    "headline": "[속보 12/26 13:26] Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
   }
 ]
