@@ -1,21 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/14 21:56",
-    "headline": "[속보 12/14 21:56] Six killed in military helicopter crash in Indonesia",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/six-killed-in-military-helicopter-crash-in-indonesia?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/14 22:00",
-    "headline": "Scores killed as earthquake strikes mountainous Chinese region",
-    "link": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/14 22:00",
     "headline": "Six killed in military helicopter crash in Indonesia",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/six-killed-in-military-helicopter-crash-in-indonesia?traffic_source=rss",
@@ -1476,6 +1461,20 @@
     "date_kst": "12/26 08:26",
     "headline": "[속보 12/26 08:26] Hong Kong shivers on Christmas Day as cold weather warning issued",
     "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3379346/hong-kong-shivers-christmas-day-cold-weather-warning-issued",
+    "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/26 09:41",
+    "headline": "[속보 12/26 09:41] King Charles warns of technology’s potential for harm in Christmas message",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/26 09:41",
+    "headline": "[속보 12/26 09:41] King Charles warns AI must not eclipse humanity in Christmas message",
+    "link": "https://www.scmp.com/news/world/europe/article/3379370/king-charles-warns-ai-must-not-eclipse-humanity-christmas-message",
     "source": "SCMP"
   }
 ]

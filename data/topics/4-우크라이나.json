@@ -2,14 +2,6 @@
   {
     "topic_name": "우크라이나",
     "date_kst": "11/20 22:00",
-    "headline": "Russian missiles and drone reportedly hit Poland during attacks on Ukraine",
-    "link": "https://www.theguardian.com/world/2026/nov/20/russian-missiles-drone-poland-attacks-ukraine",
-    "source": "Guardian",
-    "comment": ""
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "11/20 22:00",
     "headline": "Trump’s Ukraine Energy Truce Unravels as Russian Missiles Hit Kyiv",
     "link": "https://oilprice.com/Energy/Energy-General/Trumps-Ukraine-Energy-Truce-Unravels-as-Russian-Missiles-Hit-Kyiv.html",
     "source": "OilPrice",
@@ -1480,5 +1472,12 @@
     "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
     "source": "NPR",
     "comment": ""
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/26 09:41",
+    "headline": "[속보 12/26 09:41] Russian missiles target Kyiv after Christmas truce ends",
+    "link": "https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/",
+    "source": "JapanTimes"
   }
 ]
