@@ -1,21 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/14 22:00",
-    "headline": "Six killed in military helicopter crash in Indonesia",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/six-killed-in-military-helicopter-crash-in-indonesia?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/14 23:11",
-    "headline": "[속보 12/14 23:11] Drone attack on Sudan’s capital Khartoum kills one",
-    "link": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/15 03:41",
     "headline": "[속보 12/15 03:41] Teenager pleads not guilty to murder of chef in New York subway attack",
     "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
@@ -1476,5 +1461,19 @@
     "headline": "[속보 12/26 09:41] King Charles warns AI must not eclipse humanity in Christmas message",
     "link": "https://www.scmp.com/news/world/europe/article/3379370/king-charles-warns-ai-must-not-eclipse-humanity-christmas-message",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/26 11:56",
+    "headline": "[속보 12/26 11:56] US warship spotted off Cuban coast as fears of strike grow",
+    "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/26 11:56",
+    "headline": "[속보 12/26 11:56] U.S. warship spotted off Cuba as fears of military strike mount",
+    "link": "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/",
+    "source": "JapanTimes"
   }
 ]
