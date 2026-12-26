@@ -2,13 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/15 10:03",
-    "headline": "[속보 12/15 10:03] N. Korea cites S. Korea-US nuclear deterrence talks as &apos;impetus&apos; for nuclear buildup",
-    "link": "https://www.koreaherald.com/article/10969491",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/15 10:03",
     "headline": "[속보 12/15 10:03] (LEAD) N. Korea cites S. Korea-U.S. nuclear deterrence talks as 'impetus' for nuclear buildup",
     "link": "https://en.yna.co.kr/view/AEN20261215000751315",
     "source": "YonhapEN"
@@ -1472,5 +1465,12 @@
     "headline": "[속보 12/26 14:56] Lee says S. Korea began process to build nuclear-powered submarines",
     "link": "https://en.yna.co.kr/view/AEN20261226001400315",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/26 15:56",
+    "headline": "[속보 12/26 15:56] US warship spotted off Cuban coast as fears of a strike grow",
+    "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]

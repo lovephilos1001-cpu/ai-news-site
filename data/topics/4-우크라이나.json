@@ -1,21 +1,6 @@
 [
   {
     "topic_name": "우크라이나",
-    "date_kst": "11/21 22:00",
-    "headline": "‘So what if there’s a hole? It hasn’t collapsed’: Kyiv residents unbothered by Russian attacks on city’s bridges",
-    "link": "https://www.theguardian.com/world/2026/nov/21/kyiv-russian-attacks-bridges",
-    "source": "Guardian",
-    "comment": ""
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "11/22 11:26",
-    "headline": "[속보 11/22 11:26] Ukraine strains Russian logistics with Crimean bridge strikes",
-    "link": "https://www.japantimes.co.jp/news/2026/11/22/world/ukraine-russia-logistics-crimean-bridge-strikes/",
-    "source": "JapanTimes"
-  },
-  {
-    "topic_name": "우크라이나",
     "date_kst": "11/22 16:00",
     "headline": "Ukraine strains Russian logistics with Crimean bridge strikes",
     "link": "https://www.japantimes.co.jp/news/2026/11/22/world/ukraine-russia-logistics-crimean-bridge-strikes/",
@@ -1476,5 +1461,19 @@
     "headline": "[속보 12/26 13:26] Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
     "source": "BBC"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/26 15:56",
+    "headline": "[속보 12/26 15:56] Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/26 15:56",
+    "headline": "[속보 12/26 15:56] Ukraine’s Kyiv ‘under ballistic missile attack’ after Christmas truce ends",
+    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says",
+    "source": "SCMP"
   }
 ]
