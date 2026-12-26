@@ -2,13 +2,6 @@
   {
     "topic_name": "유가·자원전쟁",
     "date_kst": "10/31 13:26",
-    "headline": "[속보 10/31 13:26] Iran claims four tankers struck mines in Hormuz as strike fears grow after U.S. midterms",
-    "link": "https://www.cnbc.com/2026/10/30/iran-trump-hormuz-oil-middle-east-.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
-    "date_kst": "10/31 13:26",
     "headline": "[속보 10/31 13:26] Iran says four tankers on fire after striking mines in Hormuz",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/10/31/iran-says-four-tankers-on-fire-after-striking-mines-in-hormuz?traffic_source=rss",
     "source": "AlJazeera"
@@ -1463,5 +1456,13 @@
     "headline": "[속보 12/26 14:11] S. Korea to begin work on nuclear-powered submarine, seeks US fuel",
     "link": "https://www.koreaherald.com/article/10980565",
     "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/27 05:30",
+    "headline": "South Korea to begin work on nuclear-powered submarine, seeking U.S. fuel",
+    "link": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/",
+    "source": "JapanTimes",
+    "comment": ""
   }
 ]

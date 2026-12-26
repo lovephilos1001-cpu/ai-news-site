@@ -1,28 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/15 12:11",
-    "headline": "[속보 12/15 12:11] (2nd LD) N. Korea cites S. Korea-U.S. nuclear deterrence talks as 'impetus' for nuclear buildup",
-    "link": "https://en.yna.co.kr/view/AEN20261215000752315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/15 12:26",
-    "headline": "[속보 12/15 12:26] Finnish president warns of ‘AI catastrophe’ at G20",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/15 16:00",
-    "headline": "Huawei’s surge in Ascend AI chips to fuel long-term shift towards domestic suppliers: Nomura",
-    "link": "https://www.scmp.com/tech/tech-war/article/3378018/huaweis-surge-ascend-ai-chips-fuel-long-term-shift-towards-domestic-suppliers-nomura",
-    "source": "SCMP",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/15 16:00",
     "headline": "Teenager pleads not guilty to murder of chef in New York subway attack",
     "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
@@ -1472,5 +1450,29 @@
     "headline": "[속보 12/27 04:56] US military tight-lipped after warship spotted off Cuba’s coast",
     "link": "https://www.scmp.com/news/world/americas/article/3379419/us-military-tight-lipped-after-warship-spotted-cubas-coast",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/27 05:30",
+    "headline": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+    "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+    "source": "CNBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/27 05:30",
+    "headline": "Boko Haram attack kills dozens of Chadian soldiers",
+    "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+    "source": "NPR",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/27 05:30",
+    "headline": "South Korea to begin work on nuclear-powered submarine, seeking U.S. fuel",
+    "link": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/",
+    "source": "JapanTimes",
+    "comment": ""
   }
 ]
