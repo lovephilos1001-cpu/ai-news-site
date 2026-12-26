@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/15 11:11",
-    "headline": "[속보 12/15 11:11] Huawei’s surge in Ascend AI chips to fuel long-term shift towards domestic suppliers: Nomura",
-    "link": "https://www.scmp.com/tech/tech-war/article/3378018/huaweis-surge-ascend-ai-chips-fuel-long-term-shift-towards-domestic-suppliers-nomura",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/15 11:26",
     "headline": "[속보 12/15 11:26] US maintains policy of complete denuclearization of N. Korea: State Dept.",
     "link": "https://www.koreaherald.com/article/10969820",
@@ -1472,5 +1465,12 @@
     "headline": "[속보 12/26 20:56] Boko Haram attack kills dozens of Chadian soldiers",
     "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
     "source": "NPR"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/27 00:56",
+    "headline": "[속보 12/27 00:56] Chad says 56 soldiers killed in Boko Haram attack",
+    "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
