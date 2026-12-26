@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/15 11:26",
-    "headline": "[속보 12/15 11:26] U.S. maintains policy of complete denuclearization of N. Korea: State Dept.",
-    "link": "https://en.yna.co.kr/view/AEN20261215004300315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/15 12:11",
     "headline": "[속보 12/15 12:11] (2nd LD) N. Korea cites S. Korea-U.S. nuclear deterrence talks as 'impetus' for nuclear buildup",
     "link": "https://en.yna.co.kr/view/AEN20261215000752315",
@@ -1472,5 +1465,12 @@
     "headline": "[속보 12/27 01:56] U.S. Navy warship spotted off Cuba as fears of a strike grow",
     "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
     "source": "CNBC"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/27 04:56",
+    "headline": "[속보 12/27 04:56] US military tight-lipped after warship spotted off Cuba’s coast",
+    "link": "https://www.scmp.com/news/world/americas/article/3379419/us-military-tight-lipped-after-warship-spotted-cubas-coast",
+    "source": "SCMP"
   }
 ]
