@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/15 17:56",
-    "headline": "[속보 12/15 17:56] Japan’s industrial edge in the AI hardware race",
-    "link": "https://www.japantimes.co.jp/commentary/2026/12/15/world/japans-industrial-ai-edge/",
-    "source": "JapanTimes"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/15 22:00",
     "headline": "Japan’s industrial edge in the AI hardware race",
     "link": "https://www.japantimes.co.jp/commentary/2026/12/15/world/japans-industrial-ai-edge/",
@@ -1472,5 +1465,12 @@
     "headline": "[속보 12/27 08:56] Wave of U.S. military aircraft positioning near Cuba",
     "link": "https://www.japantimes.co.jp/news/2026/12/27/world/us-military-cuba/",
     "source": "JapanTimes"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/27 11:56",
+    "headline": "[속보 12/27 11:56] Cuba vows no surrender as US military planes, warship close in",
+    "link": "https://www.scmp.com/news/world/americas/article/3379419/us-military-tight-lipped-after-warship-spotted-cubas-coast",
+    "source": "SCMP"
   }
 ]
