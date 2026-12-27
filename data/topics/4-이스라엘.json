@@ -2,20 +2,6 @@
   {
     "topic_name": "이스라엘",
     "date_kst": "10/18 03:41",
-    "headline": "[속보 10/18 03:41] Israeli settlers attack European diplomats in West Bank",
-    "link": "https://www.theguardian.com/world/2026/oct/17/israeli-settlers-attack-european-diplomats-in-west-bank",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "이스라엘",
-    "date_kst": "10/18 03:41",
-    "headline": "[속보 10/18 03:41] Jerusalem Daily: Israeli settlers attack farmers and journalists",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/10/17/aje-onl-nf_yt-dnrbltn-261017-salehm-jerusalem_daily-171026?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "이스라엘",
-    "date_kst": "10/18 03:41",
     "headline": "[속보 10/18 03:41] Israeli settlers attack European diplomats, beat up French mayor in West Bank",
     "link": "https://www.scmp.com/news/world/middle-east/article/3371275/israeli-settlers-attack-european-diplomats-beat-french-mayor-west-bank?utm_source=rss_feed",
     "source": "SCMP"
@@ -1458,5 +1444,19 @@
     "headline": "[속보 12/27 12:56] Israel’s new PM warns against incitement as anti-government protest turns violent",
     "link": "https://www.scmp.com/news/world/middle-east/article/3379422/israels-new-pm-warns-against-incitement-anti-government-protest-turns-violent",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/27 13:56",
+    "headline": "[속보 12/27 13:56] Israeli protest against new government turns violent as Eisenkot warns against incitement",
+    "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+    "source": "NPR"
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/27 13:56",
+    "headline": "[속보 12/27 13:56] Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
