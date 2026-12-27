@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "이스라엘",
-    "date_kst": "10/19 00:56",
-    "headline": "[속보 10/19 00:56] US ambassador to Israel denounces West Bank settler attack on US photojournalist",
-    "link": "https://www.theguardian.com/world/2026/oct/18/us-ambassador-israel-mike-huckabee-west-bank-settler-attack-photojournalist-heidi-levine",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "이스라엘",
-    "date_kst": "10/19 01:41",
-    "headline": "[속보 10/19 01:41] US ambassador to Israel calls West Bank settler attack on American photojournalist ‘terror’",
-    "link": "https://www.theguardian.com/world/2026/oct/18/us-ambassador-israel-mike-huckabee-west-bank-settler-attack-photojournalist-heidi-levine",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "이스라엘",
     "date_kst": "10/19 02:11",
     "headline": "[속보 10/19 02:11] Trump endorses ally Netanyahu in Israeli election, praising ‘great warrior prime minister’",
     "link": "https://www.scmp.com/news/world/middle-east/article/3371326/trump-endorses-ally-netanyahu-israeli-election-praising-great-warrior-prime-minister?utm_source=rss_feed",
@@ -1458,5 +1444,19 @@
     "headline": "[속보 12/28 00:56] Israel kills Hezbollah military chief in major attack in Lebanon",
     "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
     "source": "NPR"
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/28 01:56",
+    "headline": "[속보 12/28 01:56] Funeral taking place for Hezbollah commander killed in Israeli strike",
+    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/28 01:56",
+    "headline": "[속보 12/28 01:56] Hezbollah holds funeral for commander killed in Israeli strike",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
