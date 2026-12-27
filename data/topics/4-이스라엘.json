@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "이스라엘",
-    "date_kst": "10/19 00:26",
-    "headline": "[속보 10/19 00:26] EU condemns Israeli settler attack on diplomats in occupied West Bank",
-    "link": "https://www.aljazeera.com/news/2026/10/18/eu-condemns-israeli-settler-attack-on-diplomats-in-occupied-west-bank?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "이스라엘",
     "date_kst": "10/19 00:56",
     "headline": "[속보 10/19 00:56] US ambassador to Israel denounces West Bank settler attack on US photojournalist",
     "link": "https://www.theguardian.com/world/2026/oct/18/us-ambassador-israel-mike-huckabee-west-bank-settler-attack-photojournalist-heidi-levine",
@@ -1458,5 +1451,12 @@
     "headline": "[속보 12/27 23:56] Israel launches strikes on eastern Lebanon after killing Hezbollah commander",
     "link": "https://www.japantimes.co.jp/news/2026/12/27/world/israel-strikes-eastern-lebanon/",
     "source": "JapanTimes"
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/28 00:56",
+    "headline": "[속보 12/28 00:56] Israel kills Hezbollah military chief in major attack in Lebanon",
+    "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+    "source": "NPR"
   }
 ]
