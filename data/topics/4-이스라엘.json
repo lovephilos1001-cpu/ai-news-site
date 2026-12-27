@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "이스라엘",
-    "date_kst": "10/19 02:11",
-    "headline": "[속보 10/19 02:11] Trump endorses ally Netanyahu in Israeli election, praising ‘great warrior prime minister’",
-    "link": "https://www.scmp.com/news/world/middle-east/article/3371326/trump-endorses-ally-netanyahu-israeli-election-praising-great-warrior-prime-minister?utm_source=rss_feed",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "이스라엘",
     "date_kst": "10/19 11:26",
     "headline": "[속보 10/19 11:26] Flight from Israel makes emergency landing in Bulgaria after bomb threat",
     "link": "https://www.aljazeera.com/news/2026/10/18/flight-from-israel-makes-emergency-landing-in-bulgaria-after-bomb-threat?traffic_source=rss",
@@ -1458,5 +1451,12 @@
     "headline": "[속보 12/28 01:56] Hezbollah holds funeral for commander killed in Israeli strike",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/28 02:56",
+    "headline": "[속보 12/28 02:56] Funeral held for Hezbollah commander killed in Israeli strike",
+    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
   }
 ]
