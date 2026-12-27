@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "이스라엘",
-    "date_kst": "10/18 10:26",
-    "headline": "[속보 10/18 10:26] Israeli settlers attack European diplomats in the occupied West Bank",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/10/18/israeli-settlers-attack-european-diplomats-in-the-occupied-west-bank?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "이스라엘",
     "date_kst": "10/19 00:26",
     "headline": "[속보 10/19 00:26] EU condemns Israeli settler attack on diplomats in occupied West Bank",
     "link": "https://www.aljazeera.com/news/2026/10/18/eu-condemns-israeli-settler-attack-on-diplomats-in-occupied-west-bank?traffic_source=rss",
@@ -1456,6 +1449,13 @@
     "topic_name": "이스라엘",
     "date_kst": "12/27 20:56",
     "headline": "[속보 12/27 20:56] Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+    "link": "https://www.japantimes.co.jp/news/2026/12/27/world/israel-strikes-eastern-lebanon/",
+    "source": "JapanTimes"
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/27 23:56",
+    "headline": "[속보 12/27 23:56] Israel launches strikes on eastern Lebanon after killing Hezbollah commander",
     "link": "https://www.japantimes.co.jp/news/2026/12/27/world/israel-strikes-eastern-lebanon/",
     "source": "JapanTimes"
   }
