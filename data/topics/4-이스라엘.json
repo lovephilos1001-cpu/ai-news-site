@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "이스라엘",
-    "date_kst": "10/18 03:41",
-    "headline": "[속보 10/18 03:41] Israeli settlers attack European diplomats, beat up French mayor in West Bank",
-    "link": "https://www.scmp.com/news/world/middle-east/article/3371275/israeli-settlers-attack-european-diplomats-beat-french-mayor-west-bank?utm_source=rss_feed",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "이스라엘",
     "date_kst": "10/18 06:11",
     "headline": "[속보 10/18 06:11] European diplomats attacked by Israeli settlers in West Bank",
     "link": "https://www.bbc.co.uk/news/articles/c962ydpmjm3zo?at_medium=RSS&at_campaign=rss",
@@ -1457,6 +1450,13 @@
     "date_kst": "12/27 13:56",
     "headline": "[속보 12/27 13:56] Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/27 14:56",
+    "headline": "[속보 12/27 14:56] Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
     "source": "AlJazeera"
   }
 ]
