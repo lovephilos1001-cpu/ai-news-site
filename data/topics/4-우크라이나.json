@@ -2,13 +2,6 @@
   {
     "topic_name": "우크라이나",
     "date_kst": "11/23 21:09",
-    "headline": "[속보 11/23 21:09] Zelenskyy says Ukraine behind attacks on Russian ships near Libya",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/23/zelenskyy-says-ukraine-behind-attacks-on-russian-ships-near-libya?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "우크라이나",
-    "date_kst": "11/23 21:09",
     "headline": "[속보 11/23 21:09] Zelenskyy says Ukraine was behind drone attacks on Russian ships off Libya",
     "link": "https://www.aljazeera.com/news/2026/11/23/zelenskyy-says-ukraine-behind-drone-attacks-on-russian-ships-near-libya?traffic_source=rss",
     "source": "AlJazeera"
@@ -1472,5 +1465,13 @@
     "headline": "[속보 12/28 04:56] Russian attacks kill at least 13 across Ukraine",
     "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "우크라이나",
+    "date_kst": "12/28 05:30",
+    "headline": "Russian attacks kill at least 13 across Ukraine",
+    "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
   }
 ]

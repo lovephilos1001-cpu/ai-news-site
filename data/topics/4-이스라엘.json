@@ -1,34 +1,6 @@
 [
   {
     "topic_name": "이스라엘",
-    "date_kst": "10/19 11:26",
-    "headline": "[속보 10/19 11:26] Flight from Israel makes emergency landing in Bulgaria after bomb threat",
-    "link": "https://www.aljazeera.com/news/2026/10/18/flight-from-israel-makes-emergency-landing-in-bulgaria-after-bomb-threat?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "이스라엘",
-    "date_kst": "10/19 13:11",
-    "headline": "[속보 10/19 13:11] Trump endorses ‘great warrior’ Netanyahu as tight Israeli election looms",
-    "link": "https://www.scmp.com/news/world/middle-east/article/3371326/trump-endorses-ally-netanyahu-israeli-election-praising-great-warrior-prime-minister?utm_source=rss_feed",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "이스라엘",
-    "date_kst": "10/19 14:26",
-    "headline": "[속보 10/19 14:26] Bomb threat forces Israel to Austria flight into emergency landing",
-    "link": "https://www.bbc.co.uk/news/articles/c680zdmn100lo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "이스라엘",
-    "date_kst": "10/20 06:41",
-    "headline": "[속보 10/20 06:41] Israeli police say they arrested 10 in connection with settler attacks",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/10/19/israeli-police-say-they-arrested-10-in-connection-with-settler-attacks?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "이스라엘",
     "date_kst": "10/21 22:41",
     "headline": "[속보 10/21 22:41] Israeli military detains US politician Brad Lander and rabbis at olive harvest",
     "link": "https://www.theguardian.com/world/2026/oct/21/israeli-military-detains-brad-lander-rabbis-west-bank-olive-harvest",
@@ -1458,5 +1430,37 @@
     "headline": "[속보 12/28 02:56] Funeral held for Hezbollah commander killed in Israeli strike",
     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
     "source": "BBC"
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/28 05:30",
+    "headline": "Israel kills Hezbollah military chief in major attack in Lebanon",
+    "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+    "source": "NPR",
+    "comment": ""
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/28 05:30",
+    "headline": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+    "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+    "source": "NPR",
+    "comment": ""
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/28 05:30",
+    "headline": "Funeral held for Hezbollah commander killed in Israeli strike",
+    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/28 05:30",
+    "headline": "Hezbollah holds funeral for commander killed in Israeli strike",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
   }
 ]
