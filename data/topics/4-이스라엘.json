@@ -1,27 +1,6 @@
 [
   {
     "topic_name": "이스라엘",
-    "date_kst": "10/16 23:56",
-    "headline": "[속보 10/16 23:56] Palestinians and US journalist injured by Israeli settlers in West Bank harvest attack",
-    "link": "https://www.bbc.co.uk/news/articles/c65ynk7212vqo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "이스라엘",
-    "date_kst": "10/17 01:11",
-    "headline": "[속보 10/17 01:11] Israeli settlers beat Palestinians and a U.S. photojournalist in West Bank attacks",
-    "link": "https://www.npr.org/2026/10/16/nx-s1-6004904/israeli-settlers-beat-us-photojournalist-washington-post-west-bank",
-    "source": "NPR"
-  },
-  {
-    "topic_name": "이스라엘",
-    "date_kst": "10/18 02:41",
-    "headline": "[속보 10/18 02:41] Israeli settlers attack European diplomats during West Bank olive harvest",
-    "link": "https://www.aljazeera.com/news/2026/10/17/several-palestinians-injured-detained-in-ongoing-west-bank-pogrom?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "이스라엘",
     "date_kst": "10/18 03:41",
     "headline": "[속보 10/18 03:41] Israeli settlers attack European diplomats in West Bank",
     "link": "https://www.theguardian.com/world/2026/oct/17/israeli-settlers-attack-european-diplomats-in-west-bank",
@@ -1458,5 +1437,26 @@
     "headline": "[속보 12/25 02:26] Israeli strikes kill three in Gaza as children’s hospital generator fails",
     "link": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/27 12:56",
+    "headline": "[속보 12/27 12:56] Hezbollah's top military commander targeted in air strike, Israel says",
+    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/27 12:56",
+    "headline": "[속보 12/27 12:56] Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
+    "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/27 12:56",
+    "headline": "[속보 12/27 12:56] Israel’s new PM warns against incitement as anti-government protest turns violent",
+    "link": "https://www.scmp.com/news/world/middle-east/article/3379422/israels-new-pm-warns-against-incitement-anti-government-protest-turns-violent",
+    "source": "SCMP"
   }
 ]
