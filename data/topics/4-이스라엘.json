@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "이스라엘",
-    "date_kst": "10/18 06:11",
-    "headline": "[속보 10/18 06:11] European diplomats attacked by Israeli settlers in West Bank",
-    "link": "https://www.bbc.co.uk/news/articles/c962ydpmjm3zo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC"
-  },
-  {
-    "topic_name": "이스라엘",
-    "date_kst": "10/18 09:26",
-    "headline": "[속보 10/18 09:26] Iran war live: Tankers hit in Hormuz; Israeli settlers attack EU diplomats",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/10/18/iran-war-live-tankers-hit-in-hormuz-israeli-settlers-attack-eu-diplomats?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "이스라엘",
     "date_kst": "10/18 10:26",
     "headline": "[속보 10/18 10:26] Israeli settlers attack European diplomats in the occupied West Bank",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/10/18/israeli-settlers-attack-european-diplomats-in-the-occupied-west-bank?traffic_source=rss",
@@ -1458,5 +1444,19 @@
     "headline": "[속보 12/27 14:56] Israeli strike targeting Hezbollah commander threatens “fragile” truce",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/27 20:56",
+    "headline": "[속보 12/27 20:56] Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/27 20:56",
+    "headline": "[속보 12/27 20:56] Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+    "link": "https://www.japantimes.co.jp/news/2026/12/27/world/israel-strikes-eastern-lebanon/",
+    "source": "JapanTimes"
   }
 ]
