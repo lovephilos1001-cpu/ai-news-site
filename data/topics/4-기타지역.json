@@ -1,14 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/16 05:30",
-    "headline": "Japan’s industrial edge in the AI hardware race",
-    "link": "https://www.japantimes.co.jp/commentary/2026/12/15/world/japans-industrial-ai-edge/",
-    "source": "JapanTimes",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/16 07:26",
     "headline": "[속보 12/16 07:26] Who’s in control of the Strait of Hormuz?",
     "link": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
@@ -1471,5 +1463,12 @@
     "headline": "[속보 12/27 23:56] Tracking the US warship spotted off Cuba",
     "link": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/28 03:56",
+    "headline": "[속보 12/28 03:56] Hezbollah warns commander’s killing will have ‘dangerous consequences’",
+    "link": "https://www.scmp.com/news/world/middle-east/article/3379468/hezbollah-warns-commanders-killing-will-have-dangerous-consequences",
+    "source": "SCMP"
   }
 ]
