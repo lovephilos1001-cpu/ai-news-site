@@ -2,13 +2,6 @@
   {
     "topic_name": "러시아",
     "date_kst": "10/14 12:41",
-    "headline": "[속보 10/14 12:41] Trump's diesel deal with Russia equals less than two weeks of U.S. demand",
-    "link": "https://www.cnbc.com/2026/10/13/trump-putin-zelenskyy-russia-ukraine-diesel-oil-price.html",
-    "source": "CNBC"
-  },
-  {
-    "topic_name": "러시아",
-    "date_kst": "10/14 12:41",
     "headline": "[속보 10/14 12:41] How will a diesel deal with Russia impact the U.S. market?",
     "link": "https://www.npr.org/2026/10/13/nx-s1-6000118/how-will-a-diesel-deal-with-russia-impact-the-u-s-market",
     "source": "NPR"
@@ -1459,5 +1452,12 @@
     "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
     "comment": ""
+  },
+  {
+    "topic_name": "러시아",
+    "date_kst": "12/28 20:56",
+    "headline": "[속보 12/28 20:56] Kremlin condemns US strike on Cuba, calling it ‘unprovoked’",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
