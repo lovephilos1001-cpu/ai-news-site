@@ -2,22 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/17 22:00",
-    "headline": "S. Korea targets offshore landing of reusable rocket booster by 2035",
-    "link": "https://www.koreaherald.com/article/10973058",
-    "source": "KoreaHerald",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/17 22:00",
-    "headline": "S. Korea targets offshore landing of reusable rocket booster by 2035",
-    "link": "https://en.yna.co.kr/view/AEN20261217006600320",
-    "source": "YonhapEN",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/17 22:00",
     "headline": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
     "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
     "source": "CNBC",
@@ -1463,5 +1447,19 @@
     "headline": "[속보 12/29 03:56] U.S. strikes on Cuba unlikely to significantly alter N. Korea's strategic calculations: experts",
     "link": "https://en.yna.co.kr/view/AEN20261229000300315",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/29 04:56",
+    "headline": "[속보 12/29 04:56] U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+    "link": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+    "source": "CNBC"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/29 04:56",
+    "headline": "[속보 12/29 04:56] ‘Treacherous attack’: Cuba severs diplomatic ties with US",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
