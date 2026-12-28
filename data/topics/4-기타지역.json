@@ -1,21 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/16 22:00",
-    "headline": "Govt. holds ceremony to enshrine 213 sets of remains of soldiers killed in Korean War",
-    "link": "https://www.koreaherald.com/article/10971428",
-    "source": "KoreaHerald",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/17 09:11",
-    "headline": "[속보 12/17 09:11] S. Korea, US aim to announce target year for wartime OPCON transfer at SCM early next year",
-    "link": "https://www.koreaherald.com/article/10972122",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/17 09:11",
     "headline": "[속보 12/17 09:11] (2nd LD) S. Korea, U.S. aim to announce target year for wartime OPCON transfer at SCM early next year",
     "link": "https://en.yna.co.kr/view/AEN20261216011452315",
@@ -1466,5 +1451,19 @@
     "headline": "[속보 12/28 21:56] South Korea raises travel advisory for Cuba after US airstrikes",
     "link": "https://www.koreaherald.com/article/10982180",
     "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/28 23:56",
+    "headline": "[속보 12/28 23:56] Why has the US launched an attack on Cuba?",
+    "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/28 23:56",
+    "headline": "[속보 12/28 23:56] The US attack on Cuba: what, where and why it was carried out",
+    "link": "https://www.scmp.com/news/china/military/article/3379579/us-attack-cuba-what-where-and-why-it-was-carried-out",
+    "source": "SCMP"
   }
 ]
