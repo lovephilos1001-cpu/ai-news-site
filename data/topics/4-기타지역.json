@@ -1,34 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/17 09:11",
-    "headline": "[속보 12/17 09:11] (2nd LD) S. Korea, U.S. aim to announce target year for wartime OPCON transfer at SCM early next year",
-    "link": "https://en.yna.co.kr/view/AEN20261216011452315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/17 09:11",
-    "headline": "[속보 12/17 09:11] (LEAD) S. Korea, U.S. aim to announce target year for wartime OPCON transfer at SCM early next year",
-    "link": "https://en.yna.co.kr/view/AEN20261216011451315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/17 09:11",
-    "headline": "[속보 12/17 09:11] S. Korea, U.S. aim to announce target year for wartime OPCON transfer at SCM early next year",
-    "link": "https://en.yna.co.kr/view/AEN20261216011400315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/17 09:11",
-    "headline": "[속보 12/17 09:11] (URGENT) S. Korea, U.S. aim to announce target year for wartime OPCON transition at SCM early next year: defense ministry",
-    "link": "https://en.yna.co.kr/view/AEN20261216011300315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/17 12:11",
     "headline": "[속보 12/17 12:11] (URGENT) S. Korean, U.S. defense chiefs look forward to advancing OPCON transition talks at SCM early next year: joint statement",
     "link": "https://en.yna.co.kr/view/AEN20261216011300315",
@@ -1465,5 +1437,33 @@
     "headline": "[속보 12/28 23:56] The US attack on Cuba: what, where and why it was carried out",
     "link": "https://www.scmp.com/news/china/military/article/3379579/us-attack-cuba-what-where-and-why-it-was-carried-out",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/29 00:56",
+    "headline": "[속보 12/29 00:56] World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+    "source": "NPR"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/29 00:56",
+    "headline": "[속보 12/29 00:56] US launches strike on Cuba: What we know",
+    "link": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/29 00:56",
+    "headline": "[속보 12/29 00:56] Indian students detained during protest against US strike on Cuba",
+    "link": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/29 00:56",
+    "headline": "[속보 12/29 00:56] Cubans in Miami celebrate US strikes on Cuba",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]

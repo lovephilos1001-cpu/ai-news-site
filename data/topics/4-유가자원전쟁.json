@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "유가·자원전쟁",
-    "date_kst": "10/31 13:26",
-    "headline": "[속보 10/31 13:26] Iran says four tankers on fire after striking mines in Hormuz",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/10/31/iran-says-four-tankers-on-fire-after-striking-mines-in-hormuz?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "유가·자원전쟁",
     "date_kst": "11/03 12:26",
     "headline": "[속보 11/03 12:26] Explosions hit Iran’s Qeshm Island as US media report US strikes in Hormuz",
     "link": "https://www.aljazeera.com/news/2026/11/3/explosions-hit-irans-qeshm-island-as-us-media-report-us-strikes-in-hormuz?traffic_source=rss",
@@ -1464,5 +1457,12 @@
     "link": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/",
     "source": "JapanTimes",
     "comment": ""
+  },
+  {
+    "topic_name": "유가·자원전쟁",
+    "date_kst": "12/29 00:56",
+    "headline": "[속보 12/29 00:56] Trump Attacks Cuba After Nearly a Year of Oil Blockade",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Trump-Attacks-Cuba-After-Nearly-a-Year-of-Oil-Blockade.html",
+    "source": "OilPrice"
   }
 ]
