@@ -1,35 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/17 22:00",
-    "headline": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
-    "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
-    "source": "CNBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/18 01:26",
-    "headline": "[속보 12/18 01:26] Oil Prices Rise as Tanker Attacks Overshadow Glut Fears",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Tanker-Attacks-Overshadow-Glut-Fears.html",
-    "source": "OilPrice"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/18 02:11",
-    "headline": "[속보 12/18 02:11] ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
-    "link": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/18 02:11",
-    "headline": "[속보 12/18 02:11] Arrest warrants sought for 3 NEC officials over alleged alteration of voting records",
-    "link": "https://en.yna.co.kr/view/AEN20261217009500315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/18 05:26",
     "headline": "[속보 12/18 05:26] ‘Small and fat’: Ronaldo accused of body shaming stadium steward",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-cristiano-ronaldo-bullying-remark-steward-controversy?traffic_source=rss",
@@ -1461,5 +1432,37 @@
     "headline": "[속보 12/29 04:56] ‘Treacherous attack’: Cuba severs diplomatic ties with US",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/29 05:30",
+    "headline": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+    "link": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+    "source": "CNBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/29 05:30",
+    "headline": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+    "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+    "source": "NPR",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/29 05:30",
+    "headline": "Why has the US launched an attack on Cuba?",
+    "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "comment": ""
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/29 05:30",
+    "headline": "Experts say US strike on Cuba violates domestic and international law",
+    "link": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
+    "source": "AlJazeera",
+    "comment": ""
   }
 ]
