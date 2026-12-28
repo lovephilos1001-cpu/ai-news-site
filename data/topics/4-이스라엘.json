@@ -1,13 +1,6 @@
 [
   {
     "topic_name": "이스라엘",
-    "date_kst": "10/21 22:41",
-    "headline": "[속보 10/21 22:41] Israeli military detains US politician Brad Lander and rabbis at olive harvest",
-    "link": "https://www.theguardian.com/world/2026/oct/21/israeli-military-detains-brad-lander-rabbis-west-bank-olive-harvest",
-    "source": "Guardian"
-  },
-  {
-    "topic_name": "이스라엘",
     "date_kst": "10/21 23:26",
     "headline": "[속보 10/21 23:26] Israeli military detain US and UK volunteers in West Bank including Democratic NY politician Brad Lander",
     "link": "https://www.theguardian.com/world/2026/oct/21/israeli-military-detains-brad-lander-rabbis-west-bank-olive-harvest",
@@ -1462,5 +1455,12 @@
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
     "source": "AlJazeera",
     "comment": ""
+  },
+  {
+    "topic_name": "이스라엘",
+    "date_kst": "12/28 12:56",
+    "headline": "[속보 12/28 12:56] Hezbollah warns of ‘dangerous consequences’ after Israel killed its commander",
+    "link": "https://www.scmp.com/news/world/middle-east/article/3379468/hezbollah-warns-commanders-killing-will-have-dangerous-consequences",
+    "source": "SCMP"
   }
 ]
