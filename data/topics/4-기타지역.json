@@ -1,44 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/16 16:00",
-    "headline": "Govt. holds ceremony to enshrine 213 sets of remains of soldiers killed in Korean War",
-    "link": "https://www.koreaherald.com/article/10971428",
-    "source": "KoreaHerald",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/16 16:00",
-    "headline": "Gov't holds ceremony to enshrine 213 sets of remains of soldiers killed in Korean War",
-    "link": "https://en.yna.co.kr/view/AEN20261216005400315",
-    "source": "YonhapEN",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/16 16:00",
-    "headline": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
-    "link": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
-    "source": "NPR",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/16 19:02",
-    "headline": "[속보 12/16 19:02] N. Korea fires close-range ballistic missiles toward Yellow Sea: JCS",
-    "link": "https://www.koreaherald.com/article/10971836",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/16 19:02",
-    "headline": "[속보 12/16 19:02] (LEAD) N. Korea fires close-range ballistic missiles toward Yellow Sea: JCS",
-    "link": "https://en.yna.co.kr/view/AEN20261209009151315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/16 19:02",
     "headline": "[속보 12/16 19:02] (URGENT) N. Korea fires multiple close-range ballistic missiles from North Phyongan area: JCS",
     "link": "https://en.yna.co.kr/view/AEN20261216010600315",
@@ -1470,5 +1432,40 @@
     "headline": "[속보 12/28 18:56] Smoke rises and explosions heard above Cuba after US strikes",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/28 19:56",
+    "headline": "[속보 12/28 19:56] Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/28 19:56",
+    "headline": "[속보 12/28 19:56] US strikes Cuba: The Caribbean island explained in maps and charts",
+    "link": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/28 19:56",
+    "headline": "[속보 12/28 19:56] US strike on Cuba expected to have limited impact on S. Korean companies: gov&apos;t",
+    "link": "https://www.koreaherald.com/article/10982145",
+    "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/28 19:56",
+    "headline": "[속보 12/28 19:56] Navy set to launch 4 Chamsuri-class patrol ships with advanced electronic warfare capabilities",
+    "link": "https://www.koreaherald.com/article/10981696",
+    "source": "KoreaHerald"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/28 19:56",
+    "headline": "[속보 12/28 19:56] U.S. strike on Cuba expected to have limited impact on S. Korean companies: gov't",
+    "link": "https://en.yna.co.kr/view/AEN20261228009200320",
+    "source": "YonhapEN"
   }
 ]
