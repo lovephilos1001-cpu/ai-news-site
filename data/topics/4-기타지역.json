@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/16 07:26",
-    "headline": "[속보 12/16 07:26] Who’s in control of the Strait of Hormuz?",
-    "link": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/16 09:41",
-    "headline": "[속보 12/16 09:41] S. Korean, U.S. defense chiefs hold talks amid Seoul's wartime OPCON transition push",
-    "link": "https://en.yna.co.kr/view/AEN20261216001200315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/16 14:41",
     "headline": "[속보 12/16 14:41] Govt. holds ceremony to enshrine 213 sets of remains of soldiers killed in Korean War",
     "link": "https://www.koreaherald.com/article/10971428",
@@ -1470,5 +1456,19 @@
     "headline": "[속보 12/28 03:56] Hezbollah warns commander’s killing will have ‘dangerous consequences’",
     "link": "https://www.scmp.com/news/world/middle-east/article/3379468/hezbollah-warns-commanders-killing-will-have-dangerous-consequences",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/28 13:56",
+    "headline": "[속보 12/28 13:56] Sudan declares Ethiopia an aggressor state over alleged attacks",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/28 13:56",
+    "headline": "[속보 12/28 13:56] Navy set to launch 4 Chamsuri-class patrol ships with advanced electronic warfare capabilities",
+    "link": "https://www.koreaherald.com/article/10981696",
+    "source": "KoreaHerald"
   }
 ]
