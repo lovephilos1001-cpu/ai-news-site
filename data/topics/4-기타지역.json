@@ -2,14 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/18 05:30",
-    "headline": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
-    "link": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/18 05:30",
     "headline": "S. Korea targets offshore landing of reusable rocket booster by 2035",
     "link": "https://www.koreaherald.com/article/10973058",
     "source": "KoreaHerald",
@@ -1462,6 +1454,13 @@
     "date_kst": "12/29 05:56",
     "headline": "[속보 12/29 05:56] Experts say US strike on Cuba violates domestic and international law",
     "link": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/29 07:56",
+    "headline": "[속보 12/29 07:56] World reacts to US strikes on Cuba",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
     "source": "AlJazeera"
   }
 ]
