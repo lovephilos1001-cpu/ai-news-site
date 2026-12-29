@@ -1,22 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/18 16:00",
-    "headline": "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays",
-    "link": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html",
-    "source": "CNBC",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/18 16:00",
-    "headline": "Cuba strengthens defences as US military pressure mounts",
-    "link": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/18 16:11",
     "headline": "[속보 12/18 16:11] (LEAD) Seoul shares end nearly flat after Micron warning",
     "link": "https://en.yna.co.kr/view/AEN20261218008351320",
@@ -1459,5 +1443,19 @@
     "headline": "[속보 12/29 11:56] What does the US stand to gain from attacking Cuba?",
     "link": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/29 12:56",
+    "headline": "[속보 12/29 12:56] Cubans in Florida rejoice, see glimmer of hope in US strike",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+    "source": "NPR"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/29 12:56",
+    "headline": "[속보 12/29 12:56] Thousands of Cubans march in Havana to oppose US attack",
+    "link": "https://www.koreaherald.com/article/10982889",
+    "source": "KoreaHerald"
   }
 ]
