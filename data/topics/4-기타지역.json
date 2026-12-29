@@ -1,21 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/20 05:26",
-    "headline": "[속보 12/20 05:26] Houthis Claim Attacks on Two Saudi Oil Refineries",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
-    "source": "OilPrice"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/20 05:30",
-    "headline": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-    "link": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-    "source": "AlJazeera",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/20 09:11",
     "headline": "[속보 12/20 09:11] N. Korea&apos;s key party meeting enters 2nd day, no mention yet of military, foreign policy",
     "link": "https://www.koreaherald.com/article/10974931",
@@ -1447,6 +1432,20 @@
     "date_kst": "12/29 21:56",
     "headline": "[속보 12/29 21:56] Cristiano Ronaldo urges world leaders to ‘stop the wars’",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cristiano-ronaldo-urges-world-leaders-to-stop-the-wars?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/30 00:56",
+    "headline": "[속보 12/30 00:56] Protests erupt across US against attack on Cuba",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/30 00:56",
+    "headline": "[속보 12/30 00:56] What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+    "link": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss",
     "source": "AlJazeera"
   }
 ]
