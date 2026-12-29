@@ -1,29 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/19 05:30",
-    "headline": "N. Korea slams Japan&apos;s push to review introducing nuclear-powered subs",
-    "link": "https://www.koreaherald.com/article/10973882",
-    "source": "KoreaHerald",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/19 05:30",
-    "headline": "(2nd LD) Seoul shares end nearly flat after Micron warning",
-    "link": "https://en.yna.co.kr/view/AEN20261218008352320",
-    "source": "YonhapEN",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/19 07:56",
-    "headline": "[속보 12/19 07:56] Cuba’s GDP collapses, US imposes new sanctions: What we know",
-    "link": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/19 14:41",
     "headline": "[속보 12/19 14:41] Lee asks for U.S. cooperation on nuclear-powered submarines, nuclear energy issues",
     "link": "https://en.yna.co.kr/view/AEN20261219000655315",
@@ -1451,5 +1428,26 @@
     "headline": "[속보 12/29 17:56] Cuba strikes show gloves are off in US imperial ambitions",
     "link": "https://www.scmp.com/opinion/world-opinion/article/3379624/cuba-strikes-show-gloves-are-us-imperial-ambitions",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/29 18:56",
+    "headline": "[속보 12/29 18:56] U.S. strike on Cuba draws global criticism",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
+    "source": "NPR"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/29 18:56",
+    "headline": "[속보 12/29 18:56] Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+    "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+    "source": "NPR"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/29 18:56",
+    "headline": "[속보 12/29 18:56] Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
+    "link": "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump?traffic_source=rss",
+    "source": "AlJazeera"
   }
 ]
