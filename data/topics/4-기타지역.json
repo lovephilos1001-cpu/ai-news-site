@@ -2,22 +2,6 @@
   {
     "topic_name": "기타 지역",
     "date_kst": "12/19 05:30",
-    "headline": "Gov't adds EV charging, software subscription fees to consumer price index",
-    "link": "https://en.yna.co.kr/view/AEN20261218001700320",
-    "source": "YonhapEN",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/19 05:30",
-    "headline": "Seoul shares end nearly flat after Micron warning",
-    "link": "https://www.koreaherald.com/article/10974232",
-    "source": "KoreaHerald",
-    "comment": ""
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/19 05:30",
     "headline": "N. Korea slams Japan&apos;s push to review introducing nuclear-powered subs",
     "link": "https://www.koreaherald.com/article/10973882",
     "source": "KoreaHerald",
@@ -1453,5 +1437,19 @@
     "headline": "[속보 12/29 16:56] (URGENT) Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
     "link": "https://en.yna.co.kr/view/AEN20261229006000320",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/29 17:56",
+    "headline": "[속보 12/29 17:56] Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
+    "link": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/29 17:56",
+    "headline": "[속보 12/29 17:56] Cuba strikes show gloves are off in US imperial ambitions",
+    "link": "https://www.scmp.com/opinion/world-opinion/article/3379624/cuba-strikes-show-gloves-are-us-imperial-ambitions",
+    "source": "SCMP"
   }
 ]
