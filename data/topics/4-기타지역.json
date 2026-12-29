@@ -1,27 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/18 12:11",
-    "headline": "[속보 12/18 12:11] Gov't adds EV charging, software subscription fees to consumer price index",
-    "link": "https://en.yna.co.kr/view/AEN20261218001700320",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/18 12:11",
-    "headline": "[속보 12/18 12:11] (LEAD) S. Korea to launch consultative group to neutralize hackers, raise penalties for cyberattacks",
-    "link": "https://en.yna.co.kr/view/AEN20261218002651320",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/18 13:11",
-    "headline": "[속보 12/18 13:11] Cuba strengthens defences as US military pressure mounts",
-    "link": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/18 15:41",
     "headline": "[속보 12/18 15:41] Seoul shares end nearly flat after Micron warning",
     "link": "https://en.yna.co.kr/view/AEN20261218008300320",
@@ -1460,5 +1439,26 @@
     "headline": "[속보 12/29 09:56] No S. Korean casualties reported in Cuba after U.S. strikes; concerns grow over possible price hikes",
     "link": "https://en.yna.co.kr/view/AEN20261229000400315",
     "source": "YonhapEN"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/29 10:56",
+    "headline": "[속보 12/29 10:56] US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/29 10:56",
+    "headline": "[속보 12/29 10:56] Thousands rally in Europe against U.S. strikes on Cuba",
+    "link": "https://www.japantimes.co.jp/news/2026/12/29/world/politics/europe-rally-us-strikes-cuba/",
+    "source": "JapanTimes"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/29 10:56",
+    "headline": "[속보 12/29 10:56] Is the U.S. attack on Cuba legal?",
+    "link": "https://www.japantimes.co.jp/news/2026/12/29/world/us-cuba-attack-legal/",
+    "source": "JapanTimes"
   }
 ]
