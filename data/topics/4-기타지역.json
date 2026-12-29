@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "기타 지역",
-    "date_kst": "12/20 11:26",
-    "headline": "[속보 12/20 11:26] S. Korea on track to revive talks with US on nuclear-powered submarines, nuclear power program",
-    "link": "https://www.koreaherald.com/article/10975006",
-    "source": "KoreaHerald"
-  },
-  {
-    "topic_name": "기타 지역",
-    "date_kst": "12/20 11:26",
-    "headline": "[속보 12/20 11:26] (News Focus) S. Korea on track to revive talks with U.S. on nuclear-powered submarines, nuclear power program",
-    "link": "https://en.yna.co.kr/view/AEN20261219004500315",
-    "source": "YonhapEN"
-  },
-  {
-    "topic_name": "기타 지역",
     "date_kst": "12/20 11:41",
     "headline": "[속보 12/20 11:41] Lee asks for U.S. cooperation on nuclear-powered submarines, nuclear energy issues",
     "link": "https://en.yna.co.kr/view/AEN20261219000655315",
@@ -1447,5 +1433,19 @@
     "headline": "[속보 12/30 02:56] World powers urge US to halt Cuba strikes at emergency UN Security Council session",
     "link": "https://www.scmp.com/news/world/united-states-canada/article/3379725/world-powers-urge-us-halt-cuba-strikes-emergency-un-security-council-session",
     "source": "SCMP"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/30 03:56",
+    "headline": "[속보 12/30 03:56] UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+    "link": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
+    "source": "AlJazeera"
+  },
+  {
+    "topic_name": "기타 지역",
+    "date_kst": "12/30 03:56",
+    "headline": "[속보 12/30 03:56] Attack bolsters Rubio’s long-held goal of remaking Cuba",
+    "link": "https://www.japantimes.co.jp/news/2026/12/29/world/politics/nyt-cuba-attack-rubio-goal/",
+    "source": "JapanTimes"
   }
 ]
