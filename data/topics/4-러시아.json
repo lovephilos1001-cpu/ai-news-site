@@ -2,13 +2,6 @@
   {
     "topic_name": "러시아",
     "date_kst": "10/17 19:12",
-    "headline": "[속보 10/17 19:12] Trump waives Russia sanctions as rift with Zelenskyy widens",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/10/17/trump-waives-russia-sanctions-as-rift-with-zelenskyy-widens?traffic_source=rss",
-    "source": "AlJazeera"
-  },
-  {
-    "topic_name": "러시아",
-    "date_kst": "10/17 19:12",
     "headline": "[속보 10/17 19:12] Trump puts on hold new Russia sanctions he signed into law",
     "link": "https://www.aljazeera.com/news/2026/10/17/trump-puts-on-hold-new-russia-sanctions-he-signed-into-law?traffic_source=rss",
     "source": "AlJazeera"
@@ -1459,5 +1452,12 @@
     "headline": "[속보 12/29 14:56] Putin admits Russian cruise missile entered Finnish airspace",
     "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
     "source": "BBC"
+  },
+  {
+    "topic_name": "러시아",
+    "date_kst": "12/29 15:56",
+    "headline": "[속보 12/29 15:56] Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+    "link": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+    "source": "NPR"
   }
 ]
