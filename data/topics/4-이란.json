@@ -2,14 +2,6 @@
   {
     "topic_name": "이란",
     "date_kst": "11/10 16:00",
-    "headline": "France accuses Iran of cyber 'sabotage' in fridge attacks",
-    "link": "https://www.npr.org/2026/11/09/g-s1-152724/france-iran-cyber-sabotage-fridge-attacks",
-    "source": "NPR",
-    "comment": ""
-  },
-  {
-    "topic_name": "이란",
-    "date_kst": "11/10 16:00",
     "headline": "France blames Iran for October supermarket cyberattack",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/10/france-blames-iran-for-october-supermarket-cyberattack?traffic_source=rss",
     "source": "AlJazeera",
@@ -1483,5 +1475,12 @@
     "headline": "[속보 12/29 02:56] War and Sanctions Are Driving Iran Into the Arms of the Taliban",
     "link": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
     "source": "OilPrice"
+  },
+  {
+    "topic_name": "이란",
+    "date_kst": "12/29 09:56",
+    "headline": "[속보 12/29 09:56] The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+    "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+    "source": "CNBC"
   }
 ]

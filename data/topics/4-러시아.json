@@ -1,20 +1,6 @@
 [
   {
     "topic_name": "러시아",
-    "date_kst": "10/15 01:41",
-    "headline": "[속보 10/15 01:41] Novak Calls U.S. Diesel Deal a 'Positive Signal' for Russia's Economy",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Novak-Calls-US-Diesel-Deal-a-Positive-Signal-for-Russias-Economy.html",
-    "source": "OilPrice"
-  },
-  {
-    "topic_name": "러시아",
-    "date_kst": "10/16 20:19",
-    "headline": "[속보 10/16 20:19] EU rallies around Zelensky as rift widens with Trump over Russia energy strikes",
-    "link": "https://www.scmp.com/news/world/europe/article/3371174/european-leaders-back-zelensky-ukraine-us-ties-fray-over-trumps-russia-sanctions-lift?utm_source=rss_feed",
-    "source": "SCMP"
-  },
-  {
-    "topic_name": "러시아",
     "date_kst": "10/16 20:56",
     "headline": "[속보 10/16 20:56] US in ‘denuclearisation’ talks with Russia and China: Trump",
     "link": "https://www.aljazeera.com/news/2026/10/16/us-in-denuclearisation-talks-with-russia-and-china-trump?traffic_source=rss",
@@ -1459,5 +1445,19 @@
     "headline": "[속보 12/28 23:56] ‘No joy’: Russia steps up attacks on Ukrainians, economy",
     "link": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
     "source": "AlJazeera"
+  },
+  {
+    "topic_name": "러시아",
+    "date_kst": "12/29 09:56",
+    "headline": "[속보 12/29 09:56] Russia’s Putin admits Finland missile incursion, blames technical fault",
+    "link": "https://www.japantimes.co.jp/news/2026/12/29/world/politics/russia-putin-finland-missile/",
+    "source": "JapanTimes"
+  },
+  {
+    "topic_name": "러시아",
+    "date_kst": "12/29 09:56",
+    "headline": "[속보 12/29 09:56] Finnish president says Putin blames ‘technical malfunction’ for missile entering Finland",
+    "link": "https://www.scmp.com/news/world/europe/article/3379595/finnish-president-says-putin-blames-technical-malfunction-missile-entering-finland",
+    "source": "SCMP"
   }
 ]
